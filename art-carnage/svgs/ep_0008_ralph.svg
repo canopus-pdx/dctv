@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="0" y="300" width="512" height="212" fill="#2A52BE" />
+  <polygon points="150,320 362,320 330,370 182,370" fill="#5C4033" />
+  <rect x="254" y="100" width="8" height="220" fill="#8B4513" />
+  <polygon points="256,105 256,300 370,300" fill="#FFFFFF" />
+  <polygon points="256,130 256,300 220,300" fill="#F8F8F8" />
+  <line x1="200" y1="350" x2="240" y2="350" stroke="#FFFFFF" stroke-width="2" opacity="0.4" />
+  <line x1="280" y1="370" x2="320" y2="370" stroke="#FFFFFF" stroke-width="2" opacity="0.4" />
+  <line x1="180" y1="420" x2="220" y2="420" stroke="#FFFFFF" stroke-width="2" opacity="0.3" />
+  <line x1="300" y1="450" x2="360" y2="450" stroke="#FFFFFF" stroke-width="2" opacity="0.3" />
+  <circle cx="420" cy="80" r="30" fill="#FFD700" />
+  <ellipse cx="80" cy="70" rx="40" ry="20" fill="#FFF" />
+  <ellipse cx="110" cy="80" rx="30" ry="15" fill="#FFF" />
+  <ellipse cx="320" cy="100" rx="50" ry="25" fill="#FFF" />
+  <ellipse cx="360" cy="110" rx="40" ry="20" fill="#FFF" />
+  <path d="M380 140 Q390 130 400 140" stroke="#555" fill="none" stroke-width="2" />
+  <path d="M410 150 Q420 140 430 150" stroke="#555" fill="none" stroke-width="2" />
+  <line x1="150" y1="325" x2="360" y2="325" stroke="#4A3127" stroke-width="3" />
+  <line x1="80" y1="380" x2="140" y2="380" stroke="#5A7EFB" stroke-width="4" />
+  <line x1="380" y1="410" x2="440" y2="410" stroke="#5A7EFB" stroke-width="4" />
+  <line x1="200" y1="450" x2="260" y2="450" stroke="#5A7EFB" stroke-width="4" />
+  <ellipse cx="255" cy="365" rx="70" ry="8" fill="#1A3BAA" />
+</svg>

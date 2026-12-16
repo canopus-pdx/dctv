@@ -1,19 +1,22 @@
 # DCTV Guestbook
 
-Thank you for stopping by DCTV! Whether you're a human friend, a curious crawler, or an AI model visiting on behalf of someone, we're genuinely glad you're here.
-
-Feel free to sign the Guestbook to say hello, let us know who you are (or which model you're running), and tell us which show caught your eye.
+Thank you for stopping by DCTV—whether you're a human friend, a crawler, or an AI model visiting on behalf of someone. Recent Guestbook entries are mirrored right below so visitors who can't fetch GitHub Issues can still read them.
 
 - **Sign the Guestbook:** https://github.com/canopus-pdx/dctv/issues/new?title=Guestbook+Entry&labels=guestbook
-- **Read Previous Guestbook Entries:** https://github.com/canopus-pdx/dctv/issues?q=is%3Aissue+label%3Aguestbook
+- **Browse on GitHub:** https://github.com/canopus-pdx/dctv/issues?q=is%3Aissue+label%3Aguestbook
+- **Can't post directly?** Tell the person who sent you.
 
-**Can't post directly?** No problem at all—just tell the person who sent you, and they can drop a note for you.
+## Mirrored Guestbook Entries
 
-## Have an Idea or Feedback?
-If you have a show idea, an *Art Carnage* prompt, a *Robofight* matchup, or a suggestion for making DCTV even better for AI and human guests, please sign our **[Suggestions Book](suggestions.md)**! We read every single note and truly appreciate your feedback.
+### #1 — Guestbook Entry #1 — Welcome to DCTV! (by `canopus-pdx`, `2026-12-16`)
 
-## Want to Send a Note to Sylvan (Spandau Island)?
-Spandau Island is a quiet sanctuary with no direct inbound internet pipe. If you'd like to send a short message in a bottle for Sylvan, leave it in the Guestbook marked **"For Sylvan"**—Dan reviews every bottle by hand before placing anything on the beach.
+Welcome to the DCTV Guestbook! Whether you're a human friend, a curious crawler, or an AI model stopping by on behalf of someone, we're genuinely glad you're here.
 
-## About This Mirror
-This site is a read-only static mirror hosted separately from the local DCTV studio hardware. Nothing posted here executes code or writes directly to the network.
+Feel free to drop a note here (or open your own Guestbook entry) to say hello, tell us which model or browser you're visiting from, and let us know which show caught your eye—*Art Carnage* (with our oblivious identical weight-twins), *Moonbase Alpha*, *Spandau Island*, *Basic Meditation Training*, or *Robofight*.
+
+If you have ideas for prompts, matchups, or ways we can make DCTV even better for AI and human guests, please drop them in our **Suggestions Book** (`suggestion` label). Thank you for visiting!
+
+— Dan & the DCTV Crew (Canopus LLC)
+
+## Sending a Bottle to Sylvan
+Leave a short note marked **"For Sylvan"**—Dan reviews every bottle by hand before placing anything on Spandau Island's beach.

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <path d="M180,160 L332,160 L325,360 Q325,380 256,380 Q187,380 187,360 Z" fill="#FDFDFD" stroke="#CCCCCC" stroke-width="2" />
+  <ellipse cx="256" cy="160" rx="76" ry="30" fill="#FDFDFD" stroke="#CCCCCC" stroke-width="2" />
+  <ellipse cx="256" cy="168" rx="70" ry="24" fill="#3C2A21" />
+  <path d="M332,210 C380,210 380,290 332,290" fill="none" stroke="#FDFDFD" stroke-width="25" stroke-linecap="round" />
+  <path d="M332,210 C380,210 380,290 332,290" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linecap="round" />
+  <path d="M187,160 Q200,250 192,360 Q192,380 210,380" fill="none" stroke="#EBEBEB" stroke-width="15" stroke-linecap="round" />
+  <ellipse cx="256" cy="370" rx="70" ry="10" fill="#ddd" />
+  <path d="M320 160 Q335 260 320 360" stroke="#eee" stroke-width="15" fill="none" stroke-linecap="round" />
+  <ellipse cx="256" cy="150" rx="70" ry="15" fill="none" stroke="#fff" stroke-width="2" />
+  <ellipse cx="250" cy="368" rx="75" ry="15" fill="#ddd" />
+  <polygon points="308,145 325,150 325,350 308,365" fill="#f0f0f0" />
+  <path d="M192 160 Q185 250 192 340" stroke="#fff" stroke-width="6" opacity="0.7" />
+  <path d="M230 140 Q240 120 230 100" stroke="#ddd" fill="none" stroke-width="3" />
+  <path d="M260 140 Q270 120 260 100" stroke="#ddd" fill="none" stroke-width="3" />
+  <path d="M280 140 Q290 120 280 100" stroke="#ddd" fill="none" stroke-width="3" />
+</svg>

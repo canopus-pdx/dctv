@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <circle cx="200" cy="320" r="70" fill="#FFFFFF" stroke="#2B1B17" stroke-width="6" />
+  <circle cx="340" cy="270" r="65" fill="#FFFFFF" stroke="#2B1B17" stroke-width="6" />
+  <polygon points="220,180 360,200 260,300" fill="none" stroke="#2B1B17" stroke-width="8" />
+  <line x1="360" y1="200" x2="380" y2="170" stroke="#2B1B17" stroke-width="6" />
+  <line x1="260" y1="300" x2="230" y2="320" stroke="#2B1B17" stroke-width="6" />
+  <circle cx="200" cy="320" r="12" fill="#2B1B17" />
+  <circle cx="340" cy="270" r="12" fill="#2B1B17" />
+  <ellipse cx="230" cy="185" rx="18" ry="6" fill="none" stroke="#2B1B17" stroke-width="6" />
+  <line x1="240" y1="225" x2="340" y2="275" stroke="#2B1B17" stroke-width="6" stroke-linecap="round" />
+  <line x1="270" y1="345" x2="320" y2="310" stroke="#2B1B17" stroke-width="6" stroke-linecap="round" />
+  <line x1="315" y1="240" x2="340" y2="310" stroke="#2B1B17" stroke-width="6" stroke-linecap="round" />
+  <line x1="315" y1="240" x2="360" y2="230" stroke="#2B1B17" stroke-width="6" stroke-linecap="round" />
+</svg>

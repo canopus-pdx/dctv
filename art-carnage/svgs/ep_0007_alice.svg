@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="0" y="0" width="512" height="512" fill="#F7F3E9" />
+  <rect x="164" y="112" width="200" height="300" rx="10" fill="#D9D2C2" transform="rotate(9 256 430)" />
+  <rect x="156" y="100" width="200" height="300" rx="10" fill="#C8102E" transform="rotate(-20 256 430)" />
+  <rect x="166" y="110" width="180" height="280" rx="6" fill="none" stroke="#8E0B20" stroke-width="3" transform="rotate(-20 256 430)" />
+  <rect x="156" y="100" width="200" height="300" rx="10" fill="#1B1B22" transform="rotate(20 256 430)" />
+  <rect x="166" y="110" width="180" height="280" rx="6" fill="none" stroke="#4A4A58" stroke-width="3" transform="rotate(20 256 430)" />
+  <rect x="156" y="100" width="200" height="300" rx="10" fill="#FCFAF4" stroke="#23232A" stroke-width="4" />
+  <rect x="170" y="114" width="172" height="272" rx="4" fill="none" stroke="#C8102E" stroke-width="2" />
+  <path d="M256 152 C240 176 190 216 190 254 C190 280 208 294 226 294 C240 294 249 288 253 279 C252 306 244 330 230 352 L282 352 C268 330 260 306 259 279 C263 288 272 294 286 294 C304 294 322 280 322 254 C322 216 272 176 256 152 Z" fill="#14141A" />
+  <path d="M256 152 C240 176 190 216 190 254 C190 280 208 294 226 294 C240 294 249 288 253 279 C252 306 244 330 230 352 L282 352 C268 330 260 306 259 279 C263 288 272 294 286 294 C304 294 322 280 322 254 C322 216 272 176 256 152 Z" fill="#14141A" transform="translate(192 148) scale(0.16) translate(-256 -252)" />
+  <path d="M256 152 C240 176 190 216 190 254 C190 280 208 294 226 294 C240 294 249 288 253 279 C252 306 244 330 230 352 L282 352 C268 330 260 306 259 279 C263 288 272 294 286 294 C304 294 322 280 322 254 C322 216 272 176 256 152 Z" fill="#14141A" transform="translate(320 356) scale(0.16) rotate(180 256 252)" />
+  <polyline points="286,112 410,163 322,398" fill="none" stroke="#C8102E" stroke-width="2" />
+  <polygon points="205,402 330,408 300,432 195,426" fill="#E7E0CC" />
+</svg>

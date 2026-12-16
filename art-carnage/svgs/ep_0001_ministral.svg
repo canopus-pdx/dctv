@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <polygon points="256,300 198,80 324,80" fill="#EF9A54" />
+  <ellipse cx="236" cy="152" rx="60" ry="30" fill="url(#ministral_p1_apple_glow)" opacity="0.8" />
+  <polygon points="496,300 452,160 500,256" fill="#D75A4A" />
+  <polyline points="330,80 335,64" stroke="url(#ministral_p1_stem_tip)" stroke-width="6" fill="none" />
+  <polygon points="290,78 295,73 310,80" fill="#4A5D3B" />
+  <polygon points="305,68 309,63 312,70" fill="#4A5D3B" />
+  <line x1="300" y1="300" x2="198" y2="160" stroke="url(#ministral_p1_root_shadow)" stroke-width="12" />
+  <path d="M175 140 L190 135 M260 150 L285 155" stroke="#EF9A54" stroke-width="3.5" />
+  <circle cx="180" cy="120" r="8" fill="#F7E18C" opacity="0.6" />
+  <polygon points="350,45 390,70 420,80 400,160 370,120" fill="#E8A57F" stroke="#C47B47" stroke-width="2" />
+  <path d="M270,80 Q320,0 360,80 Q400,100 410,80 L395,150 Q350,180 350,150 Z" fill="#C8D4A8" opacity="0.7" />
+  <ellipse cx="260" cy="450" rx="25" ry="10" fill="#FFEAA7" stroke="#FFA500" stroke-width="3" />
+  <rect x="380" y="30" width="8" height="40" fill="none" stroke="rgba(192,64,0,0.7)" stroke-width="5" stroke-dasharray="2" />
+  <circle cx="330" cy="70" r="15" fill="#C8A24E" opacity="0.6" />
+  <polyline points="365,60 365,80 375,90 370,100" stroke="#FFDAB9" stroke-width="2" fill="none" />
+  <circle cx="300" cy="450" r="30" fill="#F29A2D" />
+  <path d="M160 180 L170 185 L175 175 L180 180 Z" fill="#4E3C2D" />
+  <polyline points="120,100 160,90 165,110" stroke="#B88F4A" stroke-width="3" fill="none" />
+  <ellipse cx="270" cy="200" rx="8" ry="5" fill="#CBD491" />
+  <line x1="320" y1="400" x2="360" y2="410" stroke="#F5D547" stroke-width="8" />
+</svg>

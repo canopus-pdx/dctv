@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <polygon points="150,320 362,320 330,380 182,380" fill="#5D4037" />
+  <rect x="254" y="150" width="6" height="170" fill="#8D6E63" />
+  <polygon points="260,160 340,310 260,310" fill="#FFFDF5" stroke="#DCDCDC" />
+  <polygon points="250,170 200,310 250,310" fill="#FDFBF0" stroke="#DCDCDC" />
+  <path d="M50,380 Q150,360 250,380 T450,380" stroke="#0077BE" fill="none" stroke-width="4" />
+  <path d="M70,395 Q170,375 270,395 T470,395" stroke="#0077BE" fill="none" stroke-width="4" />
+  <path d="M90,410 Q190,390 290,410 T490,410" stroke="#0077BE" fill="none" stroke-width="4" />
+  <polygon points="250,290 268,295 250,300" fill="#C0392B" />
+  <line x1="147" y1="325" x2="356" y2="325" stroke="#3E2723" stroke-width="3" />
+  <circle cx="190" cy="345" r="6" fill="#FDFEFE" />
+  <circle cx="220" cy="345" r="6" fill="#FDFEFE" />
+  <polyline points="380,120 390,130 400,120" fill="none" stroke="#666" stroke-width="3" />
+  <polyline points="410,150 420,160 430,150" fill="none" stroke="#666" stroke-width="3" />
+  <circle cx="200" cy="365" r="3" fill="#fff" />
+  <circle cx="310" cy="385" r="3" fill="#fff" />
+  <circle cx="250" cy="370" r="2" fill="#fff" />
+  <circle cx="160" cy="380" r="2" fill="#fff" />
+</svg>

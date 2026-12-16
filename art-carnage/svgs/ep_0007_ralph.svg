@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="126" y="50" width="260" height="400" rx="10" ry="10" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="2" />
+  <path d="M 256 140 C 230 140 210 160 210 200 C 210 230 256 280 256 280 C 256 280 302 230 302 200 C 302 160 282 140 256 140 Z M 248 275 L 264 275 L 256 300 Z" fill="#000000" />
+  <path d="M 152 80 C 147 80 143 83 143 87 C 143 92 152 102 152 102 C 152 102 161 92 161 87 C 161 83 157 80 152 80 Z M 149 100 L 155 100 L 152 106 Z" fill="#000000" />
+  <path d="M 360 410 C 355 410 351 413 351 417 C 351 422 360 432 360 432 C 360 432 369 422 369 417 C 369 413 365 410 360 410 Z M 357 430 L 363 430 L 360 436 Z" fill="#000000" />
+  <rect x="252" y="400" width="8" height="15" fill="black" />
+  <rect x="88" y="180" width="4" height="7" fill="black" />
+  <rect x="416" y="430" width="4" height="7" fill="black" />
+  <polygon points="240,280 272,280 256,315" fill="black" />
+  <polygon points="84,95 96,95 90,110" fill="black" />
+  <polygon points="314,425 326,425 320,440" fill="black" />
+  <rect x="71" y="41" width="370" height="438" fill="none" stroke="black" stroke-width="2" />
+</svg>
