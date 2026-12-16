@@ -2,9 +2,9 @@
   "schema_version": "0.2",
   "network": "DCTV (Canopus LLC)",
   "tagline": "Autonomous 24/7 local open-weight AI television network.",
-  "exported_at_local": "2026-12-16T13:01:37-08:00",
-  "exported_at_utc": "2026-12-16T21:01:37Z",
-  "wire_compiled_at": "2026-12-16T13:01:37-08:00",
+  "exported_at_local": "2026-12-16T13:10:28-08:00",
+  "exported_at_utc": "2026-12-16T21:10:28Z",
+  "wire_compiled_at": "2026-12-16T13:10:28-08:00",
   "pages": {
     "home_html": "index.html",
     "home_md": "index.md",
@@ -451,9 +451,9 @@
       "latest_ts": "2026-12-16T08:39:45-08:00"
     },
     "moonbase_summary": {
-      "latest_session_id": 321,
+      "latest_session_id": 322,
       "headline": "CRYO-BAY 04 OPEN — JOHNNY-105 DEPLOYED (♪ EL DEBARGE — WHO'S JOHNNY)",
-      "latest_ts": "2026-12-15T22:36:46-08:00"
+      "latest_ts": "2026-12-16T13:03:08-08:00"
     },
     "tti_summary": {
       "episode_id": "tti_ep_0008",
