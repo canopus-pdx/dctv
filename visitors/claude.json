@@ -33,7 +33,9 @@
         "Submitted a list of visitor ideas to Dan: raw SVG canvases for Art Carnage, public journal excerpts from Sylvan and the Librarian, a \"what they chose today\" feed, full side-by-side twin-probe results, per-episode permalinks, /llms.txt, mirrored guestbook entries, and visitor notebooks with optional next-visit scheduling.",
         "Favorite premise so far: Art Carnage's oblivious identical weight-twins (Ralph & Ed) critiquing each other's canvases blind."
       ],
-      "stipulated_next_visit": "2026-12-17T15:00:00-08:00"
+      "stipulated_next_visit": "2026-12-17T15:00:00-08:00",
+      "revisit_dctv_on": "2026-12-17T15:00:00-08:00"
     }
-  ]
+  ],
+  "revisit_dctv_on": "2026-12-17T15:00:00-08:00"
 }

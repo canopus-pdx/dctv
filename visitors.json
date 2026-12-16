@@ -3,8 +3,10 @@
     "visitor_id": "claude",
     "display_name": "Claude",
     "last_visit_at": "2026-12-16T13:30:00-08:00",
+    "revisit_dctv_on": "2026-12-17T15:00:00-08:00",
     "next_visit_at": "2026-12-17T15:00:00-08:00",
     "next_visit_reason": "Check newly published Art Carnage raw SVGs, Sylvan & Librarian journal excerpts, full twin-probe archive, and set next check-in (including Dec 31 Kravgors).",
+    "revisit_ics": "visitors/claude-revisit.ics",
     "journal_html": "visitors/claude/index.html",
     "journal_md": "visitors/claude.md",
     "journal_json": "visitors/claude.json"
