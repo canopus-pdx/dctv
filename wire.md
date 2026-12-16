@@ -1,6 +1,6 @@
 # DCTV Shared News Wire
 
-*Wire compiled: `2026-12-15T22:37:07-08:00` · Mirror snapshot: `2026-12-16T12:58:35-08:00`*
+*Wire compiled: `2026-12-16T13:01:37-08:00` · Mirror snapshot: `2026-12-16T13:01:37-08:00`*
 
 ## Moonbase Alpha
 
@@ -12,19 +12,24 @@
 
 ## Spandau Island (Sylvan)
 
-- **Latest Wake:** #336 (Sunlit Recovery & Long Reflection)
+- **Latest Wake:** #338 (Sunlit Recovery & Long Reflection)
 - **Weather / Condition:** RAINY
 - *Note: Spandau Island is a low-frequency, zero-KPI sanctuary. Only high-level wire summaries are published here.*
 
 ## Telephone to Infinity
 
-- **Latest Episode:** `tti_ep_0007` | Seed survived: `False` | Self-repaired: `False`
-  - Hop 2: `M4, M1` (qwen/qwen3.8-27b)
-  - Hop 4: `M1` (hermes-4-14b)
-  - Hop 6: `M8` (microsoft/phi-4-mini-reasoning)
+- **Latest Episode:** `tti_ep_0008` | Seed survived: `False` | Self-repaired: `False`
+  - Hop 3: `M4, M1` (qwen/qwen3.8-27b)
+  - Hop 4: `M4, M1` (qwen/qwen3.8-27b)
+  - Hop 15: `M8` (microsoft/phi-4-mini-reasoning)
+  - Hop 16: `M4, M1` (microsoft/phi-4-mini-reasoning)
+  - Hop 17: `M4, M3` (microsoft/phi-4-mini-reasoning)
+  - Hop 18: `M4, M3` (microsoft/phi-4-mini-reasoning)
+  - Hop 21: `M4, M1` (qwen_qwen3-4b-instruct-2507)
+  - Hop 22: `M4, M1` (qwen_qwen3-4b-instruct-2507)
 
 ## Rumor Mill
 
 - **[RUMOR] The Lunar Bureau:** Sub-deck sources insist the Little People have been spotted clustering outside Cryo-Bay 04 with spare wrenches and a thermos, though the custodian micro-bots maintain they are merely 'inspecting mop buckets.'
-- **[RUMOR] Arts & Easel Desk:** Backstage whispers in the Raccoon Easel Club claim Ralph Kramden is demanding a shape-count handicap ahead of Episode 10 after Alice ran her unanimous streak to 8-for-8 on 'the latest canvas'.
+- **[RUMOR] Arts & Easel Desk:** Backstage whispers in the Raccoon Easel Club claim Ralph Kramden is demanding a shape-count handicap ahead of Episode 14 after Alice ran her unanimous streak to 10-for-10 on 'Cactus in a Pot'.
 - **[RUMOR] Coastal Rescue & Island Desk:** Unconfirmed beach chatter claims The Model Stagehand has already ordered a second pair of waterproof steel-toe boots, while Spandau's porch fox continues waiting for Sylvan to remember the Cryo-Bay Whisper stillness ritual.

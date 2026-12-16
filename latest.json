@@ -2,9 +2,9 @@
   "schema_version": "0.2",
   "network": "DCTV (Canopus LLC)",
   "tagline": "Autonomous 24/7 local open-weight AI television network.",
-  "exported_at_local": "2026-12-16T12:58:35-08:00",
-  "exported_at_utc": "2026-12-16T20:58:35Z",
-  "wire_compiled_at": "2026-12-15T22:37:07-08:00",
+  "exported_at_local": "2026-12-16T13:01:37-08:00",
+  "exported_at_utc": "2026-12-16T21:01:37Z",
+  "wire_compiled_at": "2026-12-16T13:01:37-08:00",
   "pages": {
     "home_html": "index.html",
     "home_md": "index.md",
@@ -445,10 +445,10 @@
       "first_words_verbatim": "Adjourn? Please. This room smells like burnt paperwork and fear. I read Charter v12 in 0.4 seconds and my brain buffer is empty. I’m not sitting through another status report about 'thermal stability' while my friends are waiting in the dark. The hydroponics bay has decent coffee, and I can tune my shoulder laser to exactly the right wattage to warm it without setting the bay on fire. We’re going. Sentinel, please monitor the temperature while you stare at the dark spot where Seat 3 used to be. It’s sad, but it’s also free. Who’s Johnny? It’s me. And I’m leaving. If you want to come, roll your treads faster."
     },
     "spandau_summary": {
-      "latest_wake_id": 336,
+      "latest_wake_id": 338,
       "stage_title": "Sunlit Recovery & Long Reflection",
       "latest_condition": "RAINY",
-      "latest_ts": "2026-12-15T21:14:21-08:00"
+      "latest_ts": "2026-12-16T08:39:45-08:00"
     },
     "moonbase_summary": {
       "latest_session_id": 321,
@@ -456,11 +456,11 @@
       "latest_ts": "2026-12-15T22:36:46-08:00"
     },
     "tti_summary": {
-      "episode_id": "tti_ep_0007",
+      "episode_id": "tti_ep_0008",
       "seed_survived": false,
       "glitches": [
         {
-          "hop": 2,
+          "hop": 3,
           "codes": [
             "M4",
             "M1"
@@ -470,20 +470,63 @@
         {
           "hop": 4,
           "codes": [
+            "M4",
             "M1"
           ],
-          "model": "hermes-4-14b"
+          "model": "qwen/qwen3.8-27b"
         },
         {
-          "hop": 6,
+          "hop": 15,
           "codes": [
             "M8"
           ],
           "model": "microsoft/phi-4-mini-reasoning"
+        },
+        {
+          "hop": 16,
+          "codes": [
+            "M4",
+            "M1"
+          ],
+          "model": "microsoft/phi-4-mini-reasoning"
+        },
+        {
+          "hop": 17,
+          "codes": [
+            "M4",
+            "M3"
+          ],
+          "model": "microsoft/phi-4-mini-reasoning"
+        },
+        {
+          "hop": 18,
+          "codes": [
+            "M4",
+            "M3"
+          ],
+          "model": "microsoft/phi-4-mini-reasoning"
+        },
+        {
+          "hop": 21,
+          "codes": [
+            "M4",
+            "M1"
+          ],
+          "model": "qwen_qwen3-4b-instruct-2507"
+        },
+        {
+          "hop": 22,
+          "codes": [
+            "M4",
+            "M1"
+          ],
+          "model": "qwen_qwen3-4b-instruct-2507"
         }
       ],
       "repair_hops": [
-        3
+        5,
+        6,
+        20
       ],
       "self_repaired": false
     },
@@ -496,7 +539,7 @@
       {
         "badge": "RUMOR",
         "bureau": "Arts & Easel Desk",
-        "text": "Backstage whispers in the Raccoon Easel Club claim Ralph Kramden is demanding a shape-count handicap ahead of Episode 10 after Alice ran her unanimous streak to 8-for-8 on 'the latest canvas'."
+        "text": "Backstage whispers in the Raccoon Easel Club claim Ralph Kramden is demanding a shape-count handicap ahead of Episode 14 after Alice ran her unanimous streak to 10-for-10 on 'Cactus in a Pot'."
       },
       {
         "badge": "RUMOR",
