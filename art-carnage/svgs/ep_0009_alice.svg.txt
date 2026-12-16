@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <defs><linearGradient id="alice_p2_env" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e84545" /><stop offset="1" stop-color="#f9b234" /></linearGradient></defs>
+  <path d="M256 78 C332 78 372 150 360 232 C351 292 300 332 276 342 L236 342 C212 332 161 292 152 232 C140 150 180 78 256 78 Z" fill="url(#alice_p2_env)" stroke="#a32020" stroke-width="2" />
+  <path d="M256 78 C228 150 218 250 240 342" fill="none" stroke="#a32020" stroke-width="2" opacity="0.7" />
+  <path d="M256 78 C256 160 256 260 256 342" fill="none" stroke="#a32020" stroke-width="2" opacity="0.7" />
+  <path d="M256 78 C284 150 294 250 272 342" fill="none" stroke="#a32020" stroke-width="2" opacity="0.7" />
+  <polygon points="232,402 280,402 272,442 240,442" fill="#8b5a2b" stroke="#5a3a1a" stroke-width="2" />
+  <line x1="240" y1="342" x2="236" y2="402" stroke="#6b4423" stroke-width="2" />
+  <line x1="272" y1="342" x2="276" y2="402" stroke="#6b4423" stroke-width="2" />
+  <line x1="256" y1="342" x2="256" y2="402" stroke="#6b4423" stroke-width="2" />
+  <polyline points="60,150 75,140 90,150" fill="none" stroke="#555" stroke-width="2" />
+  <polyline points="400,120 412,112 424,120" fill="none" stroke="#555" stroke-width="2" />
+  <path d="M70 430 q10 -20 30 -16 q12 -22 36 -10 q22 -6 26 14 q16 4 8 18 Z" fill="#ffffff" opacity="0.7" />
+</svg>

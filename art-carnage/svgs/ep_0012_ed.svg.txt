@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="180" y="350" width="160" height="40" rx="20" fill="#5D4037" />
+  <path d="M180 360 L240 310 L260 330 L200 380 Z" fill="#795548" />
+  <path d="M332 360 L272 310 L252 330 L292 380 Z" fill="#795548" />
+  <ellipse cx="256" cy="350" rx="70" ry="30" fill="#B71C1C" />
+  <ellipse cx="256" cy="345" rx="50" ry="20" fill="#E64A19" />
+  <path d="M190 340 C210 250, 240 200, 256 180 C272 200, 300 250, 320 340 Z" fill="#FF4500" />
+  <path d="M210 340 C230 280, 245 240, 256 220 C267 240, 280 280, 300 340 Z" fill="#FFA500" />
+  <path d="M230 340 C245 310, 250 280, 256 270 C262 280, 267 310, 280 340 Z" fill="#FFFF00" />
+  <circle cx="240" cy="170" r="3" fill="#FFD700" />
+  <circle cx="280" cy="150" r="2" fill="#FFD700" />
+  <circle cx="260" cy="130" r="4" fill="#FFD700" />
+  <line x1="200" y1="360" x2="240" y2="365" stroke="#3a2618" stroke-width="3" />
+  <line x1="270" y1="368" x2="310" y2="363" stroke="#3a2618" stroke-width="3" />
+  <circle cx="240" cy="160" r="2" fill="#ffcc00" />
+  <circle cx="275" cy="140" r="3" fill="#ffcc00" />
+  <circle cx="265" cy="120" r="2" fill="#ffcc00" />
+</svg>

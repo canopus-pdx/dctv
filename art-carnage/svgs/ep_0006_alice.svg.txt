@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <defs><radialGradient id="alice_p1_skin" cx="0.36" cy="0.3" r="0.82"><stop offset="0" stop-color="#F04A3A" /><stop offset="0.55" stop-color="#C8172B" /><stop offset="1" stop-color="#7A0A1C" /></radialGradient></defs>
+  <ellipse cx="268" cy="452" rx="172" ry="24" fill="#C9BCA2" opacity="0.5" />
+  <path d="M 256 200 C 200 158, 118 182, 116 270 C 114 358, 182 434, 256 434 C 330 434, 398 358, 396 270 C 394 182, 312 158, 256 200 Z" fill="url(#alice_p1_skin)" />
+  <path d="M 396 270 C 398 358, 330 434, 256 434 C 306 410, 352 348, 356 262 C 358 212, 332 178, 300 166 C 352 174, 394 202, 396 270 Z" fill="#5E0616" opacity="0.45" />
+  <path d="M 166 240 C 174 206, 202 186, 238 184 C 214 200, 194 222, 186 252 C 178 260, 170 254, 166 240 Z" fill="#FFD8CC" opacity="0.5" />
+  <circle cx="212" cy="212" r="11" fill="#FFF6EE" opacity="0.72" />
+  <path d="M 256 202 C 252 178, 248 156, 264 136" fill="none" stroke="#4A2A16" stroke-width="9" stroke-linecap="round" />
+  <path d="M 266 150 C 300 116, 358 114, 384 138 C 354 170, 300 178, 266 150 Z" fill="#3E7A34" />
+  <path d="M 272 152 C 306 140, 344 132, 378 138" fill="none" stroke="#2A5424" stroke-width="3" stroke-linecap="round" />
+  <path d="M 256 200 C 244 208, 240 220, 244 232" fill="none" stroke="#7A0A1C" stroke-width="6" stroke-linecap="round" opacity="0.6" />
+</svg>

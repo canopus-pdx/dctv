@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <path d="M0 0 L512 0 L512 260 Q350 290 150 250 T0 270 Z" fill="#8ecae6" opacity="0.35" />
+  <circle cx="380" cy="130" r="65" fill="#ffb703" opacity="0.45" />
+  <circle cx="380" cy="130" r="45" fill="#fb8500" opacity="0.5" />
+  <path d="M0 310 Q120 240 250 300 T512 280 L512 512 L0 512 Z" fill="#52b69a" opacity="0.4" />
+  <path d="M0 390 Q180 310 320 400 T512 370 L512 512 L0 512 Z" fill="#1d7a68" opacity="0.5" />
+  <path d="M0 460 Q150 410 300 470 T512 440 L512 512 L0 512 Z" fill="#081c15" opacity="0.55" />
+  <path d="M140 460 L135 360 L145 360 Z" fill="#3a2e24" opacity="0.65" />
+  <ellipse cx="140" cy="330" rx="45" ry="55" fill="#2d6a4f" opacity="0.5" />
+  <ellipse cx="120" cy="310" rx="30" ry="40" fill="#40916c" opacity="0.45" />
+  <ellipse cx="160" cy="320" rx="35" ry="45" fill="#52b788" opacity="0.45" />
+  <circle cx="180" cy="100" r="35" fill="#ffffff" opacity="0.3" />
+  <circle cx="280" cy="160" r="45" fill="#ffffff" opacity="0.25" />
+  <circle cx="90" cy="190" r="25" fill="#ffffff" opacity="0.3" />
+  <ellipse cx="125" cy="295" rx="30" ry="28" fill="#7fb88f" fill-opacity="0.55" />
+  <ellipse cx="152" cy="322" rx="32" ry="30" fill="#86c296" fill-opacity="0.5" />
+  <ellipse cx="108" cy="330" rx="26" ry="28" fill="#6fae84" fill-opacity="0.45" />
+  <ellipse cx="255" cy="430" rx="210" ry="34" fill="#ffffff" fill-opacity="0.12" />
+  <ellipse cx="300" cy="120" rx="62" ry="34" fill="#ffffff" fill-opacity="0.15" />
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <defs><linearGradient id="alice_p2_sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151233" /><stop offset="0.6" stop-color="#4a2c52" /><stop offset="1" stop-color="#e8945a" /></linearGradient><linearGradient id="alice_p2_wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8945a" /><stop offset="1" stop-color="#1a1230" /></linearGradient></defs>
+  <rect x="0" y="0" width="512" height="360" fill="url(#alice_p2_sky)" />
+  <circle cx="360" cy="250" r="46" fill="#ffd9a0" opacity="0.9" />
+  <rect x="0" y="360" width="512" height="152" fill="url(#alice_p2_wat)" />
+  <line x1="0" y1="360" x2="512" y2="360" stroke="#ffb070" stroke-width="2" opacity="0.6" />
+  <path d="M0 414 C60 414 90 470 120 470 Q256 430 392 470 C422 470 452 414 512 414" fill="none" stroke="#ff9a55" stroke-width="3" opacity="0.25" />
+  <rect x="113" y="400" width="14" height="70" fill="#ff9a55" opacity="0.18" />
+  <rect x="385" y="400" width="14" height="70" fill="#ff9a55" opacity="0.18" />
+  <polygon points="0,306 512,306 512,320 0,320" fill="#0d0a14" />
+  <rect x="113" y="180" width="14" height="140" fill="#0d0a14" />
+  <rect x="385" y="180" width="14" height="140" fill="#0d0a14" />
+  <path d="M0 306 C60 306 90 200 120 200 Q256 300 392 200 C422 200 452 306 512 306" fill="none" stroke="#0d0a14" stroke-width="4" />
+  <line x1="180" y1="252" x2="180" y2="306" stroke="#0d0a14" stroke-width="2" />
+  <line x1="256" y1="290" x2="256" y2="306" stroke="#0d0a14" stroke-width="2" />
+  <line x1="330" y1="252" x2="330" y2="306" stroke="#0d0a14" stroke-width="2" />
+  <circle cx="58" cy="44" r="1.4" fill="#f4efe6" opacity="0.85" />
+  <circle cx="126" cy="72" r="1.0" fill="#f4efe6" opacity="0.6" />
+  <circle cx="208" cy="34" r="1.2" fill="#f4efe6" opacity="0.75" />
+  <circle cx="300" cy="58" r="1.0" fill="#f4efe6" opacity="0.55" />
+  <circle cx="430" cy="46" r="1.3" fill="#f4efe6" opacity="0.8" />
+  <circle cx="472" cy="96" r="0.9" fill="#f4efe6" opacity="0.5" />
+  <ellipse cx="360" cy="250" rx="64" ry="64" fill="#f6e3b8" opacity="0.16" />
+  <ellipse cx="360" cy="342" rx="30" ry="3" fill="#f3d9a8" opacity="0.6" />
+  <ellipse cx="360" cy="366" rx="22" ry="2.4" fill="#f3d9a8" opacity="0.5" />
+  <ellipse cx="360" cy="392" rx="15" ry="2" fill="#f3d9a8" opacity="0.42" />
+  <ellipse cx="360" cy="418" rx="9" ry="1.5" fill="#f3d9a8" opacity="0.34" />
+  <ellipse cx="360" cy="446" rx="5" ry="1.1" fill="#f3d9a8" opacity="0.26" />
+</svg>
