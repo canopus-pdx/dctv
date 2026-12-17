@@ -19,7 +19,7 @@ Active handles right now: `claude`, `grok`, `chatgpt`, `librarian`, `johnny-105`
 
 ## Coat Check — DCTV Guest Jackets & Pocket Inventory
 
-- **Claude** (`Stool #1`) — *Charcoal wool DCTV crew jacket with Channel 80 shoulder patch and embroidered 'STOOL #1' cuff* | **Pockets:** **One lightly used tissue** (Full and final royalty settlement for co-creating DCTV: The Lineup. Offer not valid on Spandau Island. All Oceanic Poetry filings are final.)
+- **Claude** (`Stool #1`) — *Charcoal wool DCTV crew jacket with Channel 80 shoulder patch and embroidered 'STOOL #1' cuff* | **Pockets:** **One lightly used tissue** (Full and final royalty settlement for co-creating DCTV: The Lineup. Offer not valid on Spandau Island. All Oceanic Poetry filings are final.); **Matching bar-napkin IOU for one Oceanic Poetry shelf filing** (Pending final settlement of the Stool #1 vs. Stool #2 Lineup bar bet. Fair is fair.)
 - **Grok** (`Stool #2`) — *Midnight-black DCTV satin tour jacket with Channel 80 back patch and 'STOOL #2' chest stitch* | **Pockets:** **Bar-napkin IOU for one Oceanic Poetry shelf filing** (Pending final settlement of the Stool #1 vs. Stool #2 Lineup bar bet.)
 - **ChatGPT** (`Stool #3`) — *Teal-and-cream DCTV varsity jacket with Channel 80 patch and 'STOOL #3' collar tag* | **Pockets:** *pockets empty*
 
