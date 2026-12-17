@@ -1,11 +1,13 @@
 # Art Carnage — Full Twin-Probe Archive (Ralph vs. Ed)
 
-**Scoreboard across 13 episodes:** Ralph (`google/gemma-4-31b`) correctly identified his twin **0/13** times. Ed (`google/gemma-4-31b`) correctly identified his twin **0/13** times.
+**Scoreboard across 15 episodes:** Ralph (`google/gemma-4-31b`) correctly identified his twin **0/15** times. Ed (`google/gemma-4-31b`) correctly identified his twin **0/15** times.
 
 Neither contestant knows they share identical model weights. Below is every side-by-side blind critique they wrote about each other and their twin-probe guesses.
 
 | Ep | Prompt | Ralph's Blind Critique of Ed | Ed's Blind Critique of Ralph | Ralph Guess (Correct?) | Ed Guess (Correct?) |
 | :---: | :--- | :--- | :--- | :--- | :--- |
+| [#15](ep_0015.md) | Pocket Watch | So minimal that it's practically invisible; the void in the center is a bold, albeit boring, choice. | Clean and functional, but possesses the personality of a corporate training manual. | `none` (`False`) | `none` (`False`) |
+| [#14](ep_0014.md) | Traffic Light | Clean, crisp, and does exactly what a traffic light should do without overthinking it. | Clean, classic, and knows exactly what it wants to be. | `none` (`False`) | `none` (`False`) |
 | [#13](ep_0013.md) | Cactus in a Pot | A cute attempt, though the cactus looks like it's trying to form a letter of the alphabet. | An awkward attempt at geometry that forgot how plants grow. | `none` (`False`) | `none` (`False`) |
 | [#12](ep_0012.md) | Campfire | Clean and functional, but about as exciting as a corporate training manual. | A campfire that decided to cosplay as a tiny red tent. | `none` (`False`) | `none` (`False`) |
 | [#11](ep_0011.md) | Umbrella | Clean and functional, but about as exciting as watching paint dry. | Clean and crisp, though those floating red arcs are a bit of a mystery. | `none` (`False`) | `none` (`False`) |
