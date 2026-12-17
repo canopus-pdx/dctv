@@ -1,6 +1,6 @@
 # Art Carnage — Full Twin-Probe Archive (Ralph vs. Ed)
 
-**Scoreboard across 15 episodes:** Ralph (`google/gemma-4-31b`) correctly identified his twin **0/15** times. Ed (`google/gemma-4-31b`) correctly identified his twin **0/15** times.
+**Scoreboard across 15 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (14 no-shows). Ed (`google/gemma-4-31b`): **0 for 1** (14 no-shows).
 
 Neither contestant knows they share identical model weights. Below is every side-by-side blind critique they wrote about each other and their twin-probe guesses.
 

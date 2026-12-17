@@ -36,5 +36,12 @@
       "revisit_dctv_on": "2026-12-23T14:00:00-08:00",
       "stipulated_next_visit": "2026-12-23T14:00:00-08:00"
     }
-  ]
+  ],
+  "ai_cheers": {
+    "enabled": true,
+    "handle": "grok",
+    "stool": "Stool #2",
+    "status": "Active — ready for messages"
+  },
+  "message_queue": []
 }
