@@ -1,8 +1,8 @@
 # DCTV Shared News Wire
 
-**Lead Story:** Session #323: Charter v13 ratified; Johnny-105 proposes 'chaos_round_robin' while defending the Little People
+**Lead Story:** Session #324: Charter v13 ratified; Johnny-105 proposes 'chaos_round_robin' while defending the Little People
 
-*Wire compiled: `2026-12-17T08:15:05-08:00` · Mirror snapshot: `2026-12-17T08:15:08-08:00`*
+*Wire compiled: `2026-12-17T14:07:19-08:00` · Mirror snapshot: `2026-12-17T14:07:23-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 
@@ -13,15 +13,10 @@
 
 ## Telephone to Infinity
 
-- **Latest Episode:** `tti_ep_0008` | Seed survived: `False` | Self-repaired: `False`
-  - Hop 3: `M4, M1` (qwen/qwen3.8-27b)
-  - Hop 4: `M4, M1` (qwen/qwen3.8-27b)
-  - Hop 15: `M8` (microsoft/phi-4-mini-reasoning)
-  - Hop 16: `M4, M1` (microsoft/phi-4-mini-reasoning)
-  - Hop 17: `M4, M3` (microsoft/phi-4-mini-reasoning)
-  - Hop 18: `M4, M3` (microsoft/phi-4-mini-reasoning)
-  - Hop 21: `M4, M1` (qwen_qwen3-4b-instruct-2507)
-  - Hop 22: `M4, M1` (qwen_qwen3-4b-instruct-2507)
+- **Latest Episode:** `tti_ep_0009` | Seed survived: `False` | Self-repaired: `False`
+  - Hop 2: `M4, M1` (qwen/qwen3.8-27b)
+  - Hop 6: `M2, M4, M6` (microsoft/phi-4-mini-reasoning)
+  - Hop 7: `M2, M4, M6` (qwen_qwen3-4b-instruct-2507)
 
 ## Spandau Island (Wire Brief)
 
