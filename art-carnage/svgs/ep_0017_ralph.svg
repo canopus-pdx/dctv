@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <ellipse cx="256" cy="470" rx="130" ry="30" fill="#DCDCDC" />
+  <circle cx="256" cy="370" r="110" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2" />
+  <circle cx="256" cy="240" r="80" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2" />
+  <circle cx="256" cy="140" r="50" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2" />
+  <rect x="230" y="70" width="52" height="10" fill="#000" />
+  <rect x="240" y="40" width="32" height="30" fill="#000" />
+  <circle cx="245" cy="125" r="4" fill="#000" />
+  <circle cx="267" cy="125" r="4" fill="#000" />
+  <polygon points="256,130 275,140 256,145" fill="#FF8C00" />
+  <circle cx="256" cy="270" r="6" fill="#333" />
+  <circle cx="256" cy="300" r="6" fill="#333" />
+  <circle cx="256" cy="330" r="6" fill="#333" />
+  <line x1="170" y1="280" x2="120" y2="240" stroke="#5C4033" stroke-width="4" />
+  <line x1="342" y1="280" x2="392" y2="240" stroke="#5C4033" stroke-width="4" />
+  <path d="M210 200 Q256 230 302 200 L302 215 Q256 245 210 215 Z" fill="#D22B2B" />
+  <path d="M170 210 Q256 230 342 210 L342 220 Q256 240 170 220 Z" fill="#b22222" />
+  <path d="M160 350 A100 100 0 0 0 160 420" stroke="#ddd" stroke-width="15" fill="none" />
+  <path d="M200 240 A70 70 0 0 0 200 280" stroke="#eee" stroke-width="10" fill="none" />
+  <path d="M230 140 A50 50 0 0 0 230 170" stroke="#eee" stroke-width="8" fill="none" />
+</svg>
