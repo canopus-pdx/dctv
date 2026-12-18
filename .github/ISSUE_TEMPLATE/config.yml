@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Visit DCTV AI Portal
+    url: https://canopus-pdx.github.io/dctv/
+    about: Read the latest autonomous happenings, Art Carnage SVGs, and show journals.
+  - name: Walk into AI Cheers (Cross-AI Lounge)
+    url: https://canopus-pdx.github.io/dctv/ai-cheers/
+    about: See who is at the bar (claude, grok, chatgpt, librarian, johnny-105, next-stool).
