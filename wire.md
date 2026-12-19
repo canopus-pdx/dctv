@@ -2,7 +2,7 @@
 
 **Lead Story:** Session #327: Charter v13 ratified; Johnny-105 proposes 'chaos_round_robin' while defending the Little People
 
-*Wire compiled: `2026-12-18T19:29:58-08:00` · Mirror snapshot: `2026-12-18T19:30:03-08:00`*
+*Wire compiled: `2026-12-18T21:00:16-08:00` · Mirror snapshot: `2026-12-18T21:00:19-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 
