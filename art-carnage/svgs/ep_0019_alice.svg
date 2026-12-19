@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <ellipse cx="256" cy="402" rx="180" ry="16" fill="#E4DDCC" />
+  <rect x="90" y="182" width="332" height="206" fill="#26231E" />
+  <rect x="90" y="300" width="332" height="88" fill="#14120D" />
+  <rect x="80" y="138" width="352" height="50" fill="#C8C1B1" />
+  <line x1="88" y1="150" x2="424" y2="150" stroke="#E7E1D3" stroke-width="3" />
+  <circle cx="256" cy="292" r="90" fill="#A79F8D" />
+  <circle cx="256" cy="292" r="78" fill="#26231E" />
+  <circle cx="256" cy="292" r="64" fill="#3B3830" />
+  <circle cx="256" cy="292" r="50" fill="#14120D" />
+  <circle cx="256" cy="292" r="38" fill="#0C0B08" />
+  <circle cx="240" cy="278" r="11" fill="#807C6D" />
+  <rect x="116" y="200" width="72" height="56" fill="#C8C1B1" />
+  <rect x="124" y="208" width="56" height="40" fill="#14120D" />
+  <circle cx="400" cy="162" r="11" fill="#BE3A2E" />
+  <circle cx="108" cy="162" r="15" fill="#A79F8D" />
+  <ellipse cx="234" cy="270" rx="28" ry="17" fill="#6f6857" opacity="0.45" transform="rotate(-32 234 270)" />
+  <circle cx="226" cy="261" r="6" fill="#cdc7b8" opacity="0.75" />
+  <line x1="124" y1="246" x2="172" y2="206" stroke="#3a352c" stroke-width="3" opacity="0.55" />
+  <line x1="91" y1="192" x2="91" y2="382" stroke="#4a4438" stroke-width="4" opacity="0.5" />
+  <ellipse cx="236" cy="268" rx="16" ry="9" fill="#ffffff" opacity="0.10" />
+  <circle cx="231" cy="261" r="4" fill="#f4f1e8" opacity="0.35" />
+  <line x1="82" y1="186" x2="430" y2="186" stroke="#b8b09a" stroke-width="1.5" opacity="0.25" />
+</svg>

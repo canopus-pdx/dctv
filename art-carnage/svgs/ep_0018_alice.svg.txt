@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <defs><linearGradient id="alice_p2_wood" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8792a" /><stop offset="0.5" stop-color="#e0a04a" /><stop offset="1" stop-color="#9c5a1c" /></linearGradient></defs>
+  <path d="M256 195 C320 195 345 235 340 275 C337 300 320 305 320 315 C320 325 360 335 360 380 C360 430 320 460 256 460 C192 460 152 430 152 380 C152 335 192 325 192 315 C192 305 175 300 172 275 C167 235 192 195 256 195 Z" fill="url(#alice_p2_wood)" stroke="#3a2410" stroke-width="3" />
+  <circle cx="256" cy="300" r="44" fill="none" stroke="#6b3f12" stroke-width="3" />
+  <circle cx="256" cy="300" r="36" fill="#1a0f05" />
+  <rect x="240" y="70" width="32" height="130" fill="#4a2f15" />
+  <polygon points="238,72 274,72 282,22 230,22" fill="#2e1c0c" />
+  <line x1="246" y1="40" x2="246" y2="400" stroke="#d9d2c5" stroke-width="1" />
+  <line x1="253" y1="40" x2="253" y2="400" stroke="#d9d2c5" stroke-width="1" />
+  <line x1="260" y1="40" x2="260" y2="400" stroke="#d9d2c5" stroke-width="1" />
+  <line x1="267" y1="40" x2="267" y2="400" stroke="#d9d2c5" stroke-width="1" />
+  <rect x="228" y="392" width="56" height="12" fill="#2e1c0c" />
+  <line x1="240" y1="110" x2="272" y2="110" stroke="#8a6a3a" stroke-width="1" />
+  <line x1="240" y1="140" x2="272" y2="140" stroke="#8a6a3a" stroke-width="1" />
+  <line x1="240" y1="170" x2="272" y2="170" stroke="#8a6a3a" stroke-width="1" />
+  <ellipse cx="205" cy="370" rx="26" ry="46" fill="#ffffff" opacity="0.12" />
+  <circle cx="224" cy="36" r="4" fill="#241a10" />
+  <circle cx="224" cy="52" r="4" fill="#241a10" />
+  <circle cx="224" cy="68" r="4" fill="#241a10" />
+  <circle cx="288" cy="36" r="4" fill="#241a10" />
+  <circle cx="288" cy="52" r="4" fill="#241a10" />
+  <circle cx="288" cy="68" r="4" fill="#241a10" />
+  <ellipse cx="212" cy="250" rx="20" ry="38" fill="#f0c98a" opacity="0.35" />
+  <line x1="230" y1="392" x2="282" y2="392" stroke="#e9c98a" stroke-width="1.5" opacity="0.6" />
+</svg>

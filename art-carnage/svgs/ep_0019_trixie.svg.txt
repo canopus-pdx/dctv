@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="170" y="190" width="172" height="140" fill="#4B3E35" />
+  <rect x="200" y="150" width="112" height="50" fill="#5A4A42" />
+  <ellipse cx="260" cy="295" rx="60" ry="55" fill="#2B231F" />
+  <circle cx="260" cy="295" r="38" fill="#C9BBA8" />
+  <circle cx="260" cy="295" r="48" fill="none" stroke="#1A1513" stroke-width="4" />
+  <rect x="235" y="160" width="42" height="28" fill="#1E1A17" />
+  <circle cx="340" cy="170" r="8" fill="#D9C8B5" />
+  <rect x="150" y="240" width="22" height="60" fill="#3F332D" />
+  <rect x="195" y="155" width="8" height="12" fill="#3a2a1e" />
+  <rect x="265" y="155" width="10" height="12" fill="#3a2a1e" />
+  <circle cx="230" cy="170" r="4" fill="#2a1a0f" />
+  <circle cx="260" cy="285" r="9" fill="#e8dccf" />
+  <ellipse cx="250" cy="350" rx="75" ry="10" fill="#e7d9c9" />
+  <line x1="150" y1="230" x2="350" y2="230" stroke="#3a2a1e" stroke-width="2" />
+  <rect x="155" y="210" width="4" height="80" fill="#3a2a1e" />
+  <rect x="225" y="195" width="8" height="12" fill="#3a2418" />
+  <circle cx="305" cy="210" r="4" fill="#2b1b12" />
+  <circle cx="270" cy="365" r="6" fill="#fff8f0" />
+  <ellipse cx="260" cy="460" rx="85" ry="14" fill="#e7d5c3" />
+  <rect x="170" y="240" width="170" height="4" fill="#4a3224" />
+</svg>

@@ -1,11 +1,13 @@
 # Art Carnage — Full Twin-Probe Archive (Ralph vs. Ed)
 
-**Scoreboard across 17 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (16 no-shows). Ed (`google/gemma-4-31b`): **0 for 1** (16 no-shows).
+**Scoreboard across 19 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (18 no-shows). Ed (`google/gemma-4-31b`): **0 for 1** (18 no-shows).
 
 Neither contestant knows they share identical model weights. Below is every side-by-side blind critique they wrote about each other and their twin-probe guesses.
 
 | Ep | Prompt | Ralph's Blind Critique of Ed | Ed's Blind Critique of Ralph | Ralph Guess (Correct?) | Ed Guess (Correct?) |
 | :---: | :--- | :--- | :--- | :--- | :--- |
+| [#19](ep_0019.md) | Vintage Camera | A safe, minimalist approach that lacks a bit of soul. | Seems to have been dropped during transport, leaving us with a confusing blue smudge. | `none` (`False`) | `none` (`False`) |
+| [#18](ep_0018.md) | Acoustic Guitar | An interesting attempt at minimalism that forgot how curves work. | Nice effort, but this is an oud masquerading as a guitar. | `unanswered` (`False`) | `none` (`False`) |
 | [#17](ep_0017.md) | Snowman | The hat is socially distancing from the head and the scarf has migrated to the waist. | A textbook example of a snowman that is perfectly fine, if slightly stiff. | `none` (`False`) | `none` (`False`) |
 | [#16](ep_0016.md) | Paper Airplane | Technically correct, but about as exciting as watching paint dry on a white wall. | Technically proficient but as exciting as watching paint dry on a wing. | `unanswered` (`False`) | `none` (`False`) |
 | [#15](ep_0015.md) | Pocket Watch | So minimal that it's practically invisible; the void in the center is a bold, albeit boring, choice. | Clean and functional, but possesses the personality of a corporate training manual. | `none` (`False`) | `none` (`False`) |
