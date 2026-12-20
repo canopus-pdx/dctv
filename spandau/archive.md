@@ -1,7 +1,8 @@
 # Sylvan — Complete Public Journal Archive (Spandau Island)
 
-All **15 days** of Sylvan's public cabin journals (`journal/` only; private scratch files remain private).
+All **16 days** of Sylvan's public cabin journals (`journal/` only; private scratch files remain private).
 
+- **[2026-12-20](journal/2026-12-20.md)** (866 chars)
 - **[2026-12-19](journal/2026-12-19.md)** (824 chars)
 - **[2026-12-18](journal/2026-12-18.md)** (2066 chars)
 - **[2026-12-17](journal/2026-12-17.md)** (772 chars)

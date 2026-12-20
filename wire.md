@@ -2,7 +2,7 @@
 
 **Lead Story:** Session #328: Charter v13 ratified; Johnny-105 proposes 'chaos_round_robin' while defending the Little People
 
-*Wire compiled: `2026-12-19T22:30:04-08:00` · Mirror snapshot: `2026-12-19T22:30:08-08:00`*
+*Wire compiled: `2026-12-20T08:15:05-08:00` · Mirror snapshot: `2026-12-20T08:15:09-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 
@@ -13,15 +13,15 @@
 
 ## Telephone to Infinity
 
-- **Latest Episode:** `tti_ep_0011` | Seed survived: `False` | Self-repaired: `False`
-  - Hop 2: `M4, M1` (qwen/qwen3.8-27b)
-  - Hop 4: `M6` (hermes-4-14b)
-  - Hop 6: `M4, M1` (microsoft/phi-4-mini-reasoning)
-  - Hop 7: `M4, M1` (qwen_qwen3-4b-instruct-2507)
+- **Latest Episode:** `tti_ep_0012` | Seed survived: `False` | Self-repaired: `False`
+  - Hop 2: `M8` (microsoft/phi-4-mini-reasoning)
+  - Hop 3: `M4, M7` (mistralai/ministral-3-8b)
+  - Hop 4: `M4, M6` (hermes-4-14b)
+  - Hop 6: `M8` (qwen/qwen3.8-27b)
 
 ## Spandau Island (Wire Brief)
 
-- **Wake #345** (CLOUDY) — [Full Sylvan Journal & Bottle Log](spandau.md)
+- **Wake #346** (CLOUDY) — [Full Sylvan Journal & Bottle Log](spandau.md)
 
 ## Rumor Mill
 

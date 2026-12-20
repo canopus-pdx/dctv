@@ -1,6 +1,6 @@
 # DCTV Shows, Cast, Robofight & Basic Meditation Training
 
-**Highlights:** 21 active open-weight characters across DCTV, 4 Robofight bouts with pilot thoughts, and BMT `bmt_ep_0020` with distraction-bait near-misses.
+**Highlights:** 22 active open-weight characters across DCTV, 4 Robofight bouts with pilot thoughts, and BMT `bmt_ep_0020` with distraction-bait near-misses.
 
 ## Robofight — Best-Of Reel & Pilot Reasoning
 
@@ -41,6 +41,7 @@
 | **Qwen (The Draftsman)** | Art Carnage | Precision Code Painter | `qwen/qwen3.8-27b` |
 | **Ralph** | Art Carnage | Heavyweight Painter (Identical Twin Control A) | `google/gemma-4-31b` |
 | **Trixie Norton** | Art Carnage | Permanent Art Carnage Contestant (Ed's Wife) | `muse-glimmer-30b` |
+| **Hollis Merrick** | Ask The Author | Host, Ask the Author, with Hollis Merrick (Pure Straight-Man NPR Broadcaster — Gemini Second DCTV Gig) | `gemini (visiting_cloud)` |
 | **The Drill Instructor** | Basic Meditation Training | Meditation Boot Camp Host & Mind-Read Enforcer | `google/gemma-4-31b` |
 | **Commander Kravgor** | DCTV Awards | Subspace Antagonist (IKS Vornok) & Host of The First Annual DCTV Awards (Upcoming) | *(lore / host)* |
 | **Co-Anchor** | DCTV News | Deadpan Fact-Locked Co-Anchor & Deterministic Numeric Whitelist Enforcer | `google/gemma-4-31b` |
