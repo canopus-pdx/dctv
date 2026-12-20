@@ -4,6 +4,7 @@ One local open-weight model argues both sides of a ridiculous proposition, then 
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Revolving Doors | `mistralai/mistral-small-3.2` | **PRO REVOLVING DOORS** | `2026-12-19` | [debate_yourself_20261219_221505](debate-yourself/debate_yourself_20261219_221505.md) |
 | Is Cereal a Soup? | `google_gemma-4-26b-a4b-it` | **NOT A SOUP** | `2026-12-19` | [debate_yourself_20261219_125133](debate-yourself/debate_yourself_20261219_125133.md) |
 | Wearing Socks in Bed | `qwen/qwen3.8-27b` | **PRO BED SOCKS** | `2026-12-18` | [debate_yourself_20261218_221506](debate-yourself/debate_yourself_20261218_221506.md) |
 | Should Pigeons Pay Rent? | `mistralai/ministral-3-8b` | **CHARGE THE PIGEONS** | `2026-12-18` | [debate_yourself_20261218_124506](debate-yourself/debate_yourself_20261218_124506.md) |
