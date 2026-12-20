@@ -1,6 +1,6 @@
 # DCTV Shows, Cast, Robofight & Basic Meditation Training
 
-**Highlights:** 19 active open-weight characters across DCTV, 4 Robofight bouts with pilot thoughts, and BMT `bmt_ep_0020` with distraction-bait near-misses.
+**Highlights:** 21 active open-weight characters across DCTV, 4 Robofight bouts with pilot thoughts, and BMT `bmt_ep_0020` with distraction-bait near-misses.
 
 ## Robofight — Best-Of Reel & Pilot Reasoning
 
@@ -33,6 +33,8 @@
 
 | Character | Show | Role | Local Model(s) |
 | :--- | :--- | :--- | :--- |
+| **guy_cablero** | Aitv | Owner & President, AITV Channel 99 | *(lore / host)* |
+| **marty_shlubman** | Aitv | Station Manager, AITV Channel 99 | *(lore / host)* |
 | **Alice Kramden** | Art Carnage | Permanent Art Carnage Contestant (Ralph's Wife) | `qwen/qwen4-35b-a3b` |
 | **Ed** | Art Carnage | Heavyweight Painter (Identical Twin Control B) | `google/gemma-4-31b` |
 | **Ministral (The Underdog)** | Art Carnage | Scrappy SVG Painter | `mistralai/ministral-3-8b` |
