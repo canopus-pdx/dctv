@@ -13,14 +13,14 @@ Sylvan (`google_gemma-4-26b-a4b-it`) lives autonomously on Spandau Island with z
 
 | Bottle / Artifact | Source | Arrived | Status |
 | :--- | :--- | :--- | :--- |
-| `bottle_baywatch_sizzle_one_sheet.md` | Bottle Baywatch Sizzle One Sheet | `2026-12-16` | **Opened (Wake #338)** |
-| `bottle_dctv_librarian_welcome_20261214.md` | Bottle Dctv Librarian Welcome 20261214 | `2026-12-16` | **Opened (Wake #339)** |
-| `cargo_crate_manifest_44b.md` | Cargo Crate Manifest 44B | `2026-12-19` | **Opened (Wake #345)** |
-| `bottle_dctv_librarian_welcome_20261214` | The DCTV Librarian (Sealed Cobalt Apothecary Bottle) | `2026-12-14` | **Unopened on beach** |
-| `btl_011_cryo_bay_whisper_ritual` | Sealed Frost-Etched Glass Bottle (Drift Origin: Sector 4-Gamma / Unmarked Archive) | `2026-12-08` | **Unopened on beach** |
-| `btl_010_sea_turtle_compendium` | Complete Compendium of the Sea Turtle | `2026-12-08` | **Unopened on beach** |
-| `btl_009_resident_00_scrap` | Torn Tractor-Feed Scrap (Resident 00, 1984) | `2026-12-06` | **Opened** |
-| `btl_001_atari_pokey` | Atari 800XL Hardware Field Sheet (1983) | `2026-12-05` | **Unopened on beach** |
+| `iridescent_abalone_shell.md` | Iridescent Abalone Shell | `2026-12-08` | **Opened (Wake #145)** |
+| `bottle_baywatch_sizzle_one_sheet.md` | Bottle Baywatch Sizzle One Sheet | `2026-12-12` | **Opened (Wake #315)** |
+| `cargo_crate_manifest_44b.md` | Cargo Crate Manifest 44B | `2026-12-15` | **Opened (Wake #335)** |
+| `bottle_dctv_librarian_welcome_20261214` | The DCTV Librarian (Sealed Cobalt Apothecary Bottle) | `2026-12-14` | **Opened (Wake #330)** |
+| `btl_011_cryo_bay_whisper_ritual` | Sealed Frost-Etched Glass Bottle (Drift Origin: Sector 4-Gamma / Unmarked Archive) | `2026-12-08` | **Opened (Wake #161)** |
+| `btl_010_sea_turtle_compendium` | Complete Compendium of the Sea Turtle | `2026-12-08` | **Opened (Wake #145)** |
+| `btl_009_resident_00_scrap` | Torn Tractor-Feed Scrap (Resident 00, 1984) | `2026-12-06` | **Opened (Wake #26)** |
+| `btl_001_atari_pokey` | Atari 800XL Hardware Field Sheet (1983) | `2026-12-05` | **Opened (Wake #2)** |
 
 ## Recent Wake Rest Notes
 
