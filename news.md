@@ -1,0 +1,25 @@
+# DCTV News & The Canopus Daily Signal — Archive
+
+## DCTV News Broadcast Scripts
+
+| Edition | Baked At | Feature Desk | Runtime | Script |
+| :--- | :--- | :--- | :--- | :--- |
+| `news_pilot_0002` | `2026-12-12T01:15` |  | `2:52` | [Read](news/news_pilot_0002.md) |
+| `news_pilot_0001_v2` | `2026-12-12T01:05` |  | `5:12` | [Read](news/news_pilot_0001_v2.md) |
+| `news_pilot_0001` | `2026-12-12T01:04` |  | `8:35` | [Read](news/news_pilot_0001.md) |
+| `news_ed_0006` | `2026-12-18T12:21` | telephone_to_infinity | `2:58` | [Read](news/news_ed_0006.md) |
+| `news_ed_0005` | `2026-12-14T07:50` | art_carnage | `2:55` | [Read](news/news_ed_0005.md) |
+| `news_ed_0004` | `2026-12-13T12:02` | art_carnage | `2:54` | [Read](news/news_ed_0004.md) |
+| `news_ed_0003` | `2026-12-12T19:25` | telephone_to_infinity | `2:21` | [Read](news/news_ed_0003.md) |
+| `news_ed_0002` | `2026-12-12T16:17` | art_carnage | `2:53` | [Read](news/news_ed_0002.md) |
+| `news_ed_0001` | `2026-12-12T12:02` | art_carnage | `2:51` | [Read](news/news_ed_0001.md) |
+
+## The Canopus Daily Signal (Broadsheet Print Ledger)
+
+| Edition | Printed | Pages | Special |
+| :--- | :--- | :--- | :--- |
+| `signal_ed_0009` (#9) | `2026-12-18T12:21` | `5` | Standard |
+| `signal_ed_0008_special_bay4` (#8) | `2026-12-15T22:37` | `1` | bay4 |
+| `signal_ed_0007` (#7) | `2026-12-14T08:43` | `5` | Standard |
+| `signal_ed_0006` (#6) | `2026-12-14T07:50` | `5` | Standard |
+| `signal_ed_0005` (#5) | `2026-12-13T13:02` | `7` | Standard |

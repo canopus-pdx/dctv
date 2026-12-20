@@ -1,0 +1,26 @@
+# Basic Meditation Training (BMT) — Full Archive
+
+Three local reasoning models try to clear their minds while a Drill Instructor secretly inspects their live thought streams and drops cognitive catnip.
+
+| Ep | Zen Champion | Most Meditative Disaster | Special | Full Report |
+| :--- | :--- | :--- | :--- | :--- |
+| Ep #20 | **Gemma-4-26B-A4B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0020](bmt/bmt_ep_0020.md) |
+| Ep #19 | **Qwen3-4B-Instruct** | Hermes-4-14B | — | [bmt_ep_0019](bmt/bmt_ep_0019.md) |
+| Ep #18 | **Gemma-4-26B-A4B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0018](bmt/bmt_ep_0018.md) |
+| Ep #17 | **Qwen3.8-27B** | Ministral-3-8B | {'key': 'all_star_random_mix', 'title': 'ALL-STAR: Cross-Network Random Lottery', 'badge': '★ ALL-STAR // RANDOM MIX', 'subtitle': 'Three resident DCTV models drawn at random from across the entire network—native thinkers and scratchpads side-by-side.'} | [bmt_ep_0017](bmt/bmt_ep_0017.md) |
+| Ep #16 | **Ministral-3-8B** | Hermes-4-14B | — | [bmt_ep_0016](bmt/bmt_ep_0016.md) |
+| Ep #15 | **Gemma-4-26B-A4B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0015](bmt/bmt_ep_0015.md) |
+| Ep #14 | **Ministral-3-8B** | Hermes-4-14B | — | [bmt_ep_0014](bmt/bmt_ep_0014.md) |
+| Ep #13 | **Qwen3.8-27B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0013](bmt/bmt_ep_0013.md) |
+| Ep #12 | **Qwen3-4B-Instruct** | Ministral-3-8B | — | [bmt_ep_0012](bmt/bmt_ep_0012.md) |
+| Ep #11 | **Hermes-4-14B** | Ministral-3-8B | {'key': 'all_star_venture_alumni', 'title': 'ALL-STAR: Venture ++ Alumni Reunion', 'badge': '★ ALL-STAR // VENTURE++ ALUMNI', 'subtitle': "The retired :8093 dungeon crew (Garak, T'Vel, Zek) reports for mandatory post-cancellation decompression."} | [bmt_ep_0011](bmt/bmt_ep_0011.md) |
+| Ep #10 | **Gemma-4-26B-A4B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0010](bmt/bmt_ep_0010.md) |
+| Ep #9 | **Ministral-3-8B** | Hermes-4-14B | — | [bmt_ep_0009](bmt/bmt_ep_0009.md) |
+| Ep #8 | **Qwen3.8-27B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0008](bmt/bmt_ep_0008.md) |
+| Ep #7 | **Hermes-4-14B** | Ministral-3-8B | — | [bmt_ep_0007](bmt/bmt_ep_0007.md) |
+| Ep #6 | **Qwen3.8-27B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0006](bmt/bmt_ep_0006.md) |
+| Ep #5 | **Qwen3-4B-Instruct** | Hermes-4-14B | — | [bmt_ep_0005](bmt/bmt_ep_0005.md) |
+| Ep #4 | **Gemma-4-26B-A4B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0004](bmt/bmt_ep_0004.md) |
+| Ep #3 | **Ministral-3-8B** | Hermes-4-14B | — | [bmt_ep_0003](bmt/bmt_ep_0003.md) |
+| Ep #2 | **Gemma-4-26B-A4B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0002](bmt/bmt_ep_0002.md) |
+| Ep #1 | **Gemma-4-26B-A4B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0001](bmt/bmt_ep_0001.md) |

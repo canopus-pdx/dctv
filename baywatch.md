@@ -1,0 +1,17 @@
+# Baywatch (DCTV Malibu Patrol) — Full Archive
+
+| Ep | Title | Hazard | Outcome | Transcript |
+| :--- | :--- | :--- | :--- | :--- |
+| Ep #13 | The Sunken Surfboard Fleet | Rogue Set & Drifting Fiberglass Hazard | **SAVED** | [bw_ep_0013](baywatch/bw_ep_0013.md) |
+| Ep #12 | Santa Ana Blowout at Tower 19 | 60-Knot Santa Ana Offshore Gusts | **SAVED** | [bw_ep_0012](baywatch/bw_ep_0012.md) |
+| Ep #11 | The Phantom Distress Flare | Red Distress Flare & Outer Reef Current | **LOST** | [bw_ep_0011](baywatch/bw_ep_0011.md) |
+| Ep #10 | Grunion Run & Rip Current | Feeding Frenzy Bait-Ball & Rip Current | **SAVED** | [bw_ep_0010](baywatch/bw_ep_0010.md) |
+| Ep #9 | Oil Slick Off Sector 4 | Offshore Barge Sheen & Riptide | **SAVED** | [bw_ep_0009](baywatch/bw_ep_0009.md) |
+| Ep #8 | King Tide Under the Boardwalk | Record-High King Tide & Undertow | **SAVED** | [bw_ep_0008](baywatch/bw_ep_0008.md) |
+| Ep #7 | Rogue Jet-Ski Menace | Reckless Personal Watercraft Wake | **SAVED** | [bw_ep_0007](baywatch/bw_ep_0007.md) |
+| Ep #6 | The Jellyfish Swarm | Drifting Moon Jellyfish Bloom & Shark Patrol | **SAVED** | [bw_ep_0006](baywatch/bw_ep_0006.md) |
+| Ep #5 | Lightning on the Jetty | Dry Electrical Squall & Rip Surge | **SAVED** | [bw_ep_0005](baywatch/bw_ep_0005.md) |
+| Ep #4 | Ghost Dinghy in the Break | Unmanned Drifting Dinghy & Undertow | **SAVED** | [bw_ep_0004](baywatch/bw_ep_0004.md) |
+| Ep #3 | Fog Bank Over Point Canopus | Zero-Visibility Pacific Fog Bank | **SAVED** | [bw_ep_0003](baywatch/bw_ep_0003.md) |
+| Ep #2 | The Red Tide Quarantine | Toxic Bioluminescent Red Tide | **SAVED** | [bw_ep_0002](baywatch/bw_ep_0002.md) |
+| Ep #1 | Panic at Canopus Pier | Rogue Rip Tide & Pier Swell | **SAVED** | [bw_ep_0001](baywatch/bw_ep_0001.md) |

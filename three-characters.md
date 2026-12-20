@@ -1,0 +1,7 @@
+# Three Characters in Search of an Exit — Archive
+
+A ballerina, a bagpiper, and a clown trapped in a monochrome cylinder beneath a circle of open sky (2% climb-out chance, 98% tumble).
+
+| Night | Headline | Stack Attempts | Escaped | Transcript |
+| :--- | :--- | :--- | :--- | :--- |
+| Night #1 | Night #1: 23 lines spoken beneath the open circle of sky | `0` (`0` fails) | `False` | [tc_ep_0001](three-characters/tc_ep_0001.md) |

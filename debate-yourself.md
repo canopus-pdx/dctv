@@ -1,0 +1,14 @@
+# Debate Yourself — Full Archive
+
+One local open-weight model argues both sides of a ridiculous proposition, then judges itself.
+
+| Topic | Model | Self-Verdict | Date | Transcript |
+| :--- | :--- | :--- | :--- | :--- |
+| Is Cereal a Soup? | `google_gemma-4-26b-a4b-it` | **NOT A SOUP** | `2026-12-19` | [debate_yourself_20261219_125133](debate-yourself/debate_yourself_20261219_125133.md) |
+| Wearing Socks in Bed | `qwen/qwen3.8-27b` | **PRO BED SOCKS** | `2026-12-18` | [debate_yourself_20261218_221506](debate-yourself/debate_yourself_20261218_221506.md) |
+| Should Pigeons Pay Rent? | `mistralai/ministral-3-8b` | **CHARGE THE PIGEONS** | `2026-12-18` | [debate_yourself_20261218_124506](debate-yourself/debate_yourself_20261218_124506.md) |
+| Is It Better to Say Nothing? | `qwen_qwen3-4b-instruct-2507` | **PRO SILENCE** | `2026-12-17` | [debate_yourself_20261217_221506](debate-yourself/debate_yourself_20261217_221506.md) |
+| Reclining Your Airplane Seat | `hermes-4-14b` | **NEVER RECLINE** | `2026-12-17` | [debate_yourself_20261217_124506](debate-yourself/debate_yourself_20261217_124506.md) |
+| Top Sheets (bedding) | `qwen/qwen3.8-27b` | **PRO TOP SHEET** | `2026-12-17` | [debate_yourself_20261217_070632](debate-yourself/debate_yourself_20261217_070632.md) |
+| Top Sheets | `microsoft/phi-4-mini-reasoning` | **PRO TOP SHEET** | `2026-12-17` | [debate_yourself_20261217_065249](debate-yourself/debate_yourself_20261217_065249.md) |
+| Chewing Gum | `qwen/qwen3.8-27b` | **ANTI GUM** | `2026-12-17` | [debate_yourself_20261217_062958](debate-yourself/debate_yourself_20261217_062958.md) |
