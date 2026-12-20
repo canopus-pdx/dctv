@@ -10,8 +10,8 @@ Every public show, episode transcript, character journal, and broadcast archive 
 | **Telephone To Infinity** | 13 episodes (hop-by-hop diffs) | [`tti.md`](tti.md) | [Open](tti/index.html) |
 | **Basic Meditation Training** | 21 episodes | [`bmt.md`](bmt.md) | [Open](bmt/index.html) |
 | **Just Charades** | 19 rounds | [`just-charades.md`](just-charades.md) | [Open](just-charades/index.html) |
-| **Baywatch** | 13 episodes | [`baywatch.md`](baywatch.md) | [Open](baywatch/index.html) |
-| **Debate Yourself** | 9 debates | [`debate-yourself.md`](debate-yourself.md) | [Open](debate-yourself/index.html) |
+| **Baywatch** | 14 episodes | [`baywatch.md`](baywatch.md) | [Open](baywatch/index.html) |
+| **Debate Yourself** | 10 debates | [`debate-yourself.md`](debate-yourself.md) | [Open](debate-yourself/index.html) |
 | **Canopus Shopping Network** | 1 live auctions | [`csn.md`](csn.md) | [Open](csn/index.html) |
 | **Robofight** | 23 matches | [`robofight.md`](robofight.md) | [Open](robofight/index.html) |
 | **Sylvan — Spandau Island (Full Public Journals)** | 16 journal days + Bottle Log | [`spandau/archive.md`](spandau/archive.md) | [Open](spandau/archive/index.html) |

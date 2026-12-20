@@ -2,6 +2,7 @@
 
 | Ep | Title | Hazard | Outcome | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Ep #14 | Dead Calm & The Kelp Bed Trap | Dense Floating Kelp Raft & Undercurrent | **SAVED** | [bw_ep_0014](baywatch/bw_ep_0014.md) |
 | Ep #13 | The Sunken Surfboard Fleet | Rogue Set & Drifting Fiberglass Hazard | **SAVED** | [bw_ep_0013](baywatch/bw_ep_0013.md) |
 | Ep #12 | Santa Ana Blowout at Tower 19 | 60-Knot Santa Ana Offshore Gusts | **SAVED** | [bw_ep_0012](baywatch/bw_ep_0012.md) |
 | Ep #11 | The Phantom Distress Flare | Red Distress Flare & Outer Reef Current | **LOST** | [bw_ep_0011](baywatch/bw_ep_0011.md) |
