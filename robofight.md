@@ -2,6 +2,10 @@
 
 | Match | Winner | Live LLM | Events | Log |
 | :--- | :--- | :--- | :--- | :--- |
+| frosty_crusher vs ginger_brawler | **blue** | `True` | `22` | [xmas_2026_ep04_frosty_crusher_vs_ginger_brawler](robofight/xmas_2026_ep04_frosty_crusher_vs_ginger_brawler.md) |
+| santa_claws vs krampus_bot | **red** | `True` | `27` | [xmas_2026_ep03_santa_claws_vs_krampus_bot](robofight/xmas_2026_ep03_santa_claws_vs_krampus_bot.md) |
+| krampus_bot vs ginger_brawler | **blue** | `True` | `25` | [xmas_2026_ep02_krampus_bot_vs_ginger_brawler](robofight/xmas_2026_ep02_krampus_bot_vs_ginger_brawler.md) |
+| santa_claws vs frosty_crusher | **red** | `True` | `21` | [xmas_2026_ep01_santa_claws_vs_frosty_crusher](robofight/xmas_2026_ep01_santa_claws_vs_frosty_crusher.md) |
 | uppercut vs brick | **blue** | `False` | `21` | [v04_realistic_uppercut_vs_brick](robofight/v04_realistic_uppercut_vs_brick.md) |
 | hopper vs mallet | **blue** | `False` | `19` | [v04_realistic_hopper_vs_mallet](robofight/v04_realistic_hopper_vs_mallet.md) |
 | buzzsaw vs uppercut | **blue** | `True` | `7` | [tourn_r3_m6_hermes-4-14b_buzzsaw_vs_qwen_qwen3-4_uppercut](robofight/tourn_r3_m6_hermes-4-14b_buzzsaw_vs_qwen_qwen3-4_uppercut.md) |
