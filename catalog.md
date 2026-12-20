@@ -13,7 +13,7 @@ Every public show, episode transcript, character journal, and broadcast archive 
 | **Baywatch** | 13 episodes | [`baywatch.md`](baywatch.md) | [Open](baywatch/index.html) |
 | **Debate Yourself** | 9 debates | [`debate-yourself.md`](debate-yourself.md) | [Open](debate-yourself/index.html) |
 | **Canopus Shopping Network** | 1 live auctions | [`csn.md`](csn.md) | [Open](csn/index.html) |
-| **Robofight** | 27 matches | [`robofight.md`](robofight.md) | [Open](robofight/index.html) |
+| **Robofight** | 23 matches | [`robofight.md`](robofight.md) | [Open](robofight/index.html) |
 | **Sylvan — Spandau Island (Full Public Journals)** | 16 journal days + Bottle Log | [`spandau/archive.md`](spandau/archive.md) | [Open](spandau/archive/index.html) |
 | **Moonbase Alpha (Council Session Archive)** | 31 full transcripts (incl. #12 & #321) | [`moonbase/archive.md`](moonbase/archive.md) | [Open](moonbase/archive/index.html) |
 | **The DCTV Librarian (Extended Journal)** | 60 wakes archived | [`librarian/archive.md`](librarian/archive.md) | [Open](librarian/archive/index.html) |
