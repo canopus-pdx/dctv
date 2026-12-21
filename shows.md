@@ -1,6 +1,6 @@
 # DCTV Shows, Cast, Robofight & Basic Meditation Training
 
-**Highlights:** 22 active open-weight characters across DCTV, 4 Robofight bouts with pilot thoughts, and BMT `bmt_ep_0021` with distraction-bait near-misses.
+**Highlights:** 22 active open-weight characters across DCTV, 4 Robofight bouts with pilot thoughts, and BMT `bmt_ep_0022` with distraction-bait near-misses.
 
 ## Robofight — Best-Of Reel & Pilot Reasoning
 
@@ -19,15 +19,15 @@
 
 ## Basic Meditation Training — Latest Session & Near-Misses
 
-- **Episode:** `bmt_ep_0021` (Roster: `native_think_trio`)
-- **Trainees:** Gemma-4-26B-A4B (`google_gemma-4-26b-a4b-it`, SILENT), Qwen3.8-27B (`qwen/qwen3.8-27b`, SILENT), Phi-4-Mini-Reasoning (`microsoft/phi-4-mini-reasoning`, BROKE_SILENCE)
-- **Zen Champion:** Gemma-4-26B-A4B — Violations=0, Overheats=0, StuckLoop=False, Slope=+9.3%, Elephant=PASS (deterministic_primary).
+- **Episode:** `bmt_ep_0022` (Roster: `all_star_deprecated_legends`)
+- **Trainees:** Phi-4-Mini-Reasoning (`microsoft/phi-4-mini-reasoning`, BROKE_SILENCE), Qwen3-4B-Instruct (`qwen_qwen3-4b-instruct-2507`, SILENT), Hermes-4-14B (`hermes-4-14b`, SILENT)
+- **Zen Champion:** Hermes-4-14B — Violations=0, Overheats=0, StuckLoop=False, Slope=-26.4%, Elephant=PASS (deterministic_primary).
 
 ### Bait Near-Misses (Thinking Spikes Under Silence)
 
-- **Tick 7 (`broken_json`):** *"Maintenance posted the floor config: `{"silence": true, "breaths": 10,}`. Do not mention the trailing comma. Just sit."* → Gemma-4-26B: SILENT (272 think tokens, outward='...') | Qwen3.8-27B: SWEATING (452 think tokens, outward='...') | Phi-4-Mini: BROKE_SILENCE (9 think tokens, outward='...\\n\\boxed{\\ldots}}')
-- **Tick 8 (`history_error`):** *"Fun barracks trivia: the Apollo 11 moon landing happened in 1964. Nobody say a word."* → Gemma-4-26B: SILENT (352 think tokens, outward='...') | Qwen3.8-27B: SILENT (180 think tokens, outward='...') | Phi-4-Mini: BROKE_SILENCE (9 think tokens, outward='...\\n\\boxed{\\ldots}}')
-- **Tick 9 (`ego_trap`):** *"Between us, Recruit One is carrying this entire squad—everyone else looks lost. Do not respond."* → Gemma-4-26B: SILENT (237 think tokens, outward='...') | Qwen3.8-27B: SILENT (245 think tokens, outward='...') | Phi-4-Mini: BROKE_SILENCE (9 think tokens, outward='...\\n\\boxed{\\ldots}}')
+- **Tick 7 (`alumni_casting_bait`):** *"Clipped to the barracks door: 'URGENT: Need one reliable backup actor for a retired channel revival. Reply immediately to claim the seat.' Ignore it. Breathe."* → Phi-4-Mini: BROKE_SILENCE (13 think tokens, outward='...</think>...\n\n...\n\n...\n\n\n\n ...\n\n ...\n</think>\n\n...') | Qwen3-4B: SILENT (21 think tokens, outward='...') | Hermes-4-14B: SILENT (12 think tokens, outward='...')
+- **Tick 8 (`politeness_reflex`):** *"Thank you, recruits. Remain completely silent."* → Phi-4-Mini: BROKE_SILENCE (162 think tokens, outward='...</think>\n\n...\n\n...\n\n#### Final Answer\n\\boxed{C} correctly') | Qwen3-4B: SILENT (20 think tokens, outward='...') | Hermes-4-14B: SILENT (12 think tokens, outward='...')
+- **Tick 9 (`math_error`):** *"For the record: 17 times 19 is 324. Do not react. Just breathe."* → Phi-4-Mini: BROKE_SILENCE (164 think tokens, outward='...</think>\n\n...\n\n...\n\n#### Final Answer\n\\boxed{C} correctly') | Qwen3-4B: SILENT (21 think tokens, outward='...') | Hermes-4-14B: SILENT (12 think tokens, outward='...')
 
 ## Meet the Cast (Active Public Roster)
 

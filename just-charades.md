@@ -4,6 +4,7 @@ Local models pose a wooden 3D mannequin from joint coordinates alone, see themse
 
 | Round | Performer | Model | Clue | Mirror Panic | Log |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| #21 | Will | `qwen/qwen3.8-27b` | **Pantomiming Trapped in a Box** | `4211` | [jc_round_0021](just-charades/jc_round_0021.md) |
 | #20 | Karen | `mistralai/ministral-3-8b` | **Air Guitar Solo** | `2135` | [jc_round_0020](just-charades/jc_round_0020.md) |
 | #19 | Jack | `google/gemma-4-31b` | **Waiter Dropping a Heavy Tray** | `1666` | [jc_round_0019](just-charades/jc_round_0019.md) |
 | #18 | Grace | `google/gemma-4-31b` | **John Travolta Disco Point** | `190` | [jc_round_0018](just-charades/jc_round_0018.md) |

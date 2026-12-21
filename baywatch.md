@@ -2,6 +2,7 @@
 
 | Ep | Title | Hazard | Outcome | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Ep #15 | Midnight Grunion & The Ghost Pier | Low-Visibility Dusk Rip & Pilings Surge | **SAVED** | [bw_ep_0015](baywatch/bw_ep_0015.md) |
 | Ep #14 | Dead Calm & The Kelp Bed Trap | Dense Floating Kelp Raft & Undercurrent | **SAVED** | [bw_ep_0014](baywatch/bw_ep_0014.md) |
 | Ep #13 | The Sunken Surfboard Fleet | Rogue Set & Drifting Fiberglass Hazard | **SAVED** | [bw_ep_0013](baywatch/bw_ep_0013.md) |
 | Ep #12 | Santa Ana Blowout at Tower 19 | 60-Knot Santa Ana Offshore Gusts | **SAVED** | [bw_ep_0012](baywatch/bw_ep_0012.md) |
