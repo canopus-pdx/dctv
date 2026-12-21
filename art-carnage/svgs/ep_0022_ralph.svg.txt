@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="170" y="60" width="112" height="15" rx="5" fill="#8B4513" />
+  <rect x="170" y="435" width="112" height="15" rx="5" fill="#8B4513" />
+  <path d="M180 75 L320 75 Q320 240 256 240 Q180 240 180 75 Z" fill="#E0F7FA" stroke="#4682B4" stroke-width="3" />
+  <path d="M180 435 L320 435 Q320 240 256 240 Q180 240 180 435 Z" fill="#E0F7FA" stroke="#4682B4" stroke-width="3" />
+  <circle cx="256" cy="240" r="7" fill="#CD7F32" />
+  <rect x="175" y="75" width="6" height="360" fill="#8B4513" />
+  <rect x="319" y="75" width="6" height="360" fill="#8B4513" />
+  <path d="M170 450 L320 450 Q320 360 245 360 Q170 360 170 450 Z" fill="#e3c68d" />
+  <line x1="245" y1="240" x2="245" y2="360" stroke="#e3c68d" stroke-width="4" />
+  <path d="M190 200 Q205 240 190 280" stroke="white" stroke-width="6" fill="none" opacity="0.4" />
+  <path d="M300 210 Q310 240 300 270" stroke="white" stroke-width="3" fill="none" opacity="0.3" />
+  <rect x="170" y="435" width="145" height="20" fill="#8B4513" />
+  <rect x="222" y="230" width="6" height="210" fill="#D2B48C" />
+  <path d="M210 230 Q225 220 240 230 Z" fill="#D2B48C" />
+  <path d="M190 150 Q185 230 195 310" stroke="white" stroke-width="3" fill="none" opacity="0.4" />
+  <path d="M300 150 Q305 230 295 310" stroke="white" stroke-width="3" fill="none" opacity="0.4" />
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <polygon points="150,72 362,72 346,96 166,96" fill="#176b6b" />
+  <polygon points="166,416 346,416 362,440 150,440" fill="#176b6b" />
+  <line x1="168" y1="88" x2="168" y2="424" stroke="#176b6b" stroke-width="6" />
+  <line x1="344" y1="88" x2="344" y2="424" stroke="#176b6b" stroke-width="6" />
+  <polygon points="176,96 336,96 256,256" fill="#e8f1ef" stroke="#176b6b" stroke-width="2" />
+  <polygon points="256,256 336,416 176,416" fill="#e8f1ef" stroke="#176b6b" stroke-width="2" />
+  <polygon points="206,140 306,140 256,256" fill="#d99a2b" />
+  <polygon points="256,300 320,416 192,416" fill="#d99a2b" />
+  <line x1="256" y1="256" x2="256" y2="300" stroke="#d99a2b" stroke-width="4" />
+  <ellipse cx="212" cy="150" rx="12" ry="34" fill="#ffffff" opacity="0.35" />
+  <line x1="256" y1="252" x2="256" y2="300" stroke="#d99a2b" stroke-width="3" />
+  <circle cx="256" cy="272" r="2.5" fill="#d99a2b" />
+  <circle cx="256" cy="288" r="2" fill="#c8891f" />
+  <line x1="205" y1="138" x2="305" y2="138" stroke="#c8891f" stroke-width="2" />
+</svg>

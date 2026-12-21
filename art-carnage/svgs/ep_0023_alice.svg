@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="0" y="0" width="512" height="512" fill="#0e1630" />
+  <circle cx="70" cy="100" r="3" fill="#ffffff" />
+  <circle cx="440" cy="120" r="4" fill="#ffffff" />
+  <circle cx="90" cy="430" r="3" fill="#ffffff" />
+  <circle cx="450" cy="400" r="3" fill="#ffffff" />
+  <polygon points="256,70 196,210 316,210" fill="#c0392b" />
+  <path d="M196 210 L196 350 Q196 392 256 392 Q316 392 316 350 L316 210 Z" fill="#e9e9f0" />
+  <polygon points="196,270 132,400 196,360" fill="#c0392b" />
+  <polygon points="316,270 380,400 316,360" fill="#c0392b" />
+  <circle cx="256" cy="262" r="36" fill="#2b3a55" />
+  <circle cx="256" cy="262" r="26" fill="#7fd0ff" />
+  <ellipse cx="246" cy="252" rx="8" ry="5" fill="#ffffff" />
+  <rect x="196" y="320" width="120" height="16" fill="#c0392b" />
+  <polygon points="218,392 256,490 294,392" fill="#ff7a18" />
+  <polygon points="236,392 256,452 276,392" fill="#ffd23f" />
+  <ellipse cx="256" cy="452" rx="72" ry="34" fill="#ff7a18" opacity="0.22" />
+  <circle cx="60" cy="300" r="2" fill="#ffffff" opacity="0.9" />
+  <circle cx="455" cy="250" r="1.5" fill="#ffffff" opacity="0.8" />
+  <circle cx="150" cy="58" r="1.5" fill="#ffffff" opacity="0.7" />
+  <circle cx="360" cy="430" r="2" fill="#ffffff" opacity="0.85" />
+  <circle cx="200" cy="470" r="1.5" fill="#ffffff" opacity="0.6" />
+  <circle cx="410" cy="58" r="1.5" fill="#ffffff" opacity="0.7" />
+</svg>

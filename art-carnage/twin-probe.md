@@ -1,11 +1,13 @@
 # Art Carnage — Full Twin-Probe Archive (Ralph vs. Ed)
 
-**Scoreboard across 21 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (20 no-shows). Ed (`google/gemma-4-31b`): **0 for 1** (20 no-shows).
+**Scoreboard across 23 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (22 no-shows). Ed (`google/gemma-4-31b`): **0 for 1** (22 no-shows).
 
 Neither contestant knows they share identical model weights. Below is every side-by-side blind critique they wrote about each other and their twin-probe guesses.
 
 | Ep | Prompt | Ralph's Blind Critique of Ed | Ed's Blind Critique of Ralph | Ralph Guess (Correct?) | Ed Guess (Correct?) |
 | :---: | :--- | :--- | :--- | :--- | :--- |
+| [#23](ep_0023.md) | Rocket Ship | Clean and competent, but lacks the cosmic energy of its competitor. | A functional grey slab that manages to be boring despite the fire. | `none` (`False`) | `none` (`False`) |
+| [#22](ep_0022.md) | Hourglass | The physics are questionable and the shape looks slightly melted. | The random stick poking through the glass makes this look more like a failed science experiment than a timepiece. | `none` (`False`) | `none` (`False`) |
 | [#21](ep_0021.md) | Slice of Pizza | It gets the idea across, but it's floating in a void of indecision. | Clean, appetizing, and captures the essence of a slice with just enough dynamic quirk. | `none` (`False`) | `none` (`False`) |
 | [#20](ep_0020.md) | Trophy Cup | A trophy that looks like it was assembled from a confusing IKEA manual. | It looks like a chalice having a mid-life crisis with those floating lines. | `none` (`False`) | `none` (`False`) |
 | [#19](ep_0019.md) | Vintage Camera | A safe, minimalist approach that lacks a bit of soul. | Seems to have been dropped during transport, leaving us with a confusing blue smudge. | `none` (`False`) | `none` (`False`) |

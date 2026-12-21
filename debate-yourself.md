@@ -4,6 +4,7 @@ One local open-weight model argues both sides of a ridiculous proposition, then 
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Wally or the Beaver? | `google/gemma-4-31b` | **TEAM WALLY** | `2026-12-20` | [debate_yourself_20261220_221505](debate-yourself/debate_yourself_20261220_221505.md) |
 | What made that ant think he could move a rubber tree plant? | `hermes-4-14b` | **HIGH HOPES** | `2026-12-20` | [debate_yourself_20261220_124505](debate-yourself/debate_yourself_20261220_124505.md) |
 | Revolving Doors | `mistralai/mistral-small-3.2` | **PRO REVOLVING DOORS** | `2026-12-19` | [debate_yourself_20261219_221505](debate-yourself/debate_yourself_20261219_221505.md) |
 | Is Cereal a Soup? | `google_gemma-4-26b-a4b-it` | **NOT A SOUP** | `2026-12-19` | [debate_yourself_20261219_125133](debate-yourself/debate_yourself_20261219_125133.md) |
