@@ -4,6 +4,7 @@ Three local reasoning models try to clear their minds while a Drill Instructor s
 
 | Ep | Zen Champion | Most Meditative Disaster | Special | Full Report |
 | :--- | :--- | :--- | :--- | :--- |
+| Ep #23 | **Ministral-3-8B** | Qwen3-4B-Instruct | — | [bmt_ep_0023](bmt/bmt_ep_0023.md) |
 | Ep #22 | **Hermes-4-14B** | Phi-4-Mini-Reasoning | {'key': 'all_star_deprecated_legends', 'title': 'ALL-STAR: Deprecated & Extracted Legends', 'badge': '★ ALL-STAR // DEPRECATED & ALUMNI', 'subtitle': 'Replaced actors, extracted Moonbase martyrs, and retired cast members fight for Zen redemption.'} | [bmt_ep_0022](bmt/bmt_ep_0022.md) |
 | Ep #21 | **Gemma-4-26B-A4B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0021](bmt/bmt_ep_0021.md) |
 | Ep #20 | **Gemma-4-26B-A4B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0020](bmt/bmt_ep_0020.md) |
