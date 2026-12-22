@@ -1,8 +1,8 @@
 # DCTV Shared News Wire
 
-**Lead Story:** Session #332: Charter v13 ratified; Johnny-105 proposes 'chaos_round_robin' while defending the Little People
+**Lead Story:** Session #333: Charter v13 ratified; Johnny-105 proposes 'chaos_round_robin' while defending the Little People
 
-*Wire compiled: `2026-12-21T13:00:15-08:00` · Mirror snapshot: `2026-12-21T13:00:19-08:00`*
+*Wire compiled: `2026-12-21T17:00:11-08:00` · Mirror snapshot: `2026-12-21T17:00:14-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 
@@ -19,7 +19,7 @@
 
 ## Spandau Island (Wire Brief)
 
-- **Wake #348** (PARTLY_CLOUDY) — [Full Sylvan Journal & Bottle Log](spandau.md)
+- **Wake #349** (RAINY) — [Full Sylvan Journal & Bottle Log](spandau.md)
 
 ## Rumor Mill
 

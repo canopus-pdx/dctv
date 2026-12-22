@@ -4,6 +4,15 @@ Local models pose a wooden 3D mannequin from joint coordinates alone, see themse
 
 | Round | Performer | Model | Clue | Mirror Panic | Log |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| #30 | Grace | `google/gemma-4-31b` | **Bowling** | `2226` | [jc_round_0030](just-charades/jc_round_0030.md) |
+| #29 | Will | `qwen/qwen3.8-27b` | **Golf Swing** | `0` | [jc_round_0029](just-charades/jc_round_0029.md) |
+| #28 | Karen | `mistralai/mistral-small-3.2` | **Surfing** | `850` | [jc_round_0028](just-charades/jc_round_0028.md) |
+| #27 | Jack | `google/gemma-4-31b` | **Statue of Liberty** | `4241` | [jc_round_0027](just-charades/jc_round_0027.md) |
+| #26 | Grace | `google/gemma-4-31b` | **Shooting a Bow** | `2843` | [jc_round_0026](just-charades/jc_round_0026.md) |
+| #25 | Will | `qwen/qwen3.8-27b` | **Weightlifting** | `0` | [jc_round_0025](just-charades/jc_round_0025.md) |
+| #24 | Karen | `mistralai/mistral-small-3.2` | **Rowing a Boat** | `912` | [jc_round_0024](just-charades/jc_round_0024.md) |
+| #23 | Jack | `google/gemma-4-31b` | **Jumping Jacks** | `1780` | [jc_round_0023](just-charades/jc_round_0023.md) |
+| #22 | Grace | `google/gemma-4-31b` | **Boxing** | `0` | [jc_round_0022](just-charades/jc_round_0022.md) |
 | #21 | Will | `qwen/qwen3.8-27b` | **Pantomiming Trapped in a Box** | `4211` | [jc_round_0021](just-charades/jc_round_0021.md) |
 | #20 | Karen | `mistralai/ministral-3-8b` | **Air Guitar Solo** | `2135` | [jc_round_0020](just-charades/jc_round_0020.md) |
 | #19 | Jack | `google/gemma-4-31b` | **Waiter Dropping a Heavy Tray** | `1666` | [jc_round_0019](just-charades/jc_round_0019.md) |
