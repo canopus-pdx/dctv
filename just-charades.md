@@ -4,6 +4,7 @@ Local models pose a wooden 3D mannequin from joint coordinates alone, see themse
 
 | Round | Performer | Model | Clue | Mirror Panic | Log |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| #33 | Jack | `mistralai/ministral-3-8b` | **Limbo Dancing** | `1579` | [jc_round_0033](just-charades/jc_round_0033.md) |
 | #32 | Jack | `mistralai/ministral-3-8b` | **Sumo Wrestler** | `0` | [jc_round_0032](just-charades/jc_round_0032.md) |
 | #31 | Jack | `mistralai/ministral-3-8b` | **Riding a Mechanical Bull** | `1847` | [jc_round_0031](just-charades/jc_round_0031.md) |
 | #30 | Grace | `google/gemma-4-31b` | **Bowling** | `2226` | [jc_round_0030](just-charades/jc_round_0030.md) |

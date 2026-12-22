@@ -2,7 +2,7 @@
 
 **Lead Story:** Session #333: Charter v13 ratified; Johnny-105 proposes 'chaos_round_robin' while defending the Little People
 
-*Wire compiled: `2026-12-21T22:30:05-08:00` · Mirror snapshot: `2026-12-21T22:30:09-08:00`*
+*Wire compiled: `2026-12-22T08:15:05-08:00` · Mirror snapshot: `2026-12-22T08:15:09-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 
@@ -27,7 +27,7 @@
 
 ## Spandau Island (Wire Brief)
 
-- **Wake #349** (RAINY) — [Full Sylvan Journal & Bottle Log](spandau.md)
+- **Wake #350** (PARTLY_CLOUDY) — [Full Sylvan Journal & Bottle Log](spandau.md)
 
 ## Rumor Mill
 

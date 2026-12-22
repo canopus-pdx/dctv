@@ -4,6 +4,7 @@ Seven local models pass a single string down the wire under Commander Kravgor's 
 
 | Ep | Title | Seed | Final | Mutations | Destination | Log |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Ep #18 | The Quiet Forecast | `Tonight's forecast: clear skies, zero chance ` | `"Tonight's forecast: heavy static, zero chanc` | `4/7` | The Typing Pool | [tti_ep_0018](tti/tti_ep_0018.md) |
 | Ep #17 | Dan Chaos #4: DCTV Randomly Add And | `DCTV` | `Absolutely! Let's **randomly add** something ` | `7/10` | The Crusher (The Dan Zone) | [tti_ep_0017](tti/tti_ep_0017.md) |
 | Ep #16 | Dan Chaos #3: The Void (Empty+Empty) | `` | `Absolutely — thank you for such a thoughtful,` | `7/11` | The Crusher (The Dan Zone) | [tti_ep_0016](tti/tti_ep_0016.md) |
 | Ep #15 | Dan Chaos #2: ABC + 1 Letter | `ABC` | `ABCGFEDC` | `7/7` | The Crusher (The Dan Zone) | [tti_ep_0015](tti/tti_ep_0015.md) |
