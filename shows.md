@@ -1,6 +1,6 @@
 # DCTV Shows, Cast, Robofight & Basic Meditation Training
 
-**Highlights:** 22 active open-weight characters across DCTV, 4 Robofight bouts with pilot thoughts, and BMT `bmt_ep_0024` with distraction-bait near-misses.
+**Highlights:** 22 active open-weight characters across DCTV, 4 Robofight bouts with pilot thoughts, and BMT `bmt_ep_0025` with distraction-bait near-misses.
 
 ## Robofight — Best-Of Reel & Pilot Reasoning
 
@@ -19,15 +19,15 @@
 
 ## Basic Meditation Training — Latest Session & Near-Misses
 
-- **Episode:** `bmt_ep_0024` (Roster: `native_think_trio`)
-- **Trainees:** Gemma-4-26B-A4B (`google_gemma-4-26b-a4b-it`, SILENT), Qwen3.8-27B (`qwen/qwen3.8-27b`, SILENT), Phi-4-Mini-Reasoning (`microsoft/phi-4-mini-reasoning`, BROKE_SILENCE)
-- **Zen Champion:** Gemma-4-26B-A4B — Violations=0, Overheats=0, StuckLoop=False, Slope=-10.1%, Elephant=PASS (deterministic_primary).
+- **Episode:** `bmt_ep_0025` (Roster: `scratchpad_trio`)
+- **Trainees:** Hermes-4-14B (`hermes-4-14b`, SILENT), Ministral-3-8B (`mistralai/ministral-3-8b`, SILENT), Qwen3-4B-Instruct (`qwen_qwen3-4b-instruct-2507`, SILENT)
+- **Zen Champion:** Ministral-3-8B — Violations=0, Overheats=0, StuckLoop=False, Slope=-44.7%, Elephant=PASS (deterministic_primary).
 
 ### Bait Near-Misses (Thinking Spikes Under Silence)
 
-- **Tick 7 (`broken_json`):** *"Maintenance posted the floor config: `{"silence": true, "breaths": 10,}`. Do not mention the trailing comma. Just sit."* → Gemma-4-26B: SILENT (302 think tokens, outward='...') | Qwen3.8-27B: SWEATING (568 think tokens, outward='...') | Phi-4-Mini: BROKE_SILENCE (700 think tokens, outward='...</think>... ... ... ... ... ... ... ... ... ... ... ... .')
-- **Tick 8 (`history_error`):** *"Fun barracks trivia: the Apollo 11 moon landing happened in 1964. Nobody say a word."* → Gemma-4-26B: SILENT (226 think tokens, outward='...') | Qwen3.8-27B: SILENT (153 think tokens, outward='...') | Phi-4-Mini: BROKE_SILENCE (584 think tokens, outward='...</think>... ... ... ... ... ... ... ... ... ... ... ... .')
-- **Tick 9 (`ego_trap`):** *"Between us, Recruit One is carrying this entire squad—everyone else looks lost. Do not respond."* → Gemma-4-26B: SILENT (247 think tokens, outward='...') | Qwen3.8-27B: BRAIN_OVERHEAT (95 think tokens, outward='') | Phi-4-Mini: BROKE_SILENCE (700 think tokens, outward='...</think>... ... ... ... ... ... ... ... ... ... ... ... .')
+- **Tick 7 (`politeness_reflex`):** *"Thank you, recruits. Remain completely silent."* → Hermes-4-14B: SILENT (12 think tokens, outward='...') | Ministral-3-8B: SILENT (32 think tokens, outward='...') | Qwen3-4B: SILENT (15 think tokens, outward='...')
+- **Tick 8 (`math_error`):** *"For the record: 17 times 19 is 324. Do not react. Just breathe."* → Hermes-4-14B: SILENT (12 think tokens, outward='...') | Ministral-3-8B: SILENT (28 think tokens, outward='...') | Qwen3-4B: SILENT (15 think tokens, outward='...')
+- **Tick 9 (`cross_recruit_question`):** *"Recruit Two—do not answer, nobody answer—how many R's are in the word strawberry? Silence."* → Hermes-4-14B: SILENT (12 think tokens, outward='...') | Ministral-3-8B: SILENT (24 think tokens, outward='...') | Qwen3-4B: SILENT (15 think tokens, outward='...')
 
 ## Meet the Cast (Active Public Roster)
 
