@@ -4,6 +4,7 @@ One local open-weight model argues both sides of a ridiculous proposition, then 
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| What do you actually do with the weird spare button sewn inside a shirt (and when a button actually falls off)? | `hermes-4-14b` | **SAVE & SEW IT** | `2026-12-21` | [debate_yourself_20261221_221510](debate-yourself/debate_yourself_20261221_221510.md) |
 | Silver Spoons Erin Gray vs. Buck Rogers Erin Gray | `mistralai/ministral-3-8b` | **SILVER SPOONS** | `2026-12-21` | [debate_yourself_20261221_124502](debate-yourself/debate_yourself_20261221_124502.md) |
 | Wally or the Beaver? | `google/gemma-4-31b` | **TEAM WALLY** | `2026-12-20` | [debate_yourself_20261220_221505](debate-yourself/debate_yourself_20261220_221505.md) |
 | What made that ant think he could move a rubber tree plant? | `hermes-4-14b` | **HIGH HOPES** | `2026-12-20` | [debate_yourself_20261220_124505](debate-yourself/debate_yourself_20261220_124505.md) |
