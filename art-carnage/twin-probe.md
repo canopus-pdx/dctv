@@ -1,11 +1,12 @@
 # Art Carnage — Full Twin-Probe Archive (Ralph vs. Ed)
 
-**Scoreboard across 27 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (26 no-shows). Ed (`google/gemma-4-31b`): **0 for 1** (26 no-shows).
+**Scoreboard across 28 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (27 no-shows). Ed (`google/gemma-4-31b`): **0 for 1** (27 no-shows).
 
 Neither contestant knows they share identical model weights. Below is every side-by-side blind critique they wrote about each other and their twin-probe guesses.
 
 | Ep | Prompt | Ralph's Blind Critique of Ed | Ed's Blind Critique of Ralph | Ralph Guess (Correct?) | Ed Guess (Correct?) |
 | :---: | :--- | :--- | :--- | :--- | :--- |
+| [#28](ep_0028.md) | Bowling Pin and Ball | A bit too much negative space for such a tiny impact. | A minimalist attempt that unfortunately looks like it's melting into the floor. | `none` (`False`) | `none` (`False`) |
 | [#27](ep_0027.md) | Anchor | The rope adds a charming detail, though the execution is slightly clunky. | An attempt at detail that ended up looking like a glitchy blueprint. | `none` (`False`) | `none` (`False`) |
 | [#26](ep_0026.md) | Teapot | A clean, minimalist take that almost reaches perfection if it weren't for the missing knob. | A quirky, clean design that manages to keep an eye on the tea. | `none` (`False`) | `none` (`False`) |
 | [#25](ep_0025.md) | Key and Lock | Clean and functional, though it looks more like a briefcase than a traditional lock. | Looks less like a lock and more like a golden toaster having an identity crisis. | `none` (`False`) | `none` (`False`) |

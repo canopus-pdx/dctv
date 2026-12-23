@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <ellipse cx="280" cy="435" rx="50" ry="15" fill="#D3CBB8" />
+  <ellipse cx="210" cy="475" rx="40" ry="12" fill="#D3CBB8" />
+  <path d="M240 430 C240 400 260 350 270 280 L290 280 C300 350 320 400 320 430 Z" fill="#FFFFFF" />
+  <ellipse cx="280" cy="270" rx="18" ry="15" fill="#FFFFFF" />
+  <circle cx="210" cy="420" r="50" fill="#1A1A1A" />
+  <circle cx="195" cy="405" r="10" fill="#444444" />
+  <ellipse cx="185" cy="390" rx="12" ry="8" fill="#fff" opacity="0.3" />
+  <line x1="140" y1="415" x2="190" y2="415" stroke="#ccc" stroke-width="3" />
+  <line x1="150" y1="400" x2="190" y2="405" stroke="#ddd" stroke-width="2" />
+  <line x1="150" y1="430" x2="190" y2="425" stroke="#ddd" stroke-width="2" />
+  <line x1="260" y1="415" x2="275" y2="395" stroke="#eee" stroke-width="2" />
+  <line x1="260" y1="415" x2="275" y2="435" stroke="#eee" stroke-width="2" />
+  <line x1="260" y1="415" x2="285" y2="415" stroke="#eee" stroke-width="2" />
+  <line x1="250" y1="410" x2="280" y2="390" stroke="#fff" stroke-width="4" />
+  <line x1="250" y1="410" x2="280" y2="430" stroke="#fff" stroke-width="4" />
+  <line x1="250" y1="410" x2="265" y2="380" stroke="#ddd" stroke-width="2" />
+  <line x1="250" y1="410" x2="265" y2="440" stroke="#ddd" stroke-width="2" />
+  <line x1="180" y1="410" x2="150" y2="400" stroke="#fff" stroke-width="3" />
+  <line x1="180" y1="410" x2="150" y2="420" stroke="#fff" stroke-width="3" />
+  <circle cx="265" cy="400" r="3" fill="#fff" />
+  <circle cx="275" cy="420" r="2" fill="#fff" />
+</svg>

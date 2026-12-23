@@ -7,6 +7,7 @@
 | `news_pilot_0002` | `2026-12-12T01:15` |  | `2:52` | [Read](news/news_pilot_0002.md) |
 | `news_pilot_0001_v2` | `2026-12-12T01:05` |  | `5:12` | [Read](news/news_pilot_0001_v2.md) |
 | `news_pilot_0001` | `2026-12-12T01:04` |  | `8:35` | [Read](news/news_pilot_0001.md) |
+| `news_ed_0010` | `2026-12-23T07:30` | telephone_to_infinity | `3:00` | [Read](news/news_ed_0010.md) |
 | `news_ed_0009` | `2026-12-22T10:55` | telephone_to_infinity | `2:58` | [Read](news/news_ed_0009.md) |
 | `news_ed_0008` | `2026-12-22T07:30` | telephone_to_infinity | `2:56` | [Read](news/news_ed_0008.md) |
 | `news_ed_0007` | `2026-12-21T10:57` | art_carnage | `2:58` | [Read](news/news_ed_0007.md) |
@@ -21,6 +22,7 @@
 
 | Edition | Printed | Pages | Special |
 | :--- | :--- | :--- | :--- |
+| `signal_ed_0012` (#12) | `2026-12-23T07:30` | `5` | Standard |
 | `signal_ed_0011` (#11) | `2026-12-22T07:31` | `5` | Standard |
 | `signal_ed_0010` (#10) | `2026-12-21T10:57` | `5` | Standard |
 | `signal_ed_0009` (#9) | `2026-12-18T12:21` | `5` | Standard |

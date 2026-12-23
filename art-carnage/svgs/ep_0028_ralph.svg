@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <defs><radialGradient id="ralph_p1_g1" cx="30%" cy="30%" r="70%"><stop offset="0%" stop-color="#666" /><stop offset="100%" stop-color="#111" /></radialGradient></defs>
+  <ellipse cx="200" cy="410" rx="35" ry="10" fill="#E0D8C0" />
+  <ellipse cx="350" cy="415" rx="40" ry="12" fill="#E0D8C0" />
+  <path d="M 170,400 Q 200,415 230,400 L 230,280 Q 230,220 215,190 L 215,160 Q 200,150 185,160 L 185,190 Q 170,220 170,280 Z" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
+  <rect x="187" y="195" width="26" height="5" fill="#D21F3C" />
+  <rect x="187" y="202" width="26" height="5" fill="#D21F3C" />
+  <circle cx="350" cy="350" r="60" fill="url(#ralph_p1_g1)" />
+  <circle cx="342" cy="340" r="6" fill="#222" />
+  <circle cx="358" cy="340" r="6" fill="#222" />
+  <circle cx="350" cy="330" r="6" fill="#222" />
+  <path d="M350 410 L350 780" stroke="#fff" stroke-width="6" fill="none" opacity="0.4" />
+  <ellipse cx="635" cy="615" rx="25" ry="15" fill="#777" opacity="0.5" />
+  <line x1="320" y1="800" x2="820" y2="800" stroke="#ccc" stroke-width="1" />
+  <line x1="345" y1="386" x2="435" y2="386" stroke="#800" stroke-width="1" />
+  <line x1="345" y1="399" x2="435" y2="399" stroke="#800" stroke-width="1" />
+  <ellipse cx="256" cy="408" rx="180" ry="30" fill="#ddd5c8" />
+  <ellipse cx="340" cy="412" rx="45" ry="18" fill="#c0b8a9" />
+  <ellipse cx="320" cy="315" rx="12" ry="8" fill="#fff" opacity="0.4" />
+  <path d="M185 320 Q175 400 190 480" stroke="#fff" stroke-width="4" fill="none" opacity="0.5" />
+</svg>
