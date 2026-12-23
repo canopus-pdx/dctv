@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <defs><radialGradient id="alice_p2_vg" cx="50%" cy="42%" r="72%"><stop offset="0%" stop-color="#fffaf0" /><stop offset="100%" stop-color="#ece3cf" /></radialGradient></defs>
+  <rect x="0" y="0" width="512" height="512" fill="url(#alice_p2_vg)" />
+  <ellipse cx="256" cy="432" rx="118" ry="16" fill="#14243b" opacity="0.12" />
+  <circle cx="256" cy="92" r="26" fill="none" stroke="#14243b" stroke-width="11" />
+  <line x1="256" y1="118" x2="256" y2="372" stroke="#14243b" stroke-width="15" stroke-linecap="round" />
+  <line x1="168" y1="178" x2="344" y2="178" stroke="#14243b" stroke-width="13" stroke-linecap="round" />
+  <path d="M150 296 Q150 384 256 384 Q362 384 362 296" fill="none" stroke="#14243b" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="132,300 150,256 176,302" fill="#14243b" />
+  <polygon points="380,300 362,256 336,302" fill="#14243b" />
+</svg>

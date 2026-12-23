@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <circle cx="256" cy="80" r="20" fill="none" stroke="#2C3E50" stroke-width="8" />
+  <rect x="180" y="120" width="152" height="15" rx="5" fill="#2C3E50" />
+  <rect x="248" y="120" width="16" height="250" fill="#2C3E50" />
+  <path d="M160 320 Q256 420 352 320" fill="none" stroke="#2C3E50" stroke-width="16" stroke-linecap="round" />
+  <polygon points="160,320 140,300 175,310" fill="#2C3E50" />
+  <polygon points="352,320 372,300 337,310" fill="#2C3E50" />
+  <path d="M250,140 Q275,150 250,160" stroke="#BDB76B" stroke-width="8" fill="none" />
+  <path d="M250,160 Q225,170 250,180" stroke="#BDB76B" stroke-width="8" fill="none" />
+  <path d="M250,180 Q275,190 250,200" stroke="#BDB76B" stroke-width="8" fill="none" />
+  <line x1="246" y1="140" x2="246" y2="350" stroke="#708090" stroke-width="3" />
+  <line x1="175" y1="126" x2="325" y2="126" stroke="#708090" stroke-width="3" />
+  <path d="M150,300 Q200,320 240,345" stroke="#708090" stroke-width="3" fill="none" />
+  <path d="M350,300 Q300,320 260,345" stroke="#708090" stroke-width="3" fill="none" />
+  <line x1="253" y1="130" x2="253" y2="460" stroke="#9daabf" stroke-width="3" />
+  <line x1="178" y1="126" x2="334" y2="126" stroke="#9daabf" stroke-width="3" />
+  <path d="M240 75 A30 30 0 0 1 272 75" fill="none" stroke="#9daabf" stroke-width="3" />
+  <line x1="280" y1="440" x2="330" y2="410" stroke="#9daabf" stroke-width="3" />
+  <line x1="232" y1="440" x2="182" y2="410" stroke="#9daabf" stroke-width="3" />
+</svg>

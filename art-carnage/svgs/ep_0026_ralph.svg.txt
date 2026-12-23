@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <ellipse cx="256" cy="390" rx="100" ry="20" fill="#DDD" opacity="0.5" />
+  <path d="M140 260 C80 260 80 340 140 340" fill="none" stroke="#333" stroke-width="30" stroke-linecap="round" />
+  <ellipse cx="256" cy="300" rx="120" ry="90" fill="#FFFFFF" stroke="#333" stroke-width="3" />
+  <path d="M140 260 C80 260 80 340 140 340" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" />
+  <path d="M360 280 L410 230 L425 245 L375 295 Z" fill="#FFFFFF" stroke="#333" stroke-width="2" />
+  <path d="M210 220 Q256 180 302 220 Z" fill="#FFFFFF" stroke="#333" stroke-width="3" />
+  <circle cx="256" cy="190" r="10" fill="#FFFFFF" stroke="#333" stroke-width="2" />
+  <ellipse cx="256" cy="300" rx="110" ry="20" fill="none" stroke="#003399" stroke-width="10" />
+  <circle cx="256" cy="300" r="15" fill="#003399" />
+  <path d="M200 245 Q256 225 312 245" stroke="#fff" stroke-width="6" fill="none" opacity="0.8" />
+  <path d="M245 198 Q256 193 267 198" stroke="#fff" stroke-width="4" fill="none" opacity="0.8" />
+  <path d="M165 270 Q158 280 165 290" stroke="#fff" stroke-width="4" fill="none" opacity="0.8" />
+  <path d="M365 255 L380 235" stroke="#fff" stroke-width="4" fill="none" opacity="0.8" />
+  <circle cx="210" cy="300" r="6" fill="#0033aa" />
+  <circle cx="302" cy="300" r="6" fill="#0033aa" />
+  <circle cx="256" cy="280" r="4" fill="#0033aa" />
+  <ellipse cx="256" cy="380" rx="90" ry="12" fill="#ddd" opacity="0.6" />
+  <ellipse cx="200" cy="250" rx="15" ry="8" fill="#fff" opacity="0.6" />
+  <ellipse cx="310" cy="250" rx="10" ry="5" fill="#fff" opacity="0.4" />
+  <circle cx="230" cy="270" r="4" fill="#0033aa" />
+  <circle cx="256" cy="265" r="4" fill="#0033aa" />
+  <circle cx="282" cy="270" r="4" fill="#0033aa" />
+  <circle cx="230" cy="330" r="4" fill="#0033aa" />
+  <circle cx="256" cy="335" r="4" fill="#0033aa" />
+  <circle cx="282" cy="330" r="4" fill="#0033aa" />
+  <circle cx="256" cy="180" r="3" fill="#0033aa" />
+</svg>

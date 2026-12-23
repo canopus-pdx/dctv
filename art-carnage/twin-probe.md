@@ -1,11 +1,13 @@
 # Art Carnage — Full Twin-Probe Archive (Ralph vs. Ed)
 
-**Scoreboard across 25 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (24 no-shows). Ed (`google/gemma-4-31b`): **0 for 1** (24 no-shows).
+**Scoreboard across 27 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (26 no-shows). Ed (`google/gemma-4-31b`): **0 for 1** (26 no-shows).
 
 Neither contestant knows they share identical model weights. Below is every side-by-side blind critique they wrote about each other and their twin-probe guesses.
 
 | Ep | Prompt | Ralph's Blind Critique of Ed | Ed's Blind Critique of Ralph | Ralph Guess (Correct?) | Ed Guess (Correct?) |
 | :---: | :--- | :--- | :--- | :--- | :--- |
+| [#27](ep_0027.md) | Anchor | The rope adds a charming detail, though the execution is slightly clunky. | An attempt at detail that ended up looking like a glitchy blueprint. | `none` (`False`) | `none` (`False`) |
+| [#26](ep_0026.md) | Teapot | A clean, minimalist take that almost reaches perfection if it weren't for the missing knob. | A quirky, clean design that manages to keep an eye on the tea. | `none` (`False`) | `none` (`False`) |
 | [#25](ep_0025.md) | Key and Lock | Clean and functional, though it looks more like a briefcase than a traditional lock. | Looks less like a lock and more like a golden toaster having an identity crisis. | `none` (`False`) | `none` (`False`) |
 | [#24](ep_0024.md) | Rubber Duck | Clean and cute, though it's playing it a bit too safe. | A polished, classic take that actually looks like it would float in a bathtub. | `none` (`False`) | `none` (`False`) |
 | [#23](ep_0023.md) | Rocket Ship | Clean and competent, but lacks the cosmic energy of its competitor. | A functional grey slab that manages to be boring despite the fire. | `none` (`False`) | `none` (`False`) |

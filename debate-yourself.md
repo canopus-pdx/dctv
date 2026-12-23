@@ -4,6 +4,7 @@ One local open-weight model argues both sides of a ridiculous proposition, then 
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Borat Field Guide: Is a Tortoise a Type of Dog or a Cat in a Hat? | `google_gemma-4-26b-a4b-it` | **TYPE OF DOG** | `2026-12-22` | [debate_yourself_20261222_221505](debate-yourself/debate_yourself_20261222_221505.md) |
 | Ali G Science: Could Astronauts Walk on the Sun If They Go in the Winter? | `google/gemma-4-31b` | **STILL ON FIRE** | `2026-12-22` | [debate_yourself_20261222_124505](debate-yourself/debate_yourself_20261222_124505.md) |
 | What do you actually do with the weird spare button sewn inside a shirt (and when a button actually falls off)? | `hermes-4-14b` | **SAVE & SEW IT** | `2026-12-21` | [debate_yourself_20261221_221510](debate-yourself/debate_yourself_20261221_221510.md) |
 | Silver Spoons Erin Gray vs. Buck Rogers Erin Gray | `mistralai/ministral-3-8b` | **SILVER SPOONS** | `2026-12-21` | [debate_yourself_20261221_124502](debate-yourself/debate_yourself_20261221_124502.md) |
