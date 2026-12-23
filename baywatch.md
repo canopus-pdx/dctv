@@ -2,6 +2,7 @@
 
 | Ep | Title | Hazard | Outcome | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Ep #20 | Driftwood Logjam Off the Point | Storm-Washed Timber & Rolling Surf | **SAVED** | [bw_ep_0020](baywatch/bw_ep_0020.md) |
 | Ep #19 | Heatwave Mirage at Sector 4 | 104-Degree Beach Heat & Cold-Water Shock | **SAVED** | [bw_ep_0019](baywatch/bw_ep_0019.md) |
 | Ep #18 | The Rogue Weather Buoy | Unmoored Steel NOAA Buoy in the Break | **SAVED** | [bw_ep_0018](baywatch/bw_ep_0018.md) |
 | Ep #17 | Low-Tide Sinkhole on the Sandbar | Collapsing Sandbar & Flash Rip Channel | **SAVED** | [bw_ep_0017](baywatch/bw_ep_0017.md) |

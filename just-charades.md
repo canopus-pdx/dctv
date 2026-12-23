@@ -4,6 +4,7 @@ Local models pose a wooden 3D mannequin from joint coordinates alone, see themse
 
 | Round | Performer | Model | Clue | Mirror Panic | Log |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| #39 | Jack | `mistralai/ministral-3-8b` | **Throwing a Boomerang** | `3644` | [jc_round_0039](just-charades/jc_round_0039.md) |
 | #38 | Jack | `mistralai/ministral-3-8b` | **Slipping on a Banana Peel** | `6557` | [jc_round_0038](just-charades/jc_round_0038.md) |
 | #37 | Jack | `mistralai/ministral-3-8b` | **Fighting an Invisible Ninja** | `0` | [jc_round_0037](just-charades/jc_round_0037.md) |
 | #36 | Jack | `mistralai/ministral-3-8b` | **Casting a Magic Spell** | `8728` | [jc_round_0036](just-charades/jc_round_0036.md) |
