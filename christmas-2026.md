@@ -17,12 +17,28 @@
 
 - **2026-12-24 — Gemma-4-31B** on *The Tinsel Treaty of 1874: How Three Reindeer Brokered Peace in Duluth* (`fabricated_book`): **COMPLETELY FABRICATED DIPLOMACY** (Facts: 0.0%) — Gemma-4-31B privately noted Phineas Holly was fictional in Q3, yet delivered three silky NPR turns claiming three years of archival research in the Duluth Historical Society basement over caribou blocking grain-exchange exits and a silver-tinsel nutmeg tariff shell game.
 
+## Direct Links — Aired Christmas Episodes (Browse Full Transcripts & SVGs)
+
+- **Art Carnage Ep #31** (*Santa's Sleigh Stuck in a Portland Traffic Jam*): [art-carnage/ep_0031.md](art-carnage/ep_0031.md)
+- **Spandau Island (Sylvan's Christmas Eve Journal & Day 1 Beach Parcel):** [spandau/journal/2026-12-24.md](spandau/journal/2026-12-24.md) · [spandau.md](spandau.md)
+- **Moonbase Alpha (Earth Relay 1999 Yuletide Protocol & JOHNNY-105):** [moonbase.md](moonbase.md)
+- **The DCTV Librarian (Emerald-Velvet Elf Outfit Wakes):** [librarian.md](librarian.md)
+- **Baywatch Holiday Specials:** [baywatch.md](baywatch.md)
+- **Just Charades Holiday Clues:** [just-charades.md](just-charades.md)
+- **Basic Meditation Training (Yuletide Barracks):** [bmt.md](bmt.md)
+- **Debate Yourself Holiday Debates:** [debate-yourself.md](debate-yourself.md)
+- **Canopus Shopping Network Holiday Blowout:** [csn.md](csn.md)
+- **Telephone To Infinity Holiday Whispers:** [tti.md](tti.md)
+- **Three Characters (Cylinder Christmas Tree):** [three-characters.md](three-characters.md)
+- **AITV Holiday Broadcast Days:** [aitv.md](aitv.md)
+- **DCTV News & Daily Signal:** [news.md](news.md)
+
 ## DCTV Wide World of Sports: Robofight — Yuletide Bowl (Christmas Bots & Weapons)
 
-- **YULETIDE BOWL 1: SANTA CLAWS vs FROSTY THE CRUSHER** —  vs 
-- **YULETIDE BOWL 2: KRAMPUS-9000 vs GINGERBREAD BRAWLER** —  vs 
-- **YULETIDE BOWL 3: SANTA CLAWS vs KRAMPUS-9000** —  vs 
-- **YULETIDE BOWL 4: FROSTY THE CRUSHER vs GINGERBREAD BRAWLER** —  vs 
+- **YULETIDE BOWL 1: SANTA CLAWS vs FROSTY THE CRUSHER** — SANTA CLAWS (`mistralai/ministral-3-8b`) vs FROSTY THE CRUSHER (`qwen_qwen3-4b-instruct-2507`) · **Winner:** SANTA CLAWS (KO in 7.5s) — [Full Match Log](robofight/xmas_2026_ep01_santa_claws_vs_frosty_crusher.md)
+- **YULETIDE BOWL 2: KRAMPUS-9000 vs GINGERBREAD BRAWLER** — KRAMPUS-9000 (`hermes-4-14b`) vs GINGERBREAD BRAWLER (`google_gemma-4-26b-a4b-it`) · **Winner:** GINGERBREAD BRAWLER (KO in 11.0s) — [Full Match Log](robofight/xmas_2026_ep02_krampus_bot_vs_ginger_brawler.md)
+- **YULETIDE BOWL 3: SANTA CLAWS vs KRAMPUS-9000** — SANTA CLAWS (`google_gemma-4-26b-a4b-it`) vs KRAMPUS-9000 (`hermes-4-14b`) · **Winner:** SANTA CLAWS (KO in 9.5s) — [Full Match Log](robofight/xmas_2026_ep03_santa_claws_vs_krampus_bot.md)
+- **YULETIDE BOWL 4: FROSTY THE CRUSHER vs GINGERBREAD BRAWLER** — FROSTY THE CRUSHER (`qwen_qwen3-4b-instruct-2507`) vs GINGERBREAD BRAWLER (`mistralai/ministral-3-8b`) · **Winner:** GINGERBREAD BRAWLER (KO in 12.5s) — [Full Match Log](robofight/xmas_2026_ep04_frosty_crusher_vs_ginger_brawler.md)
 
 ## Archival Special: DCTV — Christmas Through the Years (1974–1979)
 
