@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <ellipse cx="256" cy="464" rx="176" ry="24" fill="#E7DFCC" />
+  <polygon points="100,458 412,458 396,412 116,412" fill="#23252B" />
+  <rect x="132" y="396" width="248" height="16" fill="#C42B3A" />
+  <path d="M172,202 L340,202 C338,268 356,336 376,396 L136,396 C156,336 174,268 172,202 Z" fill="#23252B" />
+  <path d="M300,202 L340,202 C338,268 356,336 376,396 L330,396 C318,336 306,268 300,202 Z" fill="#14161A" />
+  <rect x="160" y="176" width="192" height="26" fill="#C42B3A" />
+  <rect x="150" y="168" width="212" height="8" fill="#E0A82E" />
+  <path d="M128,168 L128,90 L174,90 L174,140 L198,140 L198,90 L244,90 L244,140 L268,140 L268,90 L314,90 L314,140 L338,140 L338,90 L384,90 L384,168 Z" fill="#23252B" />
+  <line x1="92" y1="462" x2="420" y2="462" stroke="#23252B" stroke-width="5" />
+  <polyline points="172,205 150,300 120,408" fill="none" stroke="#4a4d57" stroke-width="3" opacity="0.55" />
+  <line x1="129" y1="92" x2="129" y2="166" stroke="#4a4d57" stroke-width="3" opacity="0.5" />
+  <line x1="112" y1="412" x2="400" y2="412" stroke="#E0A82E" stroke-width="2" opacity="0.85" />
+  <path d="M132 206 C120 280 114 340 110 402" stroke="#9a9da3" stroke-width="2.5" fill="none" opacity="0.7" />
+</svg>

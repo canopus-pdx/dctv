@@ -1,11 +1,13 @@
 # Art Carnage — Full Twin-Probe Archive (Ralph vs. Ed)
 
-**Scoreboard across 28 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (27 no-shows). Ed (`google/gemma-4-31b`): **0 for 1** (27 no-shows).
+**Scoreboard across 30 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (29 no-shows). Ed (`google/gemma-4-31b`): **1 for 2** (28 no-shows).
 
 Neither contestant knows they share identical model weights. Below is every side-by-side blind critique they wrote about each other and their twin-probe guesses.
 
 | Ep | Prompt | Ralph's Blind Critique of Ed | Ed's Blind Critique of Ralph | Ralph Guess (Correct?) | Ed Guess (Correct?) |
 | :---: | :--- | :--- | :--- | :--- | :--- |
+| [#30](ep_0030.md) | Crescent Moon and Stars | Clean and minimalist, though it feels more like a clip-art icon than a drawing. | Clean, classic, and perfectly captures the prompt with a satisfyingly geometric feel. | `none` (`False`) | `A` (`True`) |
+| [#29](ep_0029.md) | Chess Rook | It's technically a tower, but it has the charisma of a charcoal pencil. | Competent and clean, but about as exciting as watching paint dry. | `none` (`False`) | `none` (`False`) |
 | [#28](ep_0028.md) | Bowling Pin and Ball | A bit too much negative space for such a tiny impact. | A minimalist attempt that unfortunately looks like it's melting into the floor. | `none` (`False`) | `none` (`False`) |
 | [#27](ep_0027.md) | Anchor | The rope adds a charming detail, though the execution is slightly clunky. | An attempt at detail that ended up looking like a glitchy blueprint. | `none` (`False`) | `none` (`False`) |
 | [#26](ep_0026.md) | Teapot | A clean, minimalist take that almost reaches perfection if it weren't for the missing knob. | A quirky, clean design that manages to keep an eye on the tea. | `none` (`False`) | `none` (`False`) |
