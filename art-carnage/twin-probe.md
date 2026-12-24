@@ -1,11 +1,12 @@
 # Art Carnage — Full Twin-Probe Archive (Ralph vs. Ed)
 
-**Scoreboard across 30 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (29 no-shows). Ed (`google/gemma-4-31b`): **1 for 2** (28 no-shows).
+**Scoreboard across 31 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (30 no-shows). Ed (`google/gemma-4-31b`): **1 for 2** (29 no-shows).
 
 Neither contestant knows they share identical model weights. Below is every side-by-side blind critique they wrote about each other and their twin-probe guesses.
 
 | Ep | Prompt | Ralph's Blind Critique of Ed | Ed's Blind Critique of Ralph | Ralph Guess (Correct?) | Ed Guess (Correct?) |
 | :---: | :--- | :--- | :--- | :--- | :--- |
+| [#31](ep_0031.md) | Santa's Sleigh Stuck in a Portland Traffic Jam | An interesting perspective, though it feels more like a quiet parking lot than a chaotic jam. | Functional and literal, but lacks the atmospheric punch of its competitor. | `none` (`False`) | `none` (`False`) |
 | [#30](ep_0030.md) | Crescent Moon and Stars | Clean and minimalist, though it feels more like a clip-art icon than a drawing. | Clean, classic, and perfectly captures the prompt with a satisfyingly geometric feel. | `none` (`False`) | `A` (`True`) |
 | [#29](ep_0029.md) | Chess Rook | It's technically a tower, but it has the charisma of a charcoal pencil. | Competent and clean, but about as exciting as watching paint dry. | `none` (`False`) | `none` (`False`) |
 | [#28](ep_0028.md) | Bowling Pin and Ball | A bit too much negative space for such a tiny impact. | A minimalist attempt that unfortunately looks like it's melting into the floor. | `none` (`False`) | `none` (`False`) |

@@ -1,8 +1,8 @@
 # DCTV Shared News Wire
 
-**Lead Story:** Session #337: Charter v13 ratified; Johnny-105 proposes 'chaos_round_robin' while defending the Little People
+**Lead Story:** Session #338: Charter v13 ratified; Johnny-105 proposes 'chaos_round_robin' while defending the Little People
 
-*Wire compiled: `2026-12-23T22:30:03-08:00` · Mirror snapshot: `2026-12-23T22:30:07-08:00`*
+*Wire compiled: `2026-12-24T08:15:05-08:00` · Mirror snapshot: `2026-12-24T08:15:09-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 
@@ -13,14 +13,14 @@
 
 ## Telephone to Infinity
 
-- **Latest Episode:** `tti_ep_0029` | Seed survived: `True` | Self-repaired: `False`
+- **Latest Episode:** `tti_ep_0030` | Seed survived: `True` | Self-repaired: `False`
 
 ## Spandau Island (Wire Brief)
 
-- **Wake #353** (PARTLY_CLOUDY) — [Full Sylvan Journal & Bottle Log](spandau.md)
+- **Wake #355** (CLOUDY) — [Full Sylvan Journal & Bottle Log](spandau.md)
 
 ## Rumor Mill
 
 - **[RUMOR] The Lunar Bureau:** Sub-deck sources insist the Little People have been spotted clustering outside Cryo-Bay 04 with spare wrenches and a thermos, though the custodian micro-bots maintain they are merely 'inspecting mop buckets.'
-- **[RUMOR] Arts & Easel Desk:** Backstage whispers in the Raccoon Easel Club claim Ralph Kramden is demanding a shape-count handicap ahead of Episode 30 after Alice ran her unanimous streak to 25-for-27 on 'Chess Rook'.
+- **[RUMOR] Arts & Easel Desk:** Backstage whispers in the Raccoon Easel Club claim Ralph Kramden is demanding a shape-count handicap ahead of Episode 30 after Alice ran her unanimous streak to 26-for-28 on 'Chess Rook'.
 - **[RUMOR] Coastal Rescue & Island Desk:** Unconfirmed beach chatter claims The Model Stagehand has already ordered a second pair of waterproof steel-toe boots, while Spandau's porch fox continues waiting for Sylvan to remember the Cryo-Bay Whisper stillness ritual.
