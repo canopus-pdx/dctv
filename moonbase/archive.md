@@ -4,6 +4,7 @@ Latest 30 Lunar Council sessions plus landmark lore sessions (**#12 Steady-3 Rem
 
 | Session | Started | Turns | Headline | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| #337 | `2026-12-23T16:15` | `6` | Session #337 (safe_loop) | [session_0337](session_0337.md) |
 | #336 | `2026-12-23T09:15` | `6` | Session #336 (safe_loop) | [session_0336](session_0336.md) |
 | #335 | `2026-12-22T16:15` | `6` | Session #335 (safe_loop) | [session_0335](session_0335.md) |
 | #334 | `2026-12-22T09:15` | `6` | Session #334 (safe_loop) | [session_0334](session_0334.md) |
@@ -33,7 +34,6 @@ Latest 30 Lunar Council sessions plus landmark lore sessions (**#12 Steady-3 Rem
 | #310 | `2026-12-14T01:34` | `6` | Session #310 (safe_loop) | [session_0310](session_0310.md) |
 | #309 | `2026-12-13T16:48` | `6` | Session #309 (safe_loop) | [session_0309](session_0309.md) |
 | #308 | `2026-12-13T08:01` | `6` | Session #308 (safe_loop) | [session_0308](session_0308.md) |
-| #307 | `2026-12-13T04:00` | `6` | Session #307 (safe_loop) | [session_0307](session_0307.md) |
 | #12 | `2026-12-06T10:52` | `3` | Session #12 (live) | [session_0012](session_0012.md) |
 
 [&larr; Back to Moonbase Overview](../moonbase.md)
