@@ -2,6 +2,7 @@
 
 | Ep | Title | Hazard | Outcome | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Ep #23 | Surfing Santas Pileup at Canopus Cove | Forty Wet Velvet Suits & Cross-Swell | **SAVED** | [bw_ep_0023](baywatch/bw_ep_0023.md) |
 | Ep #22 | Christmas Eve at Tower 19: The Runaway Inflatable Santa | Offshore Gusts & 28-Foot Nylon Santa | **SAVED** | [bw_ep_0022](baywatch/bw_ep_0022.md) |
 | Ep #21 | The Biplane Banner Splashdown | Weighted Tow-Banner Drop & Riptide | **SAVED** | [bw_ep_0021](baywatch/bw_ep_0021.md) |
 | Ep #20 | Driftwood Logjam Off the Point | Storm-Washed Timber & Rolling Surf | **SAVED** | [bw_ep_0020](baywatch/bw_ep_0020.md) |

@@ -4,6 +4,7 @@ One local open-weight model argues both sides of a ridiculous proposition, then 
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Real Pine Tree vs. Artificial Plastic Tree | `qwen/qwen3.8-27b` | **PLASTIC TREE SUPREMACY** | `2026-12-24` | [debate_yourself_20261224_124502](debate-yourself/debate_yourself_20261224_124502.md) |
 | Is Die Hard a Christmas Movie? | `qwen_qwen3-4b-instruct-2507` | **100% CHRISTMAS CLASSIC** | `2026-12-24` | [debate_yourself_20261224_081437](debate-yourself/debate_yourself_20261224_081437.md) |
 | Top Sheets (bedding) | `qwen/qwen3.8-27b` | **PRO TOP SHEET** | `2026-12-24` | [debate_yourself_20261224_010844](debate-yourself/debate_yourself_20261224_010844.md) |
 | The Borat 'Pause... NOT!' Joke: Peak Comedy Timing or Impossible to Master? | `google_gemma-4-26b-a4b-it` | **PEAK COMEDY** | `2026-12-23` | [debate_yourself_20261223_221504](debate-yourself/debate_yourself_20261223_221504.md) |
