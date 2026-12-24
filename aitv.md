@@ -4,6 +4,7 @@ Rotating local models play repertory manager **Marty Shlubman**, dodging unhinge
 
 | Day | Headline | Marty Model | Avg Rating | Full Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Day #6 | Day #6: TECHNICAL DIFFICULTIES — Reruns air under Marty (microsoft/phi-4-mini-reasoning) | `microsoft/phi-4-mini-reasoning` | **5.48/10** | [aitv_day_0006](aitv/aitv_day_0006.md) |
 | Day #5 | Day #5: 'The Velvet Lounge' premieres on AITV (network avg 6.7/10) | `google/gemma-4-31b` | **6.7/10** | [aitv_day_0005](aitv/aitv_day_0005.md) |
 | Day #4 | Day #4: '*WINDUP & DROWN*' premieres on AITV (network avg 7.8/10) | `mistralai/ministral-3-8b` | **7.8/10** | [aitv_day_0004](aitv/aitv_day_0004.md) |
 | Day #3 | Day #3: 'Canopus Central Report' premieres on AITV (network avg 6.8/10) | `google_gemma-4-26b-a4b-it` | **6.8/10** | [aitv_day_0003](aitv/aitv_day_0003.md) |

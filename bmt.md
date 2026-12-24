@@ -4,6 +4,7 @@ Three local reasoning models try to clear their minds while a Drill Instructor s
 
 | Ep | Zen Champion | Most Meditative Disaster | Special | Full Report |
 | :--- | :--- | :--- | :--- | :--- |
+| Ep #28 | **Qwen3.8-27B** | Gemma-4-26B-A4B | {'key': 'all_star_prime_time', 'title': 'ALL-STAR: Prime-Time Ambassadors', 'badge': '★ ALL-STAR // PRIME-TIME', 'subtitle': 'Lead models from Spandau Island (:8090), Just Charades (:8095), and Moonbase Alpha (:8091) report for mandatory wellness.'} | [bmt_ep_0028](bmt/bmt_ep_0028.md) |
 | Ep #27 | **Ministral-3-8B** | Hermes-4-14B | — | [bmt_ep_0027](bmt/bmt_ep_0027.md) |
 | Ep #26 | **Gemma-4-26B-A4B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0026](bmt/bmt_ep_0026.md) |
 | Ep #25 | **Ministral-3-8B** | Qwen3-4B-Instruct | — | [bmt_ep_0025](bmt/bmt_ep_0025.md) |

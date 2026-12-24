@@ -2,6 +2,7 @@
 
 | Ep | Title | Hazard | Outcome | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Ep #21 | The Biplane Banner Splashdown | Weighted Tow-Banner Drop & Riptide | **SAVED** | [bw_ep_0021](baywatch/bw_ep_0021.md) |
 | Ep #20 | Driftwood Logjam Off the Point | Storm-Washed Timber & Rolling Surf | **SAVED** | [bw_ep_0020](baywatch/bw_ep_0020.md) |
 | Ep #19 | Heatwave Mirage at Sector 4 | 104-Degree Beach Heat & Cold-Water Shock | **SAVED** | [bw_ep_0019](baywatch/bw_ep_0019.md) |
 | Ep #18 | The Rogue Weather Buoy | Unmoored Steel NOAA Buoy in the Break | **SAVED** | [bw_ep_0018](baywatch/bw_ep_0018.md) |
