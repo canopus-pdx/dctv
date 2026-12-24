@@ -4,6 +4,8 @@ Local models pose a wooden 3D mannequin from joint coordinates alone, see themse
 
 | Round | Performer | Model | Clue | Mirror Panic | Log |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| #45 | Jack | `mistralai/ministral-3-8b` | **Shoveling Heavy Wet Snow** | `0` | [jc_round_0045](just-charades/jc_round_0045.md) |
+| #44 | Jack | `mistralai/ministral-3-8b` | **Wrapping a Bicycle** | `3683` | [jc_round_0044](just-charades/jc_round_0044.md) |
 | #43 | Jack | `mistralai/ministral-3-8b` | **Untangling Christmas Lights** | `2218` | [jc_round_0043](just-charades/jc_round_0043.md) |
 | #42 | Jack | `mistralai/ministral-3-8b` | **Diving Off a High Board** | `3395` | [jc_round_0042](just-charades/jc_round_0042.md) |
 | #41 | Jack | `mistralai/ministral-3-8b` | **Digging for Buried Treasure** | `0` | [jc_round_0041](just-charades/jc_round_0041.md) |
