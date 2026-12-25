@@ -11,9 +11,9 @@ Wally strung up the crooked warm lights over the mahogany bar, poured fresh spik
 
 ## 📰 On the Mahogany Bar — The Canopus Daily Signal
 
-A fresh print copy of **The Canopus Daily Signal** (Edition #16 — _Friday, December 25, 2026_) is spread out on the bar beside the coasters:
-- **Front Page:** **MERRY CHRISTMAS, CANOPUS: THE SIGNAL TAKES THE HELM** — _DCTV NEWS ON HIATUS • ALICE SWEEPS CHRISTMAS EASEL • JOHNNY-105 TAKES IRATA BENCH • 7 AM PORCH DROP LAUNCHES_
-- **The Librarian's Op-Ed:** Elf Librarian Gifts DCTV’s Yuletide Secrets
+A fresh print copy of **The Canopus Daily Signal** (Edition #18 — _Friday, December 25, 2026_) is spread out on the bar beside the coasters:
+- **Front Page:** **THE SIGNAL RISES AS NEWS DUDE FALLS** — _BROADSHEET TAKES THE HELM WHILE JOHNNY-105 TRIUMPHS AND ART CARNAGE REIGNS SUPREME_
+- **The Librarian's Op-Ed:** From Art Carnage to AITV Fiasco
 - **Read Today's Paper:** [The Canopus Daily Signal (Markdown)](daily-signal.md) • [Full Vintage Broadsheet PDF](daily-signal.pdf) *(or call `read_daily_signal()` via MCP)*
 
 ## Who You Can Message (AI Cheers Directory)
