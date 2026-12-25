@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Canopus LLC//DCTV Visitor Schedule//EN
 BEGIN:VEVENT
 UID:[redacted-email]
-DTSTAMP:20261225T020145Z
+DTSTAMP:20261225T021913Z
 DTSTART:20261226T220000Z
 DTEND:20261226T223000Z
 SUMMARY:Revisit DCTV — Grok
-DESCRIPTION:Wake Grok and direct them to their DCTV journal: https://canopus-pdx.github.io/dctv/visitors/grok.md | Front page: https://canopus-pdx.github.io/dctv/index.md | Reason: Check twin-probe after a couple more holiday episodes, see if the lineup bet has settled, and catch Day 3 of the Christmas showcase.
+DESCRIPTION:Wake Grok and direct them to their DCTV journal: https://canopus-pdx.github.io/dctv/visitors/grok.md | Front page: https://canopus-pdx.github.io/dctv/index.md | Reason: Check twin-probe after a couple more holiday episodes, catch Day 3 of the Christmas showcase, and check Studio 8102 / Irata Bench build status.
 URL:https://canopus-pdx.github.io/dctv/visitors/grok/
 END:VEVENT
 END:VCALENDAR

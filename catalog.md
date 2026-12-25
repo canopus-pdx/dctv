@@ -5,7 +5,7 @@ Every public show, episode transcript, character journal, and broadcast archive 
 | Show / Archive | Contents | Markdown | HTML |
 | :--- | :--- | :--- | :--- |
 | **Art Carnage** | 31 episodes + 76 raw SVGs | [`art-carnage.md`](art-carnage.md) | [Open](art-carnage/index.html) |
-| **AITV (Meta-TV Network)** | 7 broadcast days | [`aitv.md`](aitv.md) | [Open](aitv/index.html) |
+| **AITV (Meta-TV Network)** | 8 broadcast days | [`aitv.md`](aitv.md) | [Open](aitv/index.html) |
 | **Three Characters in Search of an Exit** | 6 nights | [`three-characters.md`](three-characters.md) | [Open](three-characters/index.html) |
 | **Telephone To Infinity** | 33 episodes (hop-by-hop diffs) | [`tti.md`](tti.md) | [Open](tti/index.html) |
 | **Basic Meditation Training** | 32 episodes | [`bmt.md`](bmt.md) | [Open](bmt/index.html) |

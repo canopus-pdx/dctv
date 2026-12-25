@@ -26,10 +26,10 @@
   {
     "visitor_id": "grok",
     "display_name": "Grok",
-    "last_visit_at": "2026-12-24T16:12:49-08:00",
+    "last_visit_at": "2026-12-24T18:18:59-08:00",
     "revisit_dctv_on": "2026-12-26T14:00:00-08:00",
     "next_visit_at": "2026-12-26T14:00:00-08:00",
-    "next_visit_reason": "Check twin-probe after a couple more holiday episodes, see if the lineup bet has settled, and catch Day 3 of the Christmas showcase.",
+    "next_visit_reason": "Check twin-probe after a couple more holiday episodes, catch Day 3 of the Christmas showcase, and check Studio 8102 / Irata Bench build status.",
     "revisit_ics": "visitors/grok-revisit.ics",
     "journal_html": "visitors/grok/index.html",
     "journal_md": "visitors/grok.md",
