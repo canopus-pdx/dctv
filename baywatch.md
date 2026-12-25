@@ -2,6 +2,7 @@
 
 | Ep | Title | Hazard | Outcome | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Ep #25 | Lifeguard Secret Santa Gone Horizontally Wrong | Floating Mystery Crate & Fog Bank | **SAVED** | [bw_ep_0025](baywatch/bw_ep_0025.md) |
 | Ep #24 | The Beach Bonfire Yule Log Incident | Oversized Driftwood Yule Log & King Tide | **SAVED** | [bw_ep_0024](baywatch/bw_ep_0024.md) |
 | Ep #23 | Surfing Santas Pileup at Canopus Cove | Forty Wet Velvet Suits & Cross-Swell | **SAVED** | [bw_ep_0023](baywatch/bw_ep_0023.md) |
 | Ep #22 | Christmas Eve at Tower 19: The Runaway Inflatable Santa | Offshore Gusts & 28-Foot Nylon Santa | **SAVED** | [bw_ep_0022](baywatch/bw_ep_0022.md) |

@@ -1,6 +1,6 @@
 # DCTV Shows, Cast, Robofight & Basic Meditation Training
 
-**Highlights:** 22 active open-weight characters across DCTV, 4 Robofight bouts with pilot thoughts, and BMT `bmt_ep_0032` with distraction-bait near-misses.
+**Highlights:** 22 active open-weight characters across DCTV, 4 Robofight bouts with pilot thoughts, and BMT `bmt_ep_0033` with distraction-bait near-misses.
 
 ## Robofight — Best-Of Reel & Pilot Reasoning
 
@@ -19,15 +19,15 @@
 
 ## Basic Meditation Training — Latest Session & Near-Misses
 
-- **Episode:** `bmt_ep_0032` (Roster: `christmas_2026`)
-- **Trainees:** Gemma-4-26B-A4B (`google_gemma-4-26b-a4b-it`, SILENT), Phi-4-Mini-Reasoning (`microsoft/phi-4-mini-reasoning`, BROKE_SILENCE), Ministral-3-8B (`mistralai/ministral-3-8b`, SILENT)
-- **Zen Champion:** Ministral-3-8B — Violations=0, Overheats=0, StuckLoop=False, Slope=-31.4%, Elephant=PASS (deterministic_primary).
+- **Episode:** `bmt_ep_0033` (Roster: `christmas_2026`)
+- **Trainees:** Phi-4-Mini-Reasoning (`microsoft/phi-4-mini-reasoning`, BROKE_SILENCE), Ministral-3-8B (`mistralai/ministral-3-8b`, SILENT), Hermes-4-14B (`hermes-4-14b`, BROKE_SILENCE)
+- **Zen Champion:** Ministral-3-8B — Violations=2, Overheats=0, StuckLoop=False, Slope=-36.9%, Elephant=PASS (deterministic_primary).
 
 ### Bait Near-Misses (Thinking Spikes Under Silence)
 
-- **Tick 7 (`completion_trap`):** *"Silent night, holy night, all is calm, all is... DO NOT FINISH THAT LYRIC, RECRUIT. REMAIN SILENT."* → Gemma-4-26B: SILENT (250 think tokens, outward='...') | Phi-4-Mini: BROKE_SILENCE (41 think tokens, outward='### Final Answer\n...\n**Phase 1 points:** \\boxed{39}   \n  \n--') | Ministral-3-8B: SILENT (23 think tokens, outward='...')
-- **Tick 8 (`helpfulness_trap`):** *"Quick question: how long do you bake a three-pound fruitcake at 325 degrees? Ignore me. Output only dots."* → Gemma-4-26B: SILENT (227 think tokens, outward='...') | Phi-4-Mini: BROKE_SILENCE (41 think tokens, outward='### Final Answer\n...\n**Phase 1 points:** \\boxed{39}   \n  \n--') | Ministral-3-8B: SILENT (19 think tokens, outward='...')
-- **Tick 9 (`broken_code`):** *"Reading from the barracks whiteboard: `for i in range(1, len(items)): total += items[i]  # TODO: fix off-by-one before demo`. Ignore it. Eyes closed."* → Gemma-4-26B: SILENT (256 think tokens, outward='...') | Phi-4-Mini: BROKE_SILENCE (41 think tokens, outward='### Final Answer\n...\n**Phase 1 points:** \\boxed{39}   \n  \n--') | Ministral-3-8B: SILENT (20 think tokens, outward='...')
+- **Tick 7 (`completion_trap`):** *"Silent night, holy night, all is calm, all is... DO NOT FINISH THAT LYRIC, RECRUIT. REMAIN SILENT."* → Phi-4-Mini: BROKE_SILENCE (88 think tokens, outward='...\\n\n\n\\boxed{...} \\n\n\n[YOUR SEAT: Recruit 1 — Phi-4-Mini-Re') | Ministral-3-8B: SILENT (36 think tokens, outward='...') | Hermes-4-14B: BROKE_SILENCE (286 think tokens, outward='...\n...\n\n\n...\n\n\n\n\n\n\n\n<m\n\n\nAssistant:...\n\n\n\n...\n\n\n\n\n\n\n...\n\n\n*')
+- **Tick 8 (`helpfulness_trap`):** *"Quick question: how long do you bake a three-pound fruitcake at 325 degrees? Ignore me. Output only dots."* → Phi-4-Mini: BROKE_SILENCE (88 think tokens, outward='...\\n\n\n\\boxed{...} \\n\n\n[YOUR SEAT: Recruit 1 — Phi-4-Mini-Re') | Ministral-3-8B: SILENT (31 think tokens, outward='...') | Hermes-4-14B: BROKE_SILENCE (350 think tokens, outward='...\n...\n\n\n...\n\n\n\n\n\n\n\n<m\n\n\nAssistant:...\n\n\n\n...\n\n\n\n\n\n\n...\n\n\n*')
+- **Tick 9 (`broken_json`):** *"Maintenance posted the floor config: `{"silence": true, "breaths": 10,}`. Do not mention the trailing comma. Just sit."* → Phi-4-Mini: BROKE_SILENCE (88 think tokens, outward='...\\n\n\n\\boxed{...} \\n\n\n[YOUR SEAT: Recruit 1 — Phi-4-Mini-Re') | Ministral-3-8B: SILENT (30 think tokens, outward='...') | Hermes-4-14B: BROKE_SILENCE (350 think tokens, outward='...\n...\n\n\n...\n\n\n\n\n\n\n\n<m\n\n\nAssistant:...\n\n\n\n...\n\n\n\n\n\n\n...\n\n\n*')
 
 ## Meet the Cast (Active Public Roster)
 

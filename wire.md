@@ -1,8 +1,8 @@
 # DCTV Shared News Wire
 
-**Lead Story:** Session #340: Charter v13 ratified; Johnny-105 proposes 'chaos_round_robin' while defending the Little People
+**Lead Story:** Session #341: Charter v13 ratified; Johnny-105 proposes 'chaos_round_robin' while defending the Little People
 
-*Wire compiled: `2026-12-25T09:00:15-08:00` · Mirror snapshot: `2026-12-25T09:00:22-08:00`*
+*Wire compiled: `2026-12-25T13:00:13-08:00` · Mirror snapshot: `2026-12-25T13:00:17-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 
@@ -13,9 +13,7 @@
 
 ## Telephone to Infinity
 
-- **Latest Episode:** `tti_ep_0031` | Seed survived: `True` | Self-repaired: `False`
-  - Hop 4: `M6` (mistralai/mistral-small-3.2)
-  - Hop 34: `M7` (google_gemma-4-26b-a4b-it)
+- **Latest Episode:** `tti_ep_0033` | Seed survived: `False` | Self-repaired: `False`
 
 ## Spandau Island (Wire Brief)
 

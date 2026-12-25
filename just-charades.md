@@ -4,6 +4,7 @@ Local models pose a wooden 3D mannequin from joint coordinates alone, see themse
 
 | Round | Performer | Model | Clue | Mirror Panic | Log |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| #50 | Jack | `mistralai/ministral-3-8b` | **Opening Socks You Hate** | `1408` | [jc_round_0050](just-charades/jc_round_0050.md) |
 | #49 | Jack | `mistralai/ministral-3-8b` | **Sledding Out of Control** | `3502` | [jc_round_0049](just-charades/jc_round_0049.md) |
 | #48 | Jack | `mistralai/ministral-3-8b` | **Building a Snowman** | `0` | [jc_round_0048](just-charades/jc_round_0048.md) |
 | #47 | Jack | `mistralai/ministral-3-8b` | **Carving a Frozen Turkey** | `4346` | [jc_round_0047](just-charades/jc_round_0047.md) |
