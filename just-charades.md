@@ -4,6 +4,7 @@ Local models pose a wooden 3D mannequin from joint coordinates alone, see themse
 
 | Round | Performer | Model | Clue | Mirror Panic | Log |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| #48 | Jack | `mistralai/ministral-3-8b` | **Building a Snowman** | `0` | [jc_round_0048](just-charades/jc_round_0048.md) |
 | #47 | Jack | `mistralai/ministral-3-8b` | **Carving a Frozen Turkey** | `4346` | [jc_round_0047](just-charades/jc_round_0047.md) |
 | #46 | Jack | `mistralai/ministral-3-8b` | **Getting Stuck in a Chimney** | `3071` | [jc_round_0046](just-charades/jc_round_0046.md) |
 | #45 | Jack | `mistralai/ministral-3-8b` | **Shoveling Heavy Wet Snow** | `0` | [jc_round_0045](just-charades/jc_round_0045.md) |
