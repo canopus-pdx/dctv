@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="246" y="400" width="20" height="80" fill="#5D3A1A" />
+  <polygon points="150,400 362,400 256,280" fill="#004d00" />
+  <polygon points="180,300 332,300 256,200" fill="#006400" />
+  <polygon points="210,220 296,220 256,130" fill="#008000" />
+  <polygon points="230,150 276,150 256,80" fill="#228B22" />
+  <polygon points="256,40 265,70 295,70 270,90 280,120 256,100 232,120 242,90 217,70 247,70" fill="#FFD700" />
+  <circle cx="220" cy="360" r="12" fill="#D21F3C" />
+  <circle cx="290" cy="340" r="12" fill="#D21F3C" />
+  <circle cx="256" cy="270" r="12" fill="#D21F3C" />
+  <circle cx="230" cy="210" r="12" fill="#D21F3C" />
+  <circle cx="280" cy="190" r="12" fill="#D21F3C" />
+  <polygon points="130,420 110,440 150,430" fill="#004d00" />
+  <polygon points="380,420 400,440 360,430" fill="#004d00" />
+  <polygon points="170,320 150,340 190,330" fill="#004d00" />
+  <polygon points="340,320 360,340 320,330" fill="#004d00" />
+  <polygon points="210,260 190,280 230,270" fill="#004d00" />
+  <polygon points="300,260 320,280 280,270" fill="#004d00" />
+  <polygon points="240,180 230,200 260,190" fill="#004d00" />
+  <polygon points="272,180 282,200 252,190" fill="#004d00" />
+  <line x1="235" y1="395" x2="245" y2="385" stroke="white" stroke-width="3" />
+  <line x1="295" y1="395" x2="305" y2="385" stroke="white" stroke-width="3" />
+  <line x1="265" y1="315" x2="275" y2="305" stroke="white" stroke-width="3" />
+  <line x1="235" y1="255" x2="245" y2="245" stroke="white" stroke-width="3" />
+  <line x1="305" y1="255" x2="315" y2="245" stroke="white" stroke-width="3" />
+  <polygon points="140,390 170,370 150,350" fill="#004d00" />
+  <polygon points="370,390 340,370 360,350" fill="#004d00" />
+  <polygon points="170,280 200,260 180,240" fill="#004d00" />
+  <polygon points="340,280 310,260 330,240" fill="#004d00" />
+  <line x1="230,195" y1="195" x2="240,185" stroke="#fff" stroke-width="3" />
+  <line x1="270,195" y1="195" x2="280,185" stroke="#fff" stroke-width="3" />
+  <line x1="256,260" y1="260" x2="266,250" stroke="#fff" stroke-width="3" />
+  <line x1="220,340" y1="340" x2="230,330" stroke="#fff" stroke-width="3" />
+  <line x1="280,315" y1="315" x2="290,305" stroke="#fff" stroke-width="3" />
+  <line x1="260,150" y1="140" x2="270,130" stroke="#fff" stroke-width="4" />
+  <line x1="230,250" y1="240" x2="220,230" stroke="#fff" stroke-width="4" />
+  <line x1="300,350" y1="340" x2="310,330" stroke="#fff" stroke-width="4" />
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="0" y="388" width="512" height="124" fill="#E3D6BE" />
+  <path d="M 78 372 C 78 458 158 496 256 496 C 354 496 434 458 434 372 Z" fill="#33424E" />
+  <ellipse cx="256" cy="372" rx="178" ry="46" fill="#45596A" />
+  <ellipse cx="256" cy="374" rx="152" ry="34" fill="#C8511F" />
+  <ellipse cx="206" cy="368" rx="56" ry="13" fill="#E08A3C" />
+  <circle cx="256" cy="316" r="64" fill="#E9F1F4" />
+  <path d="M 182 372 C 184 336 196 312 224 300 C 250 290 296 294 318 310 C 340 326 344 350 340 372 Z" fill="#FBFDFE" />
+  <circle cx="268" cy="246" r="58" fill="#FBFDFE" />
+  <circle cx="250" cy="236" r="7" fill="#23303A" />
+  <circle cx="292" cy="230" r="7" fill="#23303A" />
+  <ellipse cx="274" cy="274" rx="10" ry="14" fill="#23303A" />
+  <polygon points="300,258 374,290 302,278" fill="#E2701F" />
+  <polyline points="146,344 126,304 150,266 130,226 154,188 136,150" stroke="#B9C6CC" stroke-width="7" fill="none" />
+  <line x1="408" y1="146" x2="352" y2="330" stroke="#8A6A46" stroke-width="9" />
+  <ellipse cx="348" cy="344" rx="26" ry="16" fill="#8A6A46" />
+  <ellipse cx="258" cy="372" rx="95" ry="16" fill="none" stroke="#FBFDFE" stroke-width="3" opacity="0.75" />
+  <path d="M110 374 C130 366, 150 382, 170 374" stroke="#A8380F" stroke-width="3" fill="none" stroke-linecap="round" />
+  <ellipse cx="372" cy="376" rx="20" ry="6" fill="#FBFDFE" opacity="0.45" />
+  <ellipse cx="350" cy="340" rx="17" ry="7" fill="#C8511F" />
+  <line x1="352" y1="346" x2="374" y2="372" stroke="#6B4F2A" stroke-width="4" stroke-linecap="round" />
+  <ellipse cx="256" cy="474" rx="182" ry="20" fill="#3A3A32" opacity="0.16" />
+  <ellipse cx="255" cy="370" rx="92" ry="12" fill="#7E2A0E" opacity="0.35" />
+  <path d="M118 366 Q160 356 205 361" stroke="#F4E9D8" stroke-width="3" fill="none" opacity="0.7" />
+  <path d="M302 296 Q320 336 306 370" stroke="#DCE6EB" stroke-width="7" fill="none" opacity="0.8" />
+  <path d="M208 292 Q192 334 204 368" stroke="#DCE6EB" stroke-width="6" fill="none" opacity="0.7" />
+</svg>

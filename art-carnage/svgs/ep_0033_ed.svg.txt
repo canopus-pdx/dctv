@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <path d="M120 430 Q256 380 392 430 Q400 470 256 470 Q112 470 120 430" fill="#B87333" />
+  <path d="M180 360 Q256 280 332 360 Q340 410 256 410 Q172 410 180 360" fill="#B87333" />
+  <path d="M210 240 Q256 190 302 240 Q310 280 256 280 Q202 280 210 240" fill="#B87333" />
+  <polygon points="256,240 290,250 256,260" fill="#FF8C00" />
+  <circle cx="235" cy="230" r="6" fill="#111" />
+  <circle cx="277" cy="230" r="6" fill="#111" />
+  <circle cx="200" cy="440" r="7" fill="#6B8E23" />
+  <circle cx="310" cy="450" r="7" fill="#6B8E23" />
+  <rect x="240" y="380" width="12" height="12" rx="3" fill="#FFD700" />
+  <path d="M230 210 Q240 190 230 170" stroke="#EFEFEF" fill="none" stroke-width="3" />
+  <path d="M256 200 Q270 180 256 160" stroke="#EFEFEF" fill="none" stroke-width="3" />
+  <path d="M280 210 Q270 190 280 170" stroke="#EFEFEF" fill="none" stroke-width="3" />
+  <circle cx="230" cy="280" r="6" fill="#A0522D" />
+  <circle cx="270" cy="285" r="5" fill="#A0522D" />
+  <circle cx="210" cy="395" r="8" fill="#A0522D" />
+  <circle cx="300" cy="395" r="8" fill="#A0522D" />
+  <polygon points="200,440 215,445 205,450" fill="#FF8C00" />
+  <circle cx="310" cy="460" r="5" fill="#6B8E23" />
+  <circle cx="230" cy="240" r="8" fill="#fff" opacity="0.3" />
+  <circle cx="210" cy="460" r="5" fill="#a67c52" />
+  <circle cx="300" cy="475" r="7" fill="#a67c52" />
+  <circle cx="250" cy="490" r="6" fill="#a67c52" />
+  <polygon points="360,450 370,455 362,460" fill="#ff8c00" />
+  <circle cx="170" cy="450" r="4" fill="#4caf50" />
+  <circle cx="340" cy="470" r="4" fill="#4caf50" />
+</svg>

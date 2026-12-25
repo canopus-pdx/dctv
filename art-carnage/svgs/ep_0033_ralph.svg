@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <ellipse cx="256" cy="470" rx="160" ry="30" fill="#8B4513" />
+  <circle cx="256" cy="370" r="110" fill="#B8860B" />
+  <circle cx="256" cy="230" r="80" fill="#DAA520" />
+  <ellipse cx="256" cy="130" rx="60" ry="50" fill="#F0E68C" />
+  <path d="M256 180 Q270 200 256 230" stroke="#F0E68C" stroke-width="15" fill="none" />
+  <path d="M280 270 Q300 310 280 350" stroke="#DAA520" stroke-width="12" fill="none" />
+  <ellipse cx="200" cy="380" rx="20" ry="10" fill="#FF8C00" />
+  <ellipse cx="310" cy="450" rx="15" ry="8" fill="#FF8C00" />
+  <rect x="270" y="340" width="25" height="10" rx="5" fill="#6B8E23" />
+  <path d="M230 450 Q240 480 230 500" stroke="#b8860b" stroke-width="12" fill="none" />
+  <path d="M280 460 Q290 490 280 510" stroke="#b8860b" stroke-width="15" fill="none" />
+  <circle cx="320" cy="350" r="7" fill="#4a7c2c" />
+  <circle cx="190" cy="420" r="7" fill="#4a7c2c" />
+  <circle cx="280" cy="470" r="7" fill="#4a7c2c" />
+  <rect x="350" y="410" width="25" height="10" rx="3" fill="#ff8c00" transform="rotate(20 350 410)" />
+  <circle cx="235" cy="120" r="8" fill="#fff" />
+  <circle cx="275" cy="120" r="8" fill="#fff" />
+  <circle cx="237" cy="120" r="3" fill="#000" />
+  <circle cx="277" cy="120" r="3" fill="#000" />
+  <ellipse cx="256" cy="145" rx="10" ry="6" fill="#8b4513" />
+  <path d="M180 240 Q256 270 330 240" stroke="#b8860b" stroke-width="15" fill="none" />
+  <path d="M210 380 Q190 420 210 460" stroke="#8B4513" stroke-width="12" fill="none" stroke-linecap="round" />
+  <path d="M302 380 Q322 420 302 460" stroke="#8B4513" stroke-width="12" fill="none" stroke-linecap="round" />
+  <path d="M256 280 Q270 310 256 340" stroke="#DAA520" stroke-width="10" fill="none" stroke-linecap="round" />
+  <line x1="320" y1="160" x2="340" y2="150" stroke="#DAA520" stroke-width="3" />
+  <line x1="320" y1="180" x2="340" y2="180" stroke="#DAA520" stroke-width="3" />
+  <line x1="320" y1="200" x2="340" y2="210" stroke="#DAA520" stroke-width="3" />
+  <circle cx="280" cy="410" r="6" fill="#228B22" />
+  <ellipse cx="230" cy="430" rx="8" ry="4" fill="#FF8C00" />
+</svg>

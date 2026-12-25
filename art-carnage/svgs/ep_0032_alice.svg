@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="0" y="0" width="512" height="512" fill="#F7F3E9" />
+  <ellipse cx="256" cy="232" rx="214" ry="232" fill="#EFE7D3" />
+  <ellipse cx="256" cy="456" rx="152" ry="16" fill="#123026" opacity="0.18" />
+  <line x1="48" y1="468" x2="464" y2="468" stroke="#123026" stroke-width="3" opacity="0.22" />
+  <polygon points="238,392 274,392 258,458" fill="#3B2A1C" />
+  <polygon points="248,236 302,304 340,398 312,384 296,408 272,390 256,412 238,390 212,408 198,384 172,398 186,338" fill="#123026" />
+  <polygon points="260,172 306,244 322,312 300,300 288,322 268,304 252,326 236,306 216,320 202,300 190,312 206,250" fill="#1D4A36" />
+  <polygon points="272,92 302,158 310,218 292,206 280,228 266,210 252,226 240,208 226,214 236,160" fill="#2C6247" />
+  <polygon points="272,18 280,54 312,62 280,72 272,108 264,72 232,62 264,54" fill="#D9A21B" />
+  <circle cx="306" cy="360" r="15" fill="#C8102E" />
+  <circle cx="214" cy="330" r="11" fill="#C8102E" />
+  <circle cx="268" cy="268" r="9" fill="#E0B23C" />
+  <polygon points="372,214 424,196 380,226" fill="#1D4A36" />
+  <polygon points="392,300 448,286 398,312" fill="#123026" />
+  <polygon points="120,246 68,236 116,262" fill="#1D4A36" />
+  <polygon points="150,250 116,232 152,266" fill="#123026" />
+  <polygon points="300,332 344,318 306,348" fill="#1D4A36" />
+  <polygon points="332,250 356,238 336,262" fill="#C8102E" />
+  <line x1="212" y1="118" x2="196" y2="176" stroke="#3E7A5C" stroke-width="3" />
+  <polygon points="250,150 268,128 262,168" fill="#2C6247" />
+  <line x1="120,210 150,205" stroke="#123026" stroke-width="2" />
+  <polygon points="108,298 152,282 138,306" fill="#1D4A36" />
+  <polygon points="362,332 404,314 372,346" fill="#123026" />
+  <polygon points="378,178 412,166 392,196" fill="#C8102E" />
+  <polygon points="256,26 264,58 248,58" fill="#F7F3E9" />
+  <line x1="120" y1="468" x2="392" y2="468" stroke="#123026" stroke-width="3" />
+</svg>

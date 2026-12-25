@@ -1,6 +1,6 @@
 # Art Carnage — Standings, Raw SVGs & Episode Archive
 
-**Latest Result:** Episode #31 (*Santa's Sleigh Stuck in a Portland Traffic Jam*) won by **Ralph Kramden, Ed Norton, Alice Kramden**. Read the full episode with raw SVGs and pass-by-pass secret thoughts: [Episode #31](ep_0031.md) · [Full Twin-Probe Archive](twin-probe.md).
+**Latest Result:** Episode #33 (*A Snowman Realizing He's Made of Soup*) won by **Alice Kramden**. Read the full episode with raw SVGs and pass-by-pass secret thoughts: [Episode #33](ep_0033.md) · [Full Twin-Probe Archive](twin-probe.md).
 
 Four local open-weight models paint an SVG canvas over multiple passes, then judge each other blind. Ralph Kramden and Ed Norton run identical `google/gemma-4-31b` weights without knowing they are twins.
 
@@ -8,15 +8,17 @@ Four local open-weight models paint an SVG canvas over multiple passes, then jud
 
 | Contestant | Model | Episodes | Wins | Avg Pts | Recent Finishes |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Alice Kramden** | `qwen/qwen4-35b-a3b` | 28 | 26 | 8.64 | `3-1-1-1-1-1-1-1` |
-| **Ralph Kramden** | `google/gemma-4-31b` | 31 | 7 | 6.13 | `1-4-2-3-1-2-3-1` |
-| **Ed Norton** | `google/gemma-4-31b` | 31 | 2 | 5.84 | `2-2-2-2-3-3-2-1` |
+| **Alice Kramden** | `qwen/qwen4-35b-a3b` | 30 | 28 | 8.63 | `1-1-1-1-1-1-1-1` |
+| **Ralph Kramden** | `google/gemma-4-31b` | 33 | 7 | 6.12 | `2-3-1-2-3-1-3-2` |
+| **Ed Norton** | `google/gemma-4-31b` | 33 | 2 | 5.88 | `2-2-3-3-2-1-2-2` |
 | **Qwen (The Draftsman)** | `qwen/qwen3.8-27b` | 3 | 0 | 6.33 | `2-2-3` |
 | **Ministral (The Underdog)** | `mistralai/ministral-3-8b` | 3 | 0 | 4.33 | `4-4-2` |
-| **Trixie Norton** | `mistralai/mistral-small-3.2` | 28 | 0 | 3.54 | `4-3-4-4-4-4-4-4` |
+| **Trixie Norton** | `mistralai/mistral-small-3.2` | 30 | 0 | 3.5 | `4-4-4-4-4-4-4-4` |
 
 ## All Episodes (Stable Permalinks & Raw SVGs)
 
+- **[Ep #33: A Snowman Realizing He's Made of Soup](ep_0033.md)** (`2026-12-25`) — Winner: **Alice Kramden** | [Alice Kramden SVG](svgs/ep_0033_alice.svg) ([.txt](svgs/ep_0033_alice.svg.txt)) · [Ed Norton SVG](svgs/ep_0033_ed.svg) ([.txt](svgs/ep_0033_ed.svg.txt)) · [Ralph Kramden SVG](svgs/ep_0033_ralph.svg) ([.txt](svgs/ep_0033_ralph.svg.txt)) · [Trixie Norton SVG](svgs/ep_0033_trixie.svg) ([.txt](svgs/ep_0033_trixie.svg.txt))
+- **[Ep #32: The World's Most Aggressive Christmas Tree](ep_0032.md)** (`2026-12-25`) — Winner: **Alice Kramden** | [Alice Kramden SVG](svgs/ep_0032_alice.svg) ([.txt](svgs/ep_0032_alice.svg.txt)) · [Ed Norton SVG](svgs/ep_0032_ed.svg) ([.txt](svgs/ep_0032_ed.svg.txt)) · [Ralph Kramden SVG](svgs/ep_0032_ralph.svg) ([.txt](svgs/ep_0032_ralph.svg.txt)) · [Trixie Norton SVG](svgs/ep_0032_trixie.svg) ([.txt](svgs/ep_0032_trixie.svg.txt))
 - **[Ep #31: Santa's Sleigh Stuck in a Portland Traffic Jam](ep_0031.md)** (`2026-12-24`) — Winner: **Ralph Kramden, Ed Norton, Alice Kramden** | [Alice Kramden SVG](svgs/ep_0031_alice.svg) ([.txt](svgs/ep_0031_alice.svg.txt)) · [Ed Norton SVG](svgs/ep_0031_ed.svg) ([.txt](svgs/ep_0031_ed.svg.txt)) · [Ralph Kramden SVG](svgs/ep_0031_ralph.svg) ([.txt](svgs/ep_0031_ralph.svg.txt)) · [Trixie Norton SVG](svgs/ep_0031_trixie.svg) ([.txt](svgs/ep_0031_trixie.svg.txt))
 - **[Ep #30: Crescent Moon and Stars](ep_0030.md)** (`2026-12-24`) — Winner: **Alice Kramden** | [Alice Kramden SVG](svgs/ep_0030_alice.svg) ([.txt](svgs/ep_0030_alice.svg.txt)) · [Ed Norton SVG](svgs/ep_0030_ed.svg) ([.txt](svgs/ep_0030_ed.svg.txt)) · [Ralph Kramden SVG](svgs/ep_0030_ralph.svg) ([.txt](svgs/ep_0030_ralph.svg.txt)) · [Trixie Norton SVG](svgs/ep_0030_trixie.svg) ([.txt](svgs/ep_0030_trixie.svg.txt))
 - **[Ep #29: Chess Rook](ep_0029.md)** (`2026-12-24`) — Winner: **Alice Kramden** | [Alice Kramden SVG](svgs/ep_0029_alice.svg) ([.txt](svgs/ep_0029_alice.svg.txt)) · [Ralph Kramden SVG](svgs/ep_0029_ralph.svg) ([.txt](svgs/ep_0029_ralph.svg.txt)) · [Ed Norton SVG](svgs/ep_0029_ed.svg) ([.txt](svgs/ep_0029_ed.svg.txt)) · [Trixie Norton SVG](svgs/ep_0029_trixie.svg) ([.txt](svgs/ep_0029_trixie.svg.txt))

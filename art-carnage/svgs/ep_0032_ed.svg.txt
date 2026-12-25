@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="251" y="410" width="10" height="40" fill="#5D4037" />
+  <path d="M120,430 L180,390 L220,420 L260,380 L300,420 L340,370 L400,430 L350,320 L260,350 L170,320 Z" fill="#1B4D3E" />
+  <path d="M180,320 L230,270 L270,300 L310,260 L350,300 L380,320 L310,210 L260,240 L210,210 Z" fill="#1B4D3E" />
+  <path d="M230,210 L250,180 L260,140 L270,180 L290,210 Z" fill="#1B4D3E" />
+  <polygon points="256,120 262,140 280,140 266,150 270,170 256,160 242,170 246,150 232,140 250,140" fill="#FFD700" />
+  <circle cx="200" cy="380" r="7" fill="#8B0000" />
+  <circle cx="310" cy="390" r="8" fill="#8B0000" />
+  <circle cx="256" cy="340" r="7" fill="#8B0000" />
+  <circle cx="240" cy="280" r="6" fill="#8B0000" />
+  <circle cx="300" cy="270" r="6" fill="#8B0000" />
+  <circle cx="260" cy="210" r="5" fill="#8B0000" />
+  <line x1="256" y1="130" x2="256" y2="100" stroke="#FFD700" stroke-width="3" />
+  <line x1="245" y1="135" x2="220" y2="115" stroke="#FFD700" stroke-width="3" />
+  <line x1="267" y1="135" x2="292" y2="115" stroke="#FFD700" stroke-width="3" />
+  <polygon points="210,230 180,210 220,250" fill="#1B4D3E" />
+  <polygon points="300,230 330,210 290,250" fill="#1B4D3E" />
+  <polygon points="180,320 150,300 190,340" fill="#1B4D3E" />
+  <polygon points="330,320 360,300 320,340" fill="#1B4D3E" />
+  <polygon points="256,410 230,440 280,410" fill="#1B4D3E" />
+  <path d="M256,210 L256,230" stroke="#8B0000" stroke-width="4" />
+  <path d="M300,275 L300,295" stroke="#8B0000" stroke-width="4" />
+  <circle cx="200" cy="360" r="7" fill="#8B0000" />
+  <circle cx="310" cy="380" r="7" fill="#8B0000" />
+  <path d="M200 350 L200 370" stroke="#8B0000" stroke-width="3" />
+  <path d="M310 350 L310 370" stroke="#8B0000" stroke-width="3" />
+  <circle cx="256" cy="410" r="4" fill="#8B0000" />
+  <circle cx="150" cy="380" r="3" fill="#8B0000" />
+  <circle cx="362" cy="380" r="3" fill="#8B0000" />
+</svg>
