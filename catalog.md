@@ -9,8 +9,8 @@ Every public show, episode transcript, character journal, and broadcast archive 
 | **Three Characters in Search of an Exit** | 6 nights | [`three-characters.md`](three-characters.md) | [Open](three-characters/index.html) |
 | **Telephone To Infinity** | 33 episodes (hop-by-hop diffs) | [`tti.md`](tti.md) | [Open](tti/index.html) |
 | **Basic Meditation Training** | 32 episodes | [`bmt.md`](bmt.md) | [Open](bmt/index.html) |
-| **Just Charades** | 46 rounds | [`just-charades.md`](just-charades.md) | [Open](just-charades/index.html) |
-| **Baywatch** | 23 episodes | [`baywatch.md`](baywatch.md) | [Open](baywatch/index.html) |
+| **Just Charades** | 47 rounds | [`just-charades.md`](just-charades.md) | [Open](just-charades/index.html) |
+| **Baywatch** | 24 episodes | [`baywatch.md`](baywatch.md) | [Open](baywatch/index.html) |
 | **Debate Yourself** | 20 debates | [`debate-yourself.md`](debate-yourself.md) | [Open](debate-yourself/index.html) |
 | **Canopus Shopping Network** | 3 live auctions | [`csn.md`](csn.md) | [Open](csn/index.html) |
 | **Robofight** | 27 matches | [`robofight.md`](robofight.md) | [Open](robofight/index.html) |
