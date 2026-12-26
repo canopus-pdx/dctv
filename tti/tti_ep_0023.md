@@ -1,13 +1,13 @@
 # Telephone To Infinity — Ep #23: Sean Connery
 
-- **Episode ID:** `tti_ep_0023` | **Mode:** `stakes` | **Temp:** `0.8`
+- **Episode ID:** `tti_ep_0023` | **Mode:** `stakes` | **Hops:** `12`
 - **Seed String:** `ABC`
 - **Final String:** `ABC`
-- **Seed Survived:** `True` | **Copy Half-Life:** `None` | **Mutations:** `0/12` | **Destination:** `Delivered`
+- **Seed Survived:** `True` | **Faults/Mutations:** `0/12` | **Status:** `Delivered`
 
-## Hop-by-Hop Transmission Log
+## Highlight Transmission Log
 
-| Hop | Chair | Model | Exact? | Byte Dist | Outgoing String | Codes |
+| Hop | Chair | Model | Match | Metric | Outgoing String | Code |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | #1 | `qwen/qwen4-35b-a3b` | **YES** | `0` | `ABC` | `[]` |
 | 2 | #2 | `google/gemma-4-31b` | **YES** | `0` | `ABC` | `[]` |

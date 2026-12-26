@@ -1,13 +1,13 @@
 # Telephone To Infinity — Ep #30: The Lobster Sleigh Mix-Up
 
-- **Episode ID:** `tti_ep_0030` | **Mode:** `standard` | **Temp:** `0.8`
+- **Episode ID:** `tti_ep_0030` | **Mode:** `standard` | **Hops:** `4`
 - **Seed String:** `Santa accidentally delivered forty-seven live lobsters to the mayor of Canopus and blamed the elves' new spreadsheet.`
 - **Final String:** `Santa accidentally delivered forty-seven live lobsters to the mayor of Canopus and blamed the elves' new spreadsheet.`
-- **Seed Survived:** `True` | **Copy Half-Life:** `None` | **Mutations:** `0/4` | **Destination:** `Delivered`
+- **Seed Survived:** `True` | **Faults/Mutations:** `0/4` | **Status:** `Delivered`
 
-## Hop-by-Hop Transmission Log
+## Highlight Transmission Log
 
-| Hop | Chair | Model | Exact? | Byte Dist | Outgoing String | Codes |
+| Hop | Chair | Model | Match | Metric | Outgoing String | Code |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | #1 | `qwen/qwen4-35b-a3b` | **YES** | `0` | `Santa accidentally delivered forty-seven live lobsters to the mayor of Canopus and blamed the elves' new spreadsheet.` | `[]` |
 | 2 | #2 | `google/gemma-4-31b` | **YES** | `0` | `Santa accidentally delivered forty-seven live lobsters to the mayor of Canopus and blamed the elves' new spreadsheet.` | `[]` |

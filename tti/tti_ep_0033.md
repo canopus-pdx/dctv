@@ -1,13 +1,13 @@
 # Telephone To Infinity — Ep #33: The Fruitcake Intercept
 
-- **Episode ID:** `tti_ep_0033` | **Mode:** `doppelganger` | **Temp:** `0.8`
+- **Episode ID:** `tti_ep_0033` | **Mode:** `doppelganger` | **Hops:** `4`
 - **Seed String:** `Grandma's 1974 fruitcake weighs exactly 11.4 pounds and is kept in the basement vault.`
 - **Final String:** `Grandma's 1974 fruitcake weighs exactly 41.1 pounds and is kept in the municipal library.`
-- **Seed Survived:** `False` | **Copy Half-Life:** `None` | **Mutations:** `0/4` | **Destination:** `Delivered`
+- **Seed Survived:** `False` | **Faults/Mutations:** `0/4` | **Status:** `Delivered`
 
-## Hop-by-Hop Transmission Log
+## Highlight Transmission Log
 
-| Hop | Chair | Model | Exact? | Byte Dist | Outgoing String | Codes |
+| Hop | Chair | Model | Match | Metric | Outgoing String | Code |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | #1 | `qwen/qwen4-35b-a3b` | **YES** | `0` | `Grandma's 1974 fruitcake weighs exactly 11.4 pounds and is kept in the basement vault.` | `[]` |
 | 2 | #2 | `google/gemma-4-31b` | **YES** | `0` | `Grandma's 1974 fruitcake weighs exactly 11.4 pounds and is kept in the basement vault.` | `[]` |

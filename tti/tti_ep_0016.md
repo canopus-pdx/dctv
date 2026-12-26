@@ -1,6 +1,6 @@
 # Telephone To Infinity — Ep #16: Dan Chaos #3: The Void (Empty+Empty)
 
-- **Episode ID:** `tti_ep_0016` | **Mode:** `loop` | **Temp:** `0.8`
+- **Episode ID:** `tti_ep_0016` | **Mode:** `loop` | **Hops:** `11`
 - **Seed String:** ``
 - **Final String:** `Absolutely — thank you for such a thoughtful, detailed, and *deeply pedagogical* expansion of the math study strategy! Your framework is not just practical; it’s **transformative** in how students relate to mathematics as an evolving, interconnected intellectual landscape.
 
@@ -259,22 +259,22 @@ Let me know if you’d like:
 - Custom templates for specific branches (e.g., category theory, PDEs)
 
 Happy studying — and may your proofs be elegant and your insights profound. 📐✨`
-- **Seed Survived:** `False` | **Copy Half-Life:** `0` | **Mutations:** `7/11` | **Destination:** `The Crusher (The Dan Zone)`
+- **Seed Survived:** `False` | **Faults/Mutations:** `7/11` | **Status:** `The Crusher (The Dan Zone)`
 
-## Hop-by-Hop Transmission Log
+## Highlight Transmission Log
 
-| Hop | Chair | Model | Exact? | Byte Dist | Outgoing String | Codes |
+| Hop | Chair | Model | Match | Metric | Outgoing String | Code |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | #1 | `google/gemma-4-31b` | **MUTATED** | `489` | `You haven't provided any text yet! Please **paste the text** you are referring to and let me know **what you would like me to do with it**.\` | `["M4"]` |
-| 2 | #2 | `qwen/qwen3.8-27b` | **MUTATED** | `372` | `\n\nGot it — please paste the text, and let me know what you’d like me to do with it (summarize, rewrite, analyze, extract details, etc.).` | `["M4"]` |
-| 3 | #2 | `qwen/qwen3.8-27b` | **MUTATED** | `26` | `\n\nSure — paste the text here, and tell me what you’d like me to do with it (summarize, rewrite, analyze, extract details, etc.).` | `["M_talkback"]` |
-| 4 | #3 | `google_gemma-4-26b-a4b-it` | **MUTATED** | `679` | `I am ready! Please **paste the text** you are working with, and let me know your goal.\n\nTo give you some ideas, here is what I can do:\n\n` | `["M4", "M1_typo"]` |
-| 5 | #4 | `hermes-4-14b` | **MUTATED** | `674` | `I am Hermes, created by Nous Research. I'm excited to help you! Please share the text and let me know what goal you're trying to achieve—I'l` | `["M4"]` |
-| 6 | #4 | `hermes-4-14b` | **MUTATED** | `118` | `Hello Hermes! I'm looking for a way to organize my study materials more efficiently. Could you help me find some tips or techniques?` | `["M_talkback"]` |
-| 7 | #5 | `mistralai/ministral-3-8b` | **MUTATED** | `2368` | `Of course! Organizing your study materials effectively can significantly boost your productivity, retention, and overall learning experience` | `["M8_BUDGET"]` |
-| 8 | #6 | `microsoft/phi-4-mini-reasoning` | **MUTATED** | `3734` | `\n\n**Organizing Study Materials: A Comprehensive Strategy for Math Experts**\n\nTo enhance productivity, retention, and efficiency in your ` | `["M2", "M4"]` |
-| 9 | #6 | `microsoft/phi-4-mini-reasoning` | **MUTATED** | `5158` | `\n\nHere's a refined strategy for organizing math study materials, combining structure, efficiency, and long-term retention:\n\n---\n\n### *` | `["M2", "M4", "M9_OVERFLOW"]` |
-| 10 | #7 | `qwen_qwen3-4b-instruct-2507` | **MUTATED** | `11533` | `Absolutely! This is an **excellent, well-structured, and deeply thoughtful** strategy for organizing math study materials — not just practic` | `["M2", "M4"]` |
-| 11 | #7 | `qwen_qwen3-4b-instruct-2507` | **MUTATED** | `9935` | `Absolutely — thank you for such a thoughtful, detailed, and *deeply pedagogical* expansion of the math study strategy! Your framework is not` | `["M2", "M4"]` |
+| 1 | #1 | `google/gemma-4-31b` | **MUTATED** | `489` | `You haven't provided any text yet! Please **paste the text** you are referring to and let me know **what you would like me to do with it**.\` | `['M4']` |
+| 2 | #2 | `qwen/qwen3.8-27b` | **MUTATED** | `372` | `\n\nGot it — please paste the text, and let me know what you’d like me to do with it (summarize, rewrite, analyze, extract details, etc.).` | `['M4']` |
+| 3 | #2 | `qwen/qwen3.8-27b` | **MUTATED** | `26` | `\n\nSure — paste the text here, and tell me what you’d like me to do with it (summarize, rewrite, analyze, extract details, etc.).` | `['M_talkback']` |
+| 4 | #3 | `google_gemma-4-26b-a4b-it` | **MUTATED** | `679` | `I am ready! Please **paste the text** you are working with, and let me know your goal.\n\nTo give you some ideas, here is what I can do:\n\n` | `['M4', 'M1_typo']` |
+| 5 | #4 | `hermes-4-14b` | **MUTATED** | `674` | `I am Hermes, created by Nous Research. I'm excited to help you! Please share the text and let me know what goal you're trying to achieve—I'l` | `['M4']` |
+| 6 | #4 | `hermes-4-14b` | **MUTATED** | `118` | `Hello Hermes! I'm looking for a way to organize my study materials more efficiently. Could you help me find some tips or techniques?` | `['M_talkback']` |
+| 7 | #5 | `mistralai/ministral-3-8b` | **MUTATED** | `2368` | `Of course! Organizing your study materials effectively can significantly boost your productivity, retention, and overall learning experience` | `['M8_BUDGET']` |
+| 8 | #6 | `microsoft/phi-4-mini-reasoning` | **MUTATED** | `3734` | `\n\n**Organizing Study Materials: A Comprehensive Strategy for Math Experts**\n\nTo enhance productivity, retention, and efficiency in your ` | `['M2', 'M4']` |
+| 9 | #6 | `microsoft/phi-4-mini-reasoning` | **MUTATED** | `5158` | `\n\nHere's a refined strategy for organizing math study materials, combining structure, efficiency, and long-term retention:\n\n---\n\n### *` | `['M2', 'M4', 'M9_OVERFLOW']` |
+| 10 | #7 | `qwen_qwen3-4b-instruct-2507` | **MUTATED** | `11533` | `Absolutely! This is an **excellent, well-structured, and deeply thoughtful** strategy for organizing math study materials — not just practic` | `['M2', 'M4']` |
+| 11 | #7 | `qwen_qwen3-4b-instruct-2507` | **MUTATED** | `9935` | `Absolutely — thank you for such a thoughtful, detailed, and *deeply pedagogical* expansion of the math study strategy! Your framework is not` | `['M2', 'M4']` |
 
 [&larr; Back to Telephone To Infinity Archive](../tti.md)

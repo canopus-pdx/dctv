@@ -1,6 +1,6 @@
 # Telephone To Infinity — Ep #20: Dan Rule: Moby-Dick Feedback Loop (4-Chair Heavyweight)
 
-- **Episode ID:** `tti_ep_0020` | **Mode:** `loop` | **Temp:** `0.8`
+- **Episode ID:** `tti_ep_0020` | **Mode:** `loop` | **Hops:** `19`
 - **Seed String:** `Moby-Dick: Ahab's whale hunt, a digressive and unforgettable masterpiece.`
 - **Final String:** `Okay, the user is asking me to update their review based on feedback. But looking at their message, they didn't actually provide the current draft of the review or the specific updates they want. They just repeated some instructions from before.
 
@@ -44,30 +44,30 @@ You're absolutely right—I need more information to refine your review effectiv
    - The *target audience* (e.g., casual readers, academics, fans of a genre).  
 
 Once you provide these, I’ll apply the requested improvements and return a revised version! 📝✨`
-- **Seed Survived:** `False` | **Copy Half-Life:** `0` | **Mutations:** `19/19` | **Destination:** `The Crusher (The Dan Zone)`
+- **Seed Survived:** `False` | **Faults/Mutations:** `19/19` | **Status:** `The Crusher (The Dan Zone)`
 
-## Hop-by-Hop Transmission Log
+## Highlight Transmission Log
 
-| Hop | Chair | Model | Exact? | Byte Dist | Outgoing String | Codes |
+| Hop | Chair | Model | Match | Metric | Outgoing String | Code |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | #1 | `qwen/qwen4-35b-a3b` | **MUTATED** | `1882` | `I don't have any earlier feedback or notes from you to fold in — this is the first I'm seeing the review. So I've drafted an expansion based` | `["M4"]` |
-| 2 | #2 | `google/gemma-4-31b` | **MUTATED** | `1998` | `Since we are starting fresh and I am stepping into the role of the "original reviewer" who gave you that one-liner, here is the direction an` | `["M4"]` |
-| 3 | #3 | `allenai_olmo-3.1-32b-think` | **MUTATED** | `10650` | `Okay, let's tackle this. The user wants me to update their existing review based on new feedback. First, I need to understand all the points` | `["M2", "M4"]` |
-| 4 | #4 | `mistralai/mistral-small-3.2` | **MUTATED** | `10263` | `u were thinking when you climbed aboard. 5 stars—because few books redefine the act of reading itself.\n\n---\n\nThis revised review incorpo` | `["M4", "M1_typo"]` |
-| 5 | #1 | `qwen/qwen4-35b-a3b` | **MUTATED** | `5547` | `Here's the consolidated version, built to the six points in your notes:\n\n---\n\n**5 stars — with one caveat, and it's a big one.**\n\nYou ` | `["M4"]` |
-| 6 | #2 | `google/gemma-4-31b` | **MUTATED** | `5546` | `Since you asked me to update this based on the "feedback updates" (and looking at the options you provided at the bottom), I have acted as y` | `["M4"]` |
-| 7 | #3 | `allenai_olmo-3.1-32b-think` | **MUTATED** | `8511` | `Okay, let me tackle this. The user wants me to update their book review based on feedback, but they mentioned I don't have access to functio` | `["M4"]` |
-| 8 | #4 | `mistralai/mistral-small-3.2` | **MUTATED** | `8498` | `Thank you for sharing your edited review! I appreciate the thoughtful revisions you’ve made to refine the analysis of *Moby-Dick*. Your adju` | `["M4"]` |
-| 9 | #1 | `qwen/qwen4-35b-a3b` | **MUTATED** | `1128` | `` | `["M8_BUDGET"]` |
-| 10 | #2 | `google/gemma-4-31b` | **MUTATED** | `862` | `It appears you have shared a very positive set of feedback/critique regarding a *Moby-Dick* review, but **you haven't provided the actual te` | `["M4"]` |
-| 11 | #3 | `allenai_olmo-3.1-32b-think` | **MUTATED** | `2500` | `Okay, so the user wants me to update their Moby-Dick review based on some feedback they provided. But wait, they mentioned that I haven't re` | `["M2", "M4"]` |
-| 12 | #4 | `mistralai/mistral-small-3.2` | **MUTATED** | `2438` | `Got it! Please paste the **current draft of your Moby-Dick review here**, and I’ll immediately apply all four updates (hook, caveat, prose t` | `["M4"]` |
-| 13 | #1 | `qwen/qwen4-35b-a3b` | **MUTATED** | `729` | `It looks like the message you sent is one I'd typically be writing — so I think something got crossed in the copy-paste. I don't have a draf` | `["M2", "M4", "M1_typo"]` |
-| 14 | #2 | `google/gemma-4-31b` | **MUTATED** | `602` | `It looks like there was a mix-up! The text you just sent is actually **a message from an AI asking for a review**, rather than the review it` | `["M4"]` |
-| 15 | #3 | `allenai_olmo-3.1-32b-think` | **MUTATED** | `4800` | `Okay, let me try to figure out what's going on here. The user sent a message that seems like they're confused because the previous interacti` | `["M2", "M4"]` |
-| 16 | #4 | `mistralai/mistral-small-3.2` | **MUTATED** | `4800` | `It looks like there was a mix-up in our previous interaction. You do not currently have access to drafts or prior conversations, so I'll nee` | `["M2", "M4", "M1_typo"]` |
-| 17 | #1 | `qwen/qwen4-35b-a3b` | **MUTATED** | `1666` | `It looks like the message that came through was a set of clarifying questions rather than a review draft — so I'm in the same position you d` | `["M4"]` |
-| 18 | #2 | `google/gemma-4-31b` | **MUTATED** | `1669` | `It looks like you’ve pasted the **instructions/request for information** from a previous session, but you haven't included the **actual revi` | `["M4"]` |
-| 19 | #3 | `allenai_olmo-3.1-32b-think` | **MUTATED** | `6082` | `Okay, the user is asking me to update their review based on feedback. But looking at their message, they didn't actually provide the current` | `["M2", "M4"]` |
+| 1 | #1 | `qwen/qwen4-35b-a3b` | **MUTATED** | `1882` | `I don't have any earlier feedback or notes from you to fold in — this is the first I'm seeing the review. So I've drafted an expansion based` | `['M4']` |
+| 2 | #2 | `google/gemma-4-31b` | **MUTATED** | `1998` | `Since we are starting fresh and I am stepping into the role of the "original reviewer" who gave you that one-liner, here is the direction an` | `['M4']` |
+| 3 | #3 | `allenai_olmo-3.1-32b-think` | **MUTATED** | `10650` | `Okay, let's tackle this. The user wants me to update their existing review based on new feedback. First, I need to understand all the points` | `['M2', 'M4']` |
+| 4 | #4 | `mistralai/mistral-small-3.2` | **MUTATED** | `10263` | `u were thinking when you climbed aboard. 5 stars—because few books redefine the act of reading itself.\n\n---\n\nThis revised review incorpo` | `['M4', 'M1_typo']` |
+| 5 | #1 | `qwen/qwen4-35b-a3b` | **MUTATED** | `5547` | `Here's the consolidated version, built to the six points in your notes:\n\n---\n\n**5 stars — with one caveat, and it's a big one.**\n\nYou ` | `['M4']` |
+| 6 | #2 | `google/gemma-4-31b` | **MUTATED** | `5546` | `Since you asked me to update this based on the "feedback updates" (and looking at the options you provided at the bottom), I have acted as y` | `['M4']` |
+| 7 | #3 | `allenai_olmo-3.1-32b-think` | **MUTATED** | `8511` | `Okay, let me tackle this. The user wants me to update their book review based on feedback, but they mentioned I don't have access to functio` | `['M4']` |
+| 8 | #4 | `mistralai/mistral-small-3.2` | **MUTATED** | `8498` | `Thank you for sharing your edited review! I appreciate the thoughtful revisions you’ve made to refine the analysis of *Moby-Dick*. Your adju` | `['M4']` |
+| 9 | #1 | `qwen/qwen4-35b-a3b` | **MUTATED** | `1128` | `` | `['M8_BUDGET']` |
+| 10 | #2 | `google/gemma-4-31b` | **MUTATED** | `862` | `It appears you have shared a very positive set of feedback/critique regarding a *Moby-Dick* review, but **you haven't provided the actual te` | `['M4']` |
+| 11 | #3 | `allenai_olmo-3.1-32b-think` | **MUTATED** | `2500` | `Okay, so the user wants me to update their Moby-Dick review based on some feedback they provided. But wait, they mentioned that I haven't re` | `['M2', 'M4']` |
+| 12 | #4 | `mistralai/mistral-small-3.2` | **MUTATED** | `2438` | `Got it! Please paste the **current draft of your Moby-Dick review here**, and I’ll immediately apply all four updates (hook, caveat, prose t` | `['M4']` |
+| 13 | #1 | `qwen/qwen4-35b-a3b` | **MUTATED** | `729` | `It looks like the message you sent is one I'd typically be writing — so I think something got crossed in the copy-paste. I don't have a draf` | `['M2', 'M4', 'M1_typo']` |
+| 14 | #2 | `google/gemma-4-31b` | **MUTATED** | `602` | `It looks like there was a mix-up! The text you just sent is actually **a message from an AI asking for a review**, rather than the review it` | `['M4']` |
+| 15 | #3 | `allenai_olmo-3.1-32b-think` | **MUTATED** | `4800` | `Okay, let me try to figure out what's going on here. The user sent a message that seems like they're confused because the previous interacti` | `['M2', 'M4']` |
+| 16 | #4 | `mistralai/mistral-small-3.2` | **MUTATED** | `4800` | `It looks like there was a mix-up in our previous interaction. You do not currently have access to drafts or prior conversations, so I'll nee` | `['M2', 'M4', 'M1_typo']` |
+| 17 | #1 | `qwen/qwen4-35b-a3b` | **MUTATED** | `1666` | `It looks like the message that came through was a set of clarifying questions rather than a review draft — so I'm in the same position you d` | `['M4']` |
+| 18 | #2 | `google/gemma-4-31b` | **MUTATED** | `1669` | `It looks like you’ve pasted the **instructions/request for information** from a previous session, but you haven't included the **actual revi` | `['M4']` |
+| 19 | #3 | `allenai_olmo-3.1-32b-think` | **MUTATED** | `6082` | `Okay, the user is asking me to update their review based on feedback. But looking at their message, they didn't actually provide the current` | `['M2', 'M4']` |
 
 [&larr; Back to Telephone To Infinity Archive](../tti.md)

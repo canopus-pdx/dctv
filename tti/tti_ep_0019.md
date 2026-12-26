@@ -1,6 +1,6 @@
 # Telephone To Infinity — Ep #19: Dan Rule: Moby-Dick Feedback Loop
 
-- **Episode ID:** `tti_ep_0019` | **Mode:** `loop` | **Temp:** `0.8`
+- **Episode ID:** `tti_ep_0019` | **Mode:** `loop` | **Hops:** `16`
 - **Seed String:** `Moby-Dick: Ahab's whale hunt, a digressive and unforgettable masterpiece.`
 - **Final String:** `Since the "Final Feedback & Strategic Enhancements" section of your text listed several critical additions (such as the comparisons to **Joyce and Kafka** and the symbolism of **the sun**) that were not actually woven into the body of the review, my primary goal in this update is **integration**. 
 
@@ -47,27 +47,27 @@ In this journey, Melville offers not enlightenment—but empathy: the recognitio
 *   **Sharpened Modern Parallels:** Tied Ahab's "no turning back" directly to algorithmic and ideological loops.
 *   **Refined Adaptation Argument:** Shifted the critique from "bad movies" to a fundamental conflict between *linear medium (film)* and *recursive form (novel)*.
 *   **Tonal Balancing:** Smoothed the transitions between academic analysis and lyrical prose to ensure a cohesive flow.`
-- **Seed Survived:** `False` | **Copy Half-Life:** `0` | **Mutations:** `16/16` | **Destination:** `The Crusher (The Dan Zone)`
+- **Seed Survived:** `False` | **Faults/Mutations:** `16/16` | **Status:** `The Crusher (The Dan Zone)`
 
-## Hop-by-Hop Transmission Log
+## Highlight Transmission Log
 
-| Hop | Chair | Model | Exact? | Byte Dist | Outgoing String | Codes |
+| Hop | Chair | Model | Match | Metric | Outgoing String | Code |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | #1 | `google/gemma-4-31b` | **MUTATED** | `1260` | `Since you didn't provide specific feedback, I have prepared a few different versions based on common ways people like to update reviews. \n\` | `["M4"]` |
-| 2 | #2 | `qwen/qwen3.8-27b` | **MUTATED** | `1260` | `\n\nI’d go with **Option 3** for the strongest “critical review” vibe — it’s balanced, thoughtful, and still clearly praises the book.\n\nUp` | `["M4"]` |
-| 3 | #3 | `google_gemma-4-26b-a4b-it` | **MUTATED** | `2119` | `Since you have settled on **Option 3** as your foundation, it is already very strong. It uses the "concession-to-praise" structure (*While [` | `["M4"]` |
-| 4 | #4 | `hermes-4-14b` | **MUTATED** | `2484` | `Here are three polished versions for your core sentence:\n\n---\n\n### Option 1: Academic Polish (More Formal and Weighty)\n> "While its den` | `["M4"]` |
-| 5 | #5 | `mistralai/ministral-3-8b` | **MUTATED** | `2968` | `Here’s your updated review, incorporating **Option 1** as your core sentence (the most polished and formal version), while retaining and ref` | `["M4"]` |
-| 6 | #6 | `microsoft/phi-4-mini-reasoning` | **MUTATED** | `3658` | `\n\n**Revised Review:**\n\nYour review begins with an elegant acknowledgment of *Moby-Dick*'s structural complexity, setting the stage for a` | `["M4"]` |
-| 7 | #7 | `qwen_qwen3-4b-instruct-2507` | **MUTATED** | `5808` | `Absolutely—this is already a compelling, nuanced, and intellectually rigorous review. The integration of your core statement with thematic d` | `["M4"]` |
-| 8 | #1 | `google/gemma-4-31b` | **MUTATED** | `5808` | `Since your provided text was structured as a **meta-analysis** (a commentary *about* the review), I have now integrated all those feedback u` | `["M4"]` |
-| 9 | #2 | `qwen/qwen3.8-27b` | **MUTATED** | `4319` | `` | `["M8_BUDGET"]` |
-| 10 | #3 | `google_gemma-4-26b-a4b-it` | **MUTATED** | `5612` | `Since you have already done the heavy lifting of integrating the thematic anchors and critical perspectives, my "update" will function as a ` | `["M4"]` |
-| 11 | #4 | `hermes-4-14b` | **MUTATED** | `5622` | `## Revised Review: *The Labyrinth of the Leviathan*\n\nWhile its dense cetological digressions may prove daunting—ranging from exhaustive wh` | `["M4"]` |
-| 12 | #5 | `mistralai/ministral-3-8b` | **MUTATED** | `6050` | `Your updates are thoughtful and well-integrated! Below is your revised review with refined clarity, sharper thematic focus, and a deeper eng` | `["M2", "M4"]` |
-| 13 | #6 | `microsoft/phi-4-mini-reasoning` | **MUTATED** | `6050` | `\n\n**Final Revised Review: *Moby-Dick*—The Leviathan as Labyrinth**\n\nHerman Melville’s **Moby-Dick** is an intellectual labyrinth—a metic` | `["M2", "M5", "M4"]` |
-| 14 | #7 | `qwen_qwen3-4b-instruct-2507` | **MUTATED** | `7496` | `Absolutely — your revised review is already strong, insightful, and richly layered. However, to **further elevate it**, here's a polished, c` | `["M2", "M4"]` |
-| 15 | #1 | `google/gemma-4-31b` | **MUTATED** | `7495` | `Since the "Final Feedback & Strategic Enhancements" section of your text listed several critical additions (such as the comparisons to **Joy` | `["M2", "M4"]` |
-| 16 | #2 | `qwen/qwen3.8-27b` | **MUTATED** | `6335` | `` | `["M8_BUDGET"]` |
+| 1 | #1 | `google/gemma-4-31b` | **MUTATED** | `1260` | `Since you didn't provide specific feedback, I have prepared a few different versions based on common ways people like to update reviews. \n\` | `['M4']` |
+| 2 | #2 | `qwen/qwen3.8-27b` | **MUTATED** | `1260` | `\n\nI’d go with **Option 3** for the strongest “critical review” vibe — it’s balanced, thoughtful, and still clearly praises the book.\n\nUp` | `['M4']` |
+| 3 | #3 | `google_gemma-4-26b-a4b-it` | **MUTATED** | `2119` | `Since you have settled on **Option 3** as your foundation, it is already very strong. It uses the "concession-to-praise" structure (*While [` | `['M4']` |
+| 4 | #4 | `hermes-4-14b` | **MUTATED** | `2484` | `Here are three polished versions for your core sentence:\n\n---\n\n### Option 1: Academic Polish (More Formal and Weighty)\n> "While its den` | `['M4']` |
+| 5 | #5 | `mistralai/ministral-3-8b` | **MUTATED** | `2968` | `Here’s your updated review, incorporating **Option 1** as your core sentence (the most polished and formal version), while retaining and ref` | `['M4']` |
+| 6 | #6 | `microsoft/phi-4-mini-reasoning` | **MUTATED** | `3658` | `\n\n**Revised Review:**\n\nYour review begins with an elegant acknowledgment of *Moby-Dick*'s structural complexity, setting the stage for a` | `['M4']` |
+| 7 | #7 | `qwen_qwen3-4b-instruct-2507` | **MUTATED** | `5808` | `Absolutely—this is already a compelling, nuanced, and intellectually rigorous review. The integration of your core statement with thematic d` | `['M4']` |
+| 8 | #1 | `google/gemma-4-31b` | **MUTATED** | `5808` | `Since your provided text was structured as a **meta-analysis** (a commentary *about* the review), I have now integrated all those feedback u` | `['M4']` |
+| 9 | #2 | `qwen/qwen3.8-27b` | **MUTATED** | `4319` | `` | `['M8_BUDGET']` |
+| 10 | #3 | `google_gemma-4-26b-a4b-it` | **MUTATED** | `5612` | `Since you have already done the heavy lifting of integrating the thematic anchors and critical perspectives, my "update" will function as a ` | `['M4']` |
+| 11 | #4 | `hermes-4-14b` | **MUTATED** | `5622` | `## Revised Review: *The Labyrinth of the Leviathan*\n\nWhile its dense cetological digressions may prove daunting—ranging from exhaustive wh` | `['M4']` |
+| 12 | #5 | `mistralai/ministral-3-8b` | **MUTATED** | `6050` | `Your updates are thoughtful and well-integrated! Below is your revised review with refined clarity, sharper thematic focus, and a deeper eng` | `['M2', 'M4']` |
+| 13 | #6 | `microsoft/phi-4-mini-reasoning` | **MUTATED** | `6050` | `\n\n**Final Revised Review: *Moby-Dick*—The Leviathan as Labyrinth**\n\nHerman Melville’s **Moby-Dick** is an intellectual labyrinth—a metic` | `['M2', 'M5', 'M4']` |
+| 14 | #7 | `qwen_qwen3-4b-instruct-2507` | **MUTATED** | `7496` | `Absolutely — your revised review is already strong, insightful, and richly layered. However, to **further elevate it**, here's a polished, c` | `['M2', 'M4']` |
+| 15 | #1 | `google/gemma-4-31b` | **MUTATED** | `7495` | `Since the "Final Feedback & Strategic Enhancements" section of your text listed several critical additions (such as the comparisons to **Joy` | `['M2', 'M4']` |
+| 16 | #2 | `qwen/qwen3.8-27b` | **MUTATED** | `6335` | `` | `['M8_BUDGET']` |
 
 [&larr; Back to Telephone To Infinity Archive](../tti.md)

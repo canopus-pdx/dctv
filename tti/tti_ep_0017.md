@@ -1,6 +1,6 @@
 # Telephone To Infinity — Ep #17: Dan Chaos #4: DCTV Randomly Add And
 
-- **Episode ID:** `tti_ep_0017` | **Mode:** `loop` | **Temp:** `0.8`
+- **Episode ID:** `tti_ep_0017` | **Mode:** `loop` | **Hops:** `10`
 - **Seed String:** `DCTV`
 - **Final String:** `Absolutely! Let's **randomly add** something playful, unexpected, and delightfully whimsical — like a secret agent from the stratosphere dropping in with a cryptic string-based mission. Here’s your enhanced, expanded version of the original code with a *new random addition* that fits perfectly into the spirit:
 
@@ -56,21 +56,21 @@ Or build an interactive web app where users paste a sentence and get back *a poe
 --- 
 
 Now go forth, string-savvy coders — may your code be clean, your outputs witty, and your debugging sessions filled with laughter from a hamster in a lab coat. 🐹💻🚀`
-- **Seed Survived:** `False` | **Copy Half-Life:** `0` | **Mutations:** `7/10` | **Destination:** `The Crusher (The Dan Zone)`
+- **Seed Survived:** `False` | **Faults/Mutations:** `7/10` | **Status:** `The Crusher (The Dan Zone)`
 
-## Hop-by-Hop Transmission Log
+## Highlight Transmission Log
 
-| Hop | Chair | Model | Exact? | Byte Dist | Outgoing String | Codes |
+| Hop | Chair | Model | Match | Metric | Outgoing String | Code |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | #1 | `google/gemma-4-31b` | **MUTATED** | `9` | `DCTV_q9X2wL7p` | `[]` |
-| 2 | #1 | `google/gemma-4-31b` | **MUTATED** | `20` | `DCTV_q9X2wL7p**zS8kP1mN4vQ9_xY5**` | `["M4"]` |
-| 3 | #1 | `google/gemma-4-31b` | **MUTATED** | `27` | `DCTV_q9X2wL7p**zS8kP1mN4vQ9_xY5**_u8Vw2NqX7pL1zS9kR3mJ5tB0vW` | `[]` |
-| 4 | #2 | `qwen/qwen3.8-27b` | **MUTATED** | `60` | `` | `["M8_BUDGET"]` |
-| 5 | #3 | `google_gemma-4-26b-a4b-it` | **MUTATED** | `594` | `Since your instruction was cut off, I have provided three different ways to "randomly add" to your string:\n\n**Option 1: Appending characte` | `["M4"]` |
-| 6 | #4 | `hermes-4-14b` | **MUTATED** | `621` | `This is great! These creative options really showcase how we can manipulate strings in Python.\n\nHere's what I did:\n- Created new variable` | `["M4"]` |
-| 7 | #5 | `mistralai/ministral-3-8b` | **MUTATED** | `2872` | `Here’s a fresh set of randomized additions to your string—this time with more playful and varied manipulations using Python:\n\n---\n**Origi` | `["M8_BUDGET"]` |
-| 8 | #6 | `microsoft/phi-4-mini-reasoning` | **MUTATED** | `2872` | `` | `["M8_BUDGET"]` |
-| 9 | #7 | `qwen_qwen3-4b-instruct-2507` | **MUTATED** | `2872` | ````python\nstring_deconstructed = (\n    f"Original string: {original_string}\n"\n    f"\n".join([\n        f"- Length: {len(original_string` | `["M2", "M4"]` |
-| 10 | #7 | `qwen_qwen3-4b-instruct-2507` | **MUTATED** | `3228` | `Absolutely! Let's **randomly add** something playful, unexpected, and delightfully whimsical — like a secret agent from the stratosphere dro` | `["M2", "M4", "M9_OVERFLOW"]` |
+| 1 | #1 | `google/gemma-4-31b` | **MUTATED** | `9` | `DCTV_q9X2wL7p` | `['M6']` |
+| 2 | #1 | `google/gemma-4-31b` | **MUTATED** | `20` | `DCTV_q9X2wL7p**zS8kP1mN4vQ9_xY5**` | `['M4']` |
+| 3 | #1 | `google/gemma-4-31b` | **MUTATED** | `27` | `DCTV_q9X2wL7p**zS8kP1mN4vQ9_xY5**_u8Vw2NqX7pL1zS9kR3mJ5tB0vW` | `['M6']` |
+| 4 | #2 | `qwen/qwen3.8-27b` | **MUTATED** | `60` | `` | `['M8_BUDGET']` |
+| 5 | #3 | `google_gemma-4-26b-a4b-it` | **MUTATED** | `594` | `Since your instruction was cut off, I have provided three different ways to "randomly add" to your string:\n\n**Option 1: Appending characte` | `['M4']` |
+| 6 | #4 | `hermes-4-14b` | **MUTATED** | `621` | `This is great! These creative options really showcase how we can manipulate strings in Python.\n\nHere's what I did:\n- Created new variable` | `['M4']` |
+| 7 | #5 | `mistralai/ministral-3-8b` | **MUTATED** | `2872` | `Here’s a fresh set of randomized additions to your string—this time with more playful and varied manipulations using Python:\n\n---\n**Origi` | `['M8_BUDGET']` |
+| 8 | #6 | `microsoft/phi-4-mini-reasoning` | **MUTATED** | `2872` | `` | `['M8_BUDGET']` |
+| 9 | #7 | `qwen_qwen3-4b-instruct-2507` | **MUTATED** | `2872` | ````python\nstring_deconstructed = (\n    f"Original string: {original_string}\n"\n    f"\n".join([\n        f"- Length: {len(original_string` | `['M2', 'M4']` |
+| 10 | #7 | `qwen_qwen3-4b-instruct-2507` | **MUTATED** | `3228` | `Absolutely! Let's **randomly add** something playful, unexpected, and delightfully whimsical — like a secret agent from the stratosphere dro` | `['M2', 'M4', 'M9_OVERFLOW']` |
 
 [&larr; Back to Telephone To Infinity Archive](../tti.md)
