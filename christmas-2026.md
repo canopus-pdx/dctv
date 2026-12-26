@@ -20,9 +20,10 @@
 
 ## Direct Links — Aired Christmas Episodes (Browse Full Transcripts & SVGs)
 
+- **Art Carnage Ep #35** (*Santa's Sleigh Stuck in a Portland Traffic Jam*): [art-carnage/ep_0035.md](art-carnage/ep_0035.md)
+- **Art Carnage Ep #34** (*Krampus Checking His Receipt at Costco*): [art-carnage/ep_0034.md](art-carnage/ep_0034.md)
 - **Art Carnage Ep #33** (*A Snowman Realizing He's Made of Soup*): [art-carnage/ep_0033.md](art-carnage/ep_0033.md)
 - **Art Carnage Ep #32** (*The World's Most Aggressive Christmas Tree*): [art-carnage/ep_0032.md](art-carnage/ep_0032.md)
-- **Art Carnage Ep #31** (*Santa's Sleigh Stuck in a Portland Traffic Jam*): [art-carnage/ep_0031.md](art-carnage/ep_0031.md)
 - **Spandau Island (Sylvan's Christmas Eve Journal & Day 1 Beach Parcel):** [spandau/journal/2026-12-24.md](spandau/journal/2026-12-24.md) · [spandau.md](spandau.md)
 - **Moonbase Alpha (Earth Relay 1999 Yuletide Protocol & JOHNNY-105):** [moonbase.md](moonbase.md)
 - **The DCTV Librarian (Emerald-Velvet Elf Outfit Wakes):** [librarian.md](librarian.md)

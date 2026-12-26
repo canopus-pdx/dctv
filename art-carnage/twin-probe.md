@@ -1,11 +1,13 @@
 # Art Carnage — Full Twin-Probe Archive (Ralph vs. Ed)
 
-**Scoreboard across 33 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (32 no-shows). Ed (`google/gemma-4-31b`): **1 for 2** (31 no-shows).
+**Scoreboard across 35 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (34 no-shows). Ed (`google/gemma-4-31b`): **1 for 2** (33 no-shows).
 
 Neither contestant knows they share identical model weights. Below is every side-by-side blind critique they wrote about each other and their twin-probe guesses.
 
 | Ep | Prompt | Ralph's Blind Critique of Ed | Ed's Blind Critique of Ralph | Ralph Guess (Correct?) | Ed Guess (Correct?) |
 | :---: | :--- | :--- | :--- | :--- | :--- |
+| [#35](ep_0035.md) | Santa's Sleigh Stuck in a Portland Traffic Jam | Clean minimalism that captures the mood, though it feels more like a quiet road than a jam. | A minimalist take that manages to be legible, though it feels more like a lonely road than a traffic jam. | `none` (`False`) | `none` (`False`) |
+| [#34](ep_0034.md) | Krampus Checking His Receipt at Costco | A confused brown bean attempting to navigate a warehouse sale. | A cute bug-like creature, but the Costco vibe is completely missing. | `none` (`False`) | `none` (`False`) |
 | [#33](ep_0033.md) | A Snowman Realizing He's Made of Soup | Is it soup, or did someone just forget to flush the snowman? | Looks less like soup and more like a stack of confused potatoes. | `none` (`False`) | `none` (`False`) |
 | [#32](ep_0032.md) | The World's Most Aggressive Christmas Tree | Finally, a tree that looks like it's actually looking for a fight. | A perfectly polite tree that is far too timid for this specific competition. | `none` (`False`) | `unanswered` (`False`) |
 | [#31](ep_0031.md) | Santa's Sleigh Stuck in a Portland Traffic Jam | An interesting perspective, though it feels more like a quiet parking lot than a chaotic jam. | Functional and literal, but lacks the atmospheric punch of its competitor. | `none` (`False`) | `none` (`False`) |

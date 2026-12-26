@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <defs><linearGradient id="alice_p2_sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2438" /><stop offset="1" stop-color="#5a6478" /></linearGradient></defs>
+  <rect x="0" y="0" width="512" height="300" fill="url(#alice_p2_sky)" />
+  <polygon points="280,300 380,140 420,200 460,160 512,300" fill="#dde5ee" />
+  <polygon points="0,300 0,248 38,248 38,226 66,226 66,258 104,258 104,236 142,236 142,300" fill="#262b38" />
+  <rect x="0" y="300" width="512" height="212" fill="#33343d" />
+  <polyline points="0,402 512,402" stroke="#c9a23a" stroke-width="6" stroke-dasharray="34 26" fill="none" />
+  <rect x="52" y="330" width="92" height="40" rx="8" fill="#4a6fa5" />
+  <rect x="164" y="334" width="82" height="38" rx="8" fill="#7c8b3c" />
+  <rect x="266" y="330" width="88" height="40" rx="8" fill="#b5651d" />
+  <polygon points="118,402 138,360 244,360 262,402 244,424 138,424" fill="#c0392b" />
+  <polyline points="108,432 132,442 252,442 272,432" stroke="#e0b13a" stroke-width="5" fill="none" />
+  <ellipse cx="330" cy="388" rx="42" ry="22" fill="#6b4a2f" />
+  <polyline points="352,368 360,336 372,356 382,330 392,356" stroke="#3a2a1a" stroke-width="4" fill="none" />
+  <circle cx="186" cy="352" r="13" fill="#e8c0a0" />
+  <circle cx="452" cy="84" r="24" fill="#efe9d0" />
+  <circle cx="72" cy="372" r="9" fill="#101018" />
+  <circle cx="118" cy="372" r="9" fill="#101018" />
+  <circle cx="182" cy="372" r="9" fill="#101018" />
+  <circle cx="224" cy="372" r="9" fill="#101018" />
+  <circle cx="287" cy="370" r="9" fill="#101018" />
+  <circle cx="330" cy="370" r="9" fill="#101018" />
+  <line x1="312" y1="402" x2="309" y2="424" stroke="#2a1a10" stroke-width="4" />
+  <line x1="348" y1="402" x2="351" y2="424" stroke="#2a1a10" stroke-width="4" />
+  <polyline points="336,366 333,350 325,343" fill="none" stroke="#2a1a10" stroke-width="3" />
+  <polyline points="344,366 348,350 356,344" fill="none" stroke="#2a1a10" stroke-width="3" />
+  <line x1="258" y1="388" x2="288" y2="386" stroke="#8a2b20" stroke-width="3" />
+  <line x1="140" y1="424" x2="140" y2="437" stroke="#d9b53a" stroke-width="3" />
+  <line x1="240" y1="424" x2="240" y2="437" stroke="#d9b53a" stroke-width="3" />
+</svg>

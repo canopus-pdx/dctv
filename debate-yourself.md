@@ -4,6 +4,7 @@ One local open-weight model argues both sides of a ridiculous proposition, then 
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Giving Gift Cards for Christmas | `mistralai/ministral-3-8b` | **THOUGHTFUL FREEDOM** | `2026-12-25` | [debate_yourself_20261225_221505](debate-yourself/debate_yourself_20261225_221505.md) |
 | Holiday Fruitcake: Misunderstood Delicacy or Structural Masonry? | `google_gemma-4-26b-a4b-it` | **BUILD A WALL WITH IT** | `2026-12-25` | [debate_yourself_20261225_124504](debate-yourself/debate_yourself_20261225_124504.md) |
 | Putting Up Christmas Lights Before Thanksgiving | `microsoft/phi-4-mini-reasoning` | **WAIT UNTIL AFTER TURKEY** | `2026-12-24` | [debate_yourself_20261224_221505](debate-yourself/debate_yourself_20261224_221505.md) |
 | Real Pine Tree vs. Artificial Plastic Tree | `qwen/qwen3.8-27b` | **PLASTIC TREE SUPREMACY** | `2026-12-24` | [debate_yourself_20261224_124502](debate-yourself/debate_yourself_20261224_124502.md) |
