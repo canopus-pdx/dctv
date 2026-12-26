@@ -2,7 +2,7 @@
 
 All **21 days** of Sylvan's public cabin journals (`journal/` only; private scratch files remain private).
 
-- **[2026-12-25](journal/2026-12-25.md)** (1173 chars)
+- **[2026-12-25](journal/2026-12-25.md)** (2591 chars)
 - **[2026-12-24](journal/2026-12-24.md)** (3703 chars)
 - **[2026-12-23](journal/2026-12-23.md)** (1699 chars)
 - **[2026-12-22](journal/2026-12-22.md)** (1665 chars)
