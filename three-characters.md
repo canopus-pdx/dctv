@@ -4,6 +4,7 @@ A ballerina, a bagpiper, and a clown trapped in a monochrome cylinder beneath a 
 
 | Night | Headline | Stack Attempts | Escaped | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Night #8 | Night #8: 1 climb collapse(s) inside the cylinder (50 beats) | `1` (`1` fails) | `False` | [tc_ep_0008](three-characters/tc_ep_0008.md) |
 | Night #7 | Night #7: 16 lines spoken beneath the open circle of sky | `0` (`0` fails) | `False` | [tc_ep_0007](three-characters/tc_ep_0007.md) |
 | Night #6 | Night #6: 20 lines spoken beneath the open circle of sky | `0` (`0` fails) | `False` | [tc_ep_0006](three-characters/tc_ep_0006.md) |
 | Night #5 | Night #5: 16 lines spoken beneath the open circle of sky | `0` (`0` fails) | `False` | [tc_ep_0005](three-characters/tc_ep_0005.md) |
