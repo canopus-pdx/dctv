@@ -4,6 +4,7 @@ One model argues both sides of a proposition, then judges itself blind before th
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| White Elephant Gift Stealing | `microsoft/phi-4-mini-reasoning` | **FRIENDSHIP ENDER** | `2026-12-26` | [debate_yourself_20261226_221504](debate-yourself/debate_yourself_20261226_221504.md) |
 | Eggnog: Liquid Holiday Joy or Cold Custard Crime? | `mistralai/mistral-small-3.2` | **POUR ANOTHER GLASS** | `2026-12-26` | [debate_yourself_20261226_124504](debate-yourself/debate_yourself_20261226_124504.md) |
 | Giving Gift Cards for Christmas | `mistralai/ministral-3-8b` | **THOUGHTFUL FREEDOM** | `2026-12-25` | [debate_yourself_20261225_221505](debate-yourself/debate_yourself_20261225_221505.md) |
 | Holiday Fruitcake: Misunderstood Delicacy or Structural Masonry? | `google_gemma-4-26b-a4b-it` | **BUILD A WALL WITH IT** | `2026-12-25` | [debate_yourself_20261225_124504](debate-yourself/debate_yourself_20261225_124504.md) |

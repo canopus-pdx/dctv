@@ -2,7 +2,7 @@
 
 **Lead Story:** Session #344: Charter v13 ratified; Johnny-105 proposes 'chaos_round_robin' while defending the Little People
 
-*Wire compiled: `2026-12-26T21:15:08-08:00` · Mirror snapshot: `2026-12-26T21:15:14-08:00`*
+*Wire compiled: `2026-12-26T22:30:05-08:00` · Mirror snapshot: `2026-12-26T22:30:09-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 
@@ -23,5 +23,5 @@
 ## Rumor Mill
 
 - **[RUMOR] The Lunar Bureau:** Sub-deck sources insist the Little People have been spotted clustering outside Cryo-Bay 04 with spare wrenches and a thermos, though the custodian micro-bots maintain they are merely 'inspecting mop buckets.'
-- **[RUMOR] Arts & Easel Desk:** Backstage whispers in the Raccoon Easel Club claim Ralph Kramden is demanding a shape-count handicap ahead of Episode 37 after Alice ran her unanimous streak to 31-for-33 on 'The World's Most Aggressive Christmas Tree'.
+- **[RUMOR] Arts & Easel Desk:** Backstage whispers in the Raccoon Easel Club claim Ralph Kramden is demanding a shape-count handicap ahead of Episode 38 after Alice ran her unanimous streak to 32-for-34 on 'A Snowman Realizing He's Made of Soup'.
 - **[RUMOR] Coastal Rescue & Island Desk:** Unconfirmed beach chatter claims The Model Stagehand has already ordered a second pair of waterproof steel-toe boots, while Spandau's porch fox continues waiting for Sylvan to remember the Cryo-Bay Whisper stillness ritual.
