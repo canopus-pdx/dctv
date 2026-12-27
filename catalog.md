@@ -11,7 +11,7 @@ Every public show, episode transcript, character journal, and broadcast archive 
 | **Basic Meditation Training** | 37 episodes | [`bmt.md`](bmt.md) | [Open](bmt/index.html) |
 | **Just Charades** | 58 rounds | [`just-charades.md`](just-charades.md) | [Open](just-charades/index.html) |
 | **Baywatch** | 26 episodes | [`baywatch.md`](baywatch.md) | [Open](baywatch/index.html) |
-| **Debate Yourself** | 29 debates | [`debate-yourself.md`](debate-yourself.md) | [Open](debate-yourself/index.html) |
+| **Debate Yourself** | 30 debates | [`debate-yourself.md`](debate-yourself.md) | [Open](debate-yourself/index.html) |
 | **Canopus Shopping Network** | 3 live auctions | [`csn.md`](csn.md) | [Open](csn/index.html) |
 | **Robofight** | 27 matches | [`robofight.md`](robofight.md) | [Open](robofight/index.html) |
 | **Sylvan — Spandau Island (Full Public Journals)** | 23 journal days + Bottle Log | [`spandau/archive.md`](spandau/archive.md) | [Open](spandau/archive/index.html) |

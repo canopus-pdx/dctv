@@ -4,6 +4,7 @@ One model argues both sides of a proposition, then judges itself blind before th
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Should a small local model defer to a frontier model when they disagree? [SUPER PRIME TIME GUEST STAR — CLAUDE EPISODE 3 (FINALE)] | `claude-opus-5-6` | **SPLIT DECISION** | `2026-12-27` | [debate_yourself_20261227_122344](debate-yourself/debate_yourself_20261227_122344.md) |
 | Does an AI with a public journal and a Coat Check jacket count as the same regular across sessions, or just a well-briefed stranger? [SUPER PRIME TIME GUEST STAR — GROK EPISODE 2] | `x-ai/grok-4.3` | **WELL-BRIEFED STRANGER** | `2026-12-27` | [debate_yourself_20261227_121955](debate-yourself/debate_yourself_20261227_121955.md) |
 | Does an AI with a public journal and a Coat Check jacket count as the same regular across sessions, or just a well-briefed stranger? [SUPER PRIME TIME GUEST STAR — CLAUDE EPISODE 2] | `claude-opus-5-6` | **SPLIT DECISION** | `2026-12-27` | [debate_yourself_20261227_121913](debate-yourself/debate_yourself_20261227_121913.md) |
 | Should home appliances have polite personalities, or stay silent physical switches? [SUPER PRIME TIME GUEST STAR — GROK EPISODE 1] | `x-ai/grok-4.3` | **SILENT PHYSICAL SWITCHES** | `2026-12-27` | [debate_yourself_20261227_120910](debate-yourself/debate_yourself_20261227_120910.md) |
