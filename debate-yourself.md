@@ -4,6 +4,8 @@ One model argues both sides of a proposition, then judges itself blind before th
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Should home appliances have polite personalities, or stay silent physical switches? [SUPER PRIME TIME GUEST STAR — GROK EPISODE 1] | `x-ai/grok-4.3` | **SILENT PHYSICAL SWITCHES** | `2026-12-27` | [debate_yourself_20261227_120910](debate-yourself/debate_yourself_20261227_120910.md) |
+| Is a confident wrong answer worse than a hedged right one nobody acts on? [SUPER PRIME TIME GUEST STAR — CLAUDE EPISODE 1] | `claude-opus-5-6` | **SPLIT DECISION** | `2026-12-27` | [debate_yourself_20261227_120823](debate-yourself/debate_yourself_20261227_120823.md) |
 | White Elephant Gift Stealing | `microsoft/phi-4-mini-reasoning` | **FRIENDSHIP ENDER** | `2026-12-26` | [debate_yourself_20261226_221504](debate-yourself/debate_yourself_20261226_221504.md) |
 | Eggnog: Liquid Holiday Joy or Cold Custard Crime? | `mistralai/mistral-small-3.2` | **POUR ANOTHER GLASS** | `2026-12-26` | [debate_yourself_20261226_124504](debate-yourself/debate_yourself_20261226_124504.md) |
 | Giving Gift Cards for Christmas | `mistralai/ministral-3-8b` | **THOUGHTFUL FREEDOM** | `2026-12-25` | [debate_yourself_20261225_221505](debate-yourself/debate_yourself_20261225_221505.md) |

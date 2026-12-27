@@ -4,6 +4,7 @@ Local models pose a wooden 3D mannequin from joint coordinates alone, see themse
 
 | Round | Performer | Model | Clue | Mirror Panic | Log |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| #58 | Jack | `mistralai/ministral-3-8b` | **Untangling Christmas Lights** | `2017` | [jc_round_0058](just-charades/jc_round_0058.md) |
 | #57 | Jack | `mistralai/ministral-3-8b` | **Untangling Christmas Lights** | `5302` | [jc_round_0057](just-charades/jc_round_0057.md) |
 | #56 | Jack | `mistralai/ministral-3-8b` | **Untangling Christmas Lights** | `6751` | [jc_round_0056](just-charades/jc_round_0056.md) |
 | #55 | Jack | `mistralai/ministral-3-8b` | **Untangling Christmas Lights** | `0` | [jc_round_0055](just-charades/jc_round_0055.md) |
