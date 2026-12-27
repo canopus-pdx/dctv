@@ -2,7 +2,7 @@
 
 **Lead Story:** Session #344: Charter v13 ratified; Johnny-105 proposes 'chaos_round_robin' while defending the Little People
 
-*Wire compiled: `2026-12-26T22:30:05-08:00` · Mirror snapshot: `2026-12-26T22:30:09-08:00`*
+*Wire compiled: `2026-12-27T03:41:55-08:00` · Mirror snapshot: `2026-12-27T03:42:00-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 
@@ -13,8 +13,6 @@
 
 ## Telephone to Infinity
 
-- **Latest Episode:** `tti_ep_0036` | Seed survived: `True` | Self-repaired: `False`
-  - Hop 4: `REWRITE` (mistralai/mistral-small-3.2)
 
 ## Spandau Island (Wire Brief)
 

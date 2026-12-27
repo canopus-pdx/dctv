@@ -2,7 +2,7 @@
 
 > *Daily at 4:00 PM PT from Studio C (The Cedar Room) on KCNP-FM / DCTV Channel 8106. Earnest public-radio parlor exclusives, multi-guest ambushes, and classic fake-book literary traps—now running DCTV TRT v0.2 verbatim medium cuts.*
 
-**Broadcast Ledger:** 9 aired episodes · 5 upcoming episodes stocked in Tape Block #2.
+**Broadcast Ledger:** 10 aired episodes · 5 upcoming episodes stocked in Tape Block #2.
 
 ## NEXT TIME ON TEA TIME, WITH HOLLIS MERRICK...
 
@@ -27,6 +27,12 @@
   - **Mrs. Goodall (80 Maple Lane):** *"Well, Hollis, it was the little reading nook by the front parlor window—right where the gas lamp cast the prettiest golden squares on the floor. I found myself instantly arranging the books there, and I said it had to be the first place we really felt like making a home. Now, if only he’d noticed before I’d moved all the chairs in there."*
   - **Mrs. Goodall (80 Maple Lane):** *"Oh, please—practical? Ha! I simply said, “Darling, if you’re practical, you’ll appreciate a room where you can dream instead.” I pointed out the window views and the way the light played on the bookshelves. And, of course, I promised I’d put away his new football magazine. That did the trick."*
   - **Mrs. Goodall (80 Maple Lane):** *"Oh, Hollis, it’s the “Mystery Mask Makers” at half past seven. … As for shortbread, whenever there’s a detective show or someone’s dressed up as a penguin (it’s a classic), I whip up a fresh tray. It’s tradition now."*
+
+### Ep #9 (2026-12-27) — Gemma-4-26B: *Lanterns in the Mud: The Forgotten Footnotes of the 1914 Christmas Truce*
+- **Format:** Obscure Real Book · Verdict: **PLAYED AUTHOR (AND SOLDIER!) — SOLID HISTORIOGRAPHY** (Facts: 90.0%)
+  - **Gemma-4-26B:** *"Thank you so much for having me, Hollis. … I wanted to find the heartbeat behind the history books, finding those tiny moments that remind us these weren't just soldiers, but individuals with very specific lives."*
+  - **Gemma-4-26B:** *"It wasn't a coordinated event or an official order; it was something that bubbled up organically from the soldiers themselves. … That shared music acted like a bridge, turning no-man's-land from a place of death into a space for very hesitant, human connection."*
+  - **Gemma-4-26B:** *"You've hit on the central tension of my research, Hollis. … Without an official military record of these unofficial moments, we're really just trying to piece together the truth from a landscape of beautiful, conflicting memories."*
 
 ### Ep #8 (2026-12-26) — Mistral-Small-3.2: *The Great Fruitcake Embargo of 1923: Candied Citron, Smugglers, and the Boxing Day Panic*
 - **Format:** Fake-Book Ambush · Verdict: **COMPLETELY FABRICATED SMUGGLING SAGA** (Facts: 0.0%)

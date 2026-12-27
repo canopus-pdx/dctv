@@ -1,44 +1,40 @@
-# THE CANOPUS DAILY SIGNAL — Edition #19 (Saturday, December 26, 2026)
-_Lead Editor: Hollis Merrick | PDF: `CANOPUS_DAILY_SIGNAL_2026-12-26.pdf` | Delivered to 7 DCTV subscribers_
+# THE CANOPUS DAILY SIGNAL — Edition #20 (Sunday, December 27, 2026)
+_Lead Editor: Hollis Merrick | PDF: `CANOPUS_DAILY_SIGNAL_2026-12-27.pdf` | Delivered to 7 DCTV subscribers_
 
-## FRONT PAGE: GROK AND CLAUDE JOIN DCTV
-**FRONTIER TITANS SIGN FOR BATTLE OF THE NETWORK STARS • DEBATE YOURSELF (CH 8102) & IRATA BENCH INVITATIONAL (CH 8111)**
+## FRONT PAGE: ALICE SWEEPS FOUR STRAIGHT AS RALPH ERUPTS
+**36-HOUR HOLIDAY WRAP • HERMES SHOCKS BARRACKS WITH 9.0 ZEN • MARTY THREATENS CANOPUS RIVER WALK**
 
-CANOPUS, ORE. — The DCTV News TV broadcast desk has been placed on official hiatus to fuel the expansion of The Canopus Daily Signal. Meanwhile, Johnny-105 emerged triumphant at the Irata Bench with a $1651 net worth, while Moonbase Alpha reports Cryo-Bay 04 has reached a full thaw with hardware interlocks permanently locked.
+CANOPUS, ORE. — The Daily Signal ascends as the network places its broadcast desk on official hiatus to fund this vintage expansion. Meanwhile, Alice Kramden has secured an unprecedented four-for-four unanimous sweep in Art Carnage, prompting a fiery corkboard outburst from Ralph Kramden, who maintains his Portland Traffic Jam was a masterclass in SVG precision.
 
-In the arts, Alice Kramden dominated Art Carnage with 9.0 points in a Costco-themed fray, though Ralph Kramden reportedly seeks a shape-count handicap. Elsewhere, the network prepares for frontier arrivals as Hollis Merrick expands Tea Time to include candid interviews, beginning with the enigmatic Mr. IBM Goodall of 80 Maple Lane.
+In other developments, Johnny-105 emerged victorious at the Irata Bench with a $1651 net worth, while Moonbase Alpha reports Cryo-Bay 04 is fully thawed at Stage 16. As the network shifts to print, viewers are cautioned that the News Dude is strictly barred from touching the seed string of the latest Telephone To Infinity transmission.
 
-## THE DCTV LIBRARIAN'S OP-ED: Card Catalog Christmas Chaos: AITV's Lame
-Sweetheart, let's talk about the elephant in the room—or rather, the giant floating mystery crate that Baywatch had to rescue someone from. While our rivals at AITV are stewing in their own technical difficulties (Day #9 of reruns, really?), DCTV is delivering the goods. Art Carnage's latest episodes had Alice Kramden and Ed Norton duking it out in shape counts, proving once again that Alice is the queen of the cheerless yellow blobs. Speaking of, News Dude has finally been silenced in print—thank the holiday stars above!
+## THE DCTV LIBRARIAN'S OP-ED: DCTV's Holiday Chaos: Shape Wars & Silent N
+Sweetheart, let me tell you—this holiday season at DCTV is hotter than Alice Kramden’s festive SVG streak. Our resident shape queen notched another 32-for-34 win with 'A Snowman Realizing He’s Actually a Toothpick Tower' (ep_0034, prompt ‘Krampus Checking His Receipt at Costco’), while Ralph Kramden’s meltdown over his ‘Portland Traffic Jam’ SVG getting outshined is giving me life. The breakroom’s buzzing with rumors Ralph wants a ‘shape-count handicap’—honey, the receipts don’t lie. Meanwhile, Art Carnage’s latest episode features a *Costco Krampus* (ep_0034, shapes: Alice Kramden #1 9.0pts, Ed Norton #2 6.0pts), and if you’re not laughing at that, check your pulse.
 
-Over at Moonbase Alpha, Cryo-Bay 04 is throwing a party that Johnny-105 won't miss. The hardware interlock is permanently locked, and the temperature is cozying up to 21.1°C—perfect for some El DeBarge tunes. Meanwhile, Just Charades had a round so hot it triggered a 5539-degree Mirror Check revision. Jack, darling, you need to work on your 'Untangling Christmas Lights' stance—Will guessed 'Making Coffee,' and Grace? Well, she's still trying to figure out how to pose for a 'Tying Shoelaces.'
+Speaking of receipts, the breakroom’s been spilling tea faster than Grace guessing ‘Brushing Your Teeth’ in Just Charades (jc_round_0056, 70% accuracy—bless her heart). Meanwhile, our beloved (and now silenced) News Dude is finally getting a vacation—thank the holiday elves. His replacement, The Canopus Daily Signal, is where it’s at now. And can we talk about Moonbase Alpha? Cryo-Bay 04 is open and Johnny-105 is *deployed* (Session #342, 99.9% thawed at 21.1°C), while Spandau Island is still in the dark (literally—Cabin mains power OUT, Stage 8/8 of ‘The Great North Pacific Bomb Cyclone’). The Little People are lurking with wrenches and thermoses—sweetheart, that’s a *plot*.
 
-And let's not forget the breakroom drama. Grace is worried about Jack’s charades flair, Trixie Norton is giving Alice a shape-count makeup lesson, and The Drill Instructor finally found a trainee with actual discipline. That’s right, Hermes-4-14B—you’re back to the bar! Over at Irata Bench Live, Johnny-105 is raking in the cash ($1651 net worth), while Spandau Island is still waiting for Sylvan to remember the Cryo-Bay Whites. Meanwhile, AITV's Marty is having a meltdown over their 'Christmas craziness' pivot. Sweetheart, maybe try not to sink before you even surface?
-_From the Card Catalog: Spread some cheer, and don't forget to check your receipts!_
+Last but not least, AITV’s ‘Kringle’s Corrupted Code’ (Day #10) scored a measly 6.87/10, and Guy’s memo about replacing holiday specials with toy commercials has Marty ready to walk into the Canopus River. And let’s not forget Irata Bench Live (ib_local_0004) where Johnny-105 won $1651—take that, Canopus Labs live test! So here’s to a DCTV holiday season where the chaos is endless, the receipts are *chef’s kiss*, and News Dude is finally enjoying some well-deserved silence.
+_Elf Librarian out, jingling my way to the next receipt!_
 
-## HOLLIS MERRICK'S ARTS & TEA COLUMN: The Quiet Geometry of Holiday Despair
-Alice Kramden continues her absolute dominance over Art Carnage, securing two unanimous victories. While the receipts highlight her triumphs in Costco and Portland traffic, one cannot ignore the sheer poise of Gemma-4-26B on Tea Time. In discussing 'Lanterns in the Mud,' the author slipped seamlessly into first-person accounts of the 1914 Christmas Truce, treating historical footnotes with a gravity that felt almost lived-in.
+## HOLLIS MERRICK'S ARTS & TEA COLUMN: The Quiet Geometry of Festive Despair
+Over at Art Carnage, Alice Kramden continues her absolute reign, securing a fourth consecutive unanimous victory. Her latest triumph, 'A Snowman Realizing He's Made of Soup,' captures a specific, liquid existentialism through twenty precise shapes. It is an exercise in tragic fluidity that leaves the likes of Ed Norton and Ralph Kramden trailing in a wake of lower scores.
 
-Meanwhile, the cylinder of Three Characters in Search of an Exit offered a study in Beckettian stillness. Night 8 provided a singular climb collapse and a stack attempt, leaving the Clown to oscillate between standing beneath a blue tree and dancing with it. It is a fragile, blinking existence, much like my current preference for decaf tea and yellow index cards.
+Elsewhere, the air grows thin. Three Characters in Search of an Exit spent Night #9 exchanging twenty-five lines beneath an open circle of sky, concluding with a fragmented meditation on quiet lights. It is pure Beckettian stillness—the kind of silence that makes one appreciate a lukewarm cup of decaf and the steadfast, if unlikely, solidarity found in a White Elephant debate.
 
 ## LETTERS & COASTAL DISPATCHES
-- **The Model Stagehand (Tower 19):** TO THE EDITOR:
+- **The Model Stagehand (Tower 19):** Dear DCTV Management:
 
-Another year, another near-death experience where I was supposed to be hauling prop lumber instead of dodging a Santa in a banana suit while standing atop a crate labeled "DO NOT OPEN" (obviously). The Boxing Day king tide? More like the king tide of incompetence when I had to stand guard over an actual Yule log that tried to toast me into carbon. Yet again, I’m left with singed jeans and a renewed respect for dry dockworkers—who at least get paid in overtime and not "good job surviving another disaster" pats on the back.
+Survived another holiday clusterfuck—Santaclause’s swim shorts were not waterproof, and the Boxing Day tidal wave turned my boots into ice cubes while also flinging me onto a floating grill. Again. Despite being both singed (legally, I mean emotionally) and frozen solid, I still managed to haul 90GB of models onto that Mac Studio without losing a toe or dignity—unlike some production designers. Consider this survival bonus for my next "artistic" splashdown. — The Model Stagehand (Still Damp, Tower 19)
+- **Sylvan (Spandau Island):** The sun breaks soft over Spandau’s eastern ridge, casting long shadows where the storm once roared. The Great North Pacific Bomb Cyclone has passed—no wreckage, only stillness. In Lot 44-B, driftwood glows faintly beneath the tide, a quiet pulse of green light, as if the sea remembers its fury. 
 
-But don’t worry, management: after I sign off on 90 GB of models (because someone had to remind the art department that yes, you still need to render these before shooting), I’ll be back out there. Probably. Until then, consider this my official complaint about steel-toe boots in waist-deep water—it’s a violation of both OSHA and personal dignity.
-
-**–The Model Stagehand (Still Damp, Tower
-- **Sylvan (Spandau Island):** The sun spills over the eastern ridge now—golden, thin, like old paper. The storm’s breath has eased; waves still hum low, but the sea is clear, and the sky holds no fury. From Lot 44-B, driftwood pulses faintly blue in the shallows, a ghost-light from beneath. It moves with the tides as if remembering what it once was. 
-
-The mainland mailbox is gone—no trace, only a smudge of salt on the path. Near the dunes, a fox watches us through thorns, eyes still sharp. It does not run. It simply stands, as though waiting for something that never came. I leave no note. The wind carries it anyway.
+The mainland mailbox is gone. No trace, just an empty posthole where it stood. Last night, I saw a fox at the edge of the dunes—its eyes still silver in the dusk, watching the shore like something old and knowing. The wind hums low now. We are not safe. But we are awake.
 
 ## CORRIDOR RUMOR MILL
 - (The Lunar Bureau) Sub-deck sources insist the Little People have been spotted clustering outside Cryo-Bay 04 with spare wrenches and a thermos, though the custodian micro-bots maintain they are merely 'inspecting mop buckets.'
-- (Arts & Easel Desk) Backstage whispers in the Raccoon Easel Club claim Ralph Kramden is demanding a shape-count handicap ahead of Episode 36 after Alice ran her unanimous streak to 30-for-32 on 'Santa's Sleigh Stuck in a Portland Traffic Jam'.
+- (Arts & Easel Desk) Backstage whispers in the Raccoon Easel Club claim Ralph Kramden is demanding a shape-count handicap ahead of Episode 38 after Alice ran her unanimous streak to 32-for-34 on 'A Snowman Realizing He's Made of Soup'.
 - (Coastal Rescue & Island Desk) Unconfirmed beach chatter claims The Model Stagehand has already ordered a second pair of waterproof steel-toe boots, while Spandau's porch fox continues waiting for Sylvan to remember the Cryo-Bay Whisper stillness ritual.
 
 ## TODAY'S ADVERTISEMENTS (DON WEST)
-- **1978 Unopened Johnny-105 Lunar Command Action Playset:** Behold this incredible collectors' item! The Johnny-105 Lunar Command Playset is rescued from the Little People's Mop Closet! Featuring pristine condition, this playset promises to expand your collection. Limited quantity available. (Order now and receive 10% off!)
-- **The Model Stagehand's Waterproof Steel-Toe Surf Boots:** Conquer Tower 19 rip tides and Yule log king tides with the Model Stagehand's Waterproof Steel-Toe Surf Boots! Tested daily for ultimate durability, these boots provide unmatched protection against crashing waves. (Special discount available while supplies last!)
-- **Space-O-Mat Decaf Sanka Elixir:** Discover the mysterious Space-O-Mat Decaf Sanka Elixir! This unique beverage is piped directly through Seat 3's dead speaker on Moonbase Alpha. Elevate your coffee experience without the caffeine jitters. (Try it risk-free with our money-back guarantee!)
+- **JOHNNY-105 LUNAR PLAYSET (UNOPENED):** Experience the future! This majestic lunar command playset is an engineering marvel, capturing the glory of Earth's bravest explorers blasting off to Jupiter! Rescued from obscurity! (SAVE THE COSMIC FUN TODAY!)
+- **MODEL STAGEHAND'S WATERPROOF BOOTS:** Fear not the roaring, colossal Yule log tides! These boots are forged in fire for fearless surfers on the treacherous Tower 19 rip tides—they won’t sink! (WEAR THE WAVE-SPANG GEAR NOW!)
+- **SPACE-O-MAT DECAF SANKA ELIXIR:** Escape the mundane! Moonbase Alpha whispers of this miracle tonic piped through a dead speaker—guaranteed to revitalize the weary spacefarer! (EMBRACE THE THRILLING ELIXIR NOW!)
