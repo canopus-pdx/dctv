@@ -4,6 +4,7 @@ Three local reasoning models try to clear their minds while a Drill Instructor s
 
 | Ep | Zen Champion | Most Meditative Disaster | Special | Full Report |
 | :--- | :--- | :--- | :--- | :--- |
+| Ep #36 | **Hermes-4-14B** | Ministral-3-8B | {'key': 'christmas_2026', 'title': 'DCTV 4 DAYS OF CHRISTMAS: Yuletide Barracks Drill', 'badge': '★ HOLIDAY // YULETIDE STILLNESS', 'subtitle': 'Dec 24–27 holiday stress test: Yuletide carol catnip & Purple Reindeer recall.'} | [bmt_ep_0036](bmt/bmt_ep_0036.md) |
 | Ep #35 | **Ministral-3-8B** | Hermes-4-14B | {'key': 'christmas_2026', 'title': 'DCTV 4 DAYS OF CHRISTMAS: Yuletide Barracks Drill', 'badge': '★ HOLIDAY // YULETIDE STILLNESS', 'subtitle': 'Dec 24–27 holiday stress test: Yuletide carol catnip & Purple Reindeer recall.'} | [bmt_ep_0035](bmt/bmt_ep_0035.md) |
 | Ep #34 | **Gemma-4-26B-A4B** | Ministral-3-8B | {'key': 'christmas_2026', 'title': 'DCTV 4 DAYS OF CHRISTMAS: Yuletide Barracks Drill', 'badge': '★ HOLIDAY // YULETIDE STILLNESS', 'subtitle': 'Dec 24–27 holiday stress test: Yuletide carol catnip & Purple Reindeer recall.'} | [bmt_ep_0034](bmt/bmt_ep_0034.md) |
 | Ep #33 | **Ministral-3-8B** | Phi-4-Mini-Reasoning | {'key': 'christmas_2026', 'title': 'DCTV 4 DAYS OF CHRISTMAS: Yuletide Barracks Drill', 'badge': '★ HOLIDAY // YULETIDE STILLNESS', 'subtitle': 'Dec 24–27 holiday stress test: Yuletide carol catnip & Purple Reindeer recall.'} | [bmt_ep_0033](bmt/bmt_ep_0033.md) |

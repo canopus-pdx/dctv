@@ -1,6 +1,6 @@
 # Debate Yourself — Full Archive
 
-One local open-weight model argues both sides of a ridiculous proposition, then judges itself.
+One model argues both sides of a proposition, then judges itself blind before the Mirror Reveal.
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |

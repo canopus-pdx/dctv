@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <defs><radialGradient id="alice_p2_bg" cx="50%" cy="22%" r="80%"><stop offset="0%" stop-color="#3a0d16" /><stop offset="100%" stop-color="#060608" /></radialGradient><radialGradient id="alice_p2_glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ff3a1a" stop-opacity="0.9" /><stop offset="100%" stop-color="#ff3a1a" stop-opacity="0" /></radialGradient><linearGradient id="alice_p2_starfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffd23a" /><stop offset="100%" stop-color="#ff1a1a" /></linearGradient></defs>
+  <rect x="0" y="0" width="512" height="512" fill="url(#alice_p2_bg)" />
+  <ellipse cx="256" cy="486" rx="160" ry="18" fill="#000000" opacity="0.55" />
+  <circle cx="256" cy="62" r="54" fill="url(#alice_p2_glow)" />
+  <polygon points="256,70 300,150 270,160 330,230 290,240 360,320 310,330 400,420 360,430 410,470 102,470 150,430 100,420 200,320 150,330 220,240 180,230 240,160 212,150" fill="#0e3a1c" stroke="#06200f" stroke-width="2" />
+  <polygon points="256,110 296,180 268,190 320,260 286,270 350,350 312,360 380,440 132,440 200,360 162,350 226,270 192,260 244,190 216,180" fill="#1c6b34" opacity="0.85" />
+  <path d="M300 190 L275 240 M340 290 L310 340 M380 380 L350 420" stroke="#5dff92" stroke-width="4" fill="none" opacity="0.8" />
+  <polyline points="170,255 220,278 270,252 320,278 360,252" stroke="#ff2a6a" stroke-width="3" fill="none" opacity="0.9" />
+  <polygon points="236,470 232,506 248,496 262,508 276,470" fill="#3a2412" />
+  <circle cx="208" cy="300" r="14" fill="#ff1a3c" stroke="#7a0018" stroke-width="2" />
+  <circle cx="302" cy="362" r="12" fill="#ffd23a" stroke="#7a5a00" stroke-width="2" />
+  <circle cx="256" cy="200" r="10" fill="#3affd2" stroke="#0a6b58" stroke-width="2" />
+  <polygon points="256,16 264,48 296,39 272,62 296,85 264,76 256,108 248,76 216,85 240,62 216,39 248,48" fill="url(#alice_p2_starfill)" stroke="#ff1a1a" stroke-width="1.5" />
+  <polyline points="150,150 132,190 156,220 138,260 160,290 142,330" fill="none" stroke="#ff3344" stroke-width="3" />
+  <polyline points="362,150 380,190 356,220 374,260 352,290 370,330" fill="none" stroke="#ff3344" stroke-width="3" />
+  <polygon points="168,232 138,222 160,246" fill="#7a0f1e" />
+  <polygon points="344,232 374,222 352,246" fill="#7a0f1e" />
+  <polygon points="122,412 90,400 114,428" fill="#7a0f1e" />
+  <polygon points="390,412 422,400 398,428" fill="#7a0f1e" />
+  <polyline points="232,120 214,160 240,196 220,236 246,272 226,312 250,352 232,392" fill="none" stroke="#ffd23f" stroke-width="2.5" opacity="0.85" />
+</svg>

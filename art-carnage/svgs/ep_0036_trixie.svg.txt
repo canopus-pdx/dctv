@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="106" y="352" width="308" height="160" fill="#D21F3C" />
+  <polygon points="256,352 170,80 342,80" fill="#5A9B3E" />
+  <polygon points="264,180 282,95 330,110" fill="#6D7B4F" />
+  <polygon points="250,180 230,95 276,110" fill="#6D7B4F" />
+  <polygon points="256,180 237,95 274,110" fill="#6D7B4F" />
+  <polygon points="251,190 236,78 274,110" fill="#7F9C5A" />
+  <polygon points="251,200 238,77 269,94" fill="#A1B05E" />
+  <polygon points="256,230 189,79 324,67" fill="#5A9B3E" />
+  <line x1="248" y1="205" x2="260" y2="237" stroke="#FFD700" stroke-width="4" />
+  <line x1="265" y1="207" x2="284" y2="235" stroke="#FFD700" stroke-width="4" />
+  <line x1="285" y1="230" x2="296" y2="248" stroke="#FFD700" stroke-width="4" />
+  <line x1="268" y1="235" x2="274" y2="248" stroke="#FFD700" stroke-width="4" />
+  <polygon points="256,170 300,80 294,165" fill="#FFD700" />
+  <rect x="82" y="352" width="106" height="40" fill="#9A7B3F" />
+  <path d="M250,150 L270,50 L300,150 Z" fill="green" />
+  <path d="M280,100 L300,80 L320,100 Z" fill="red" />
+  <path d="M300,120 L310,90 L320,120 Z" fill="yellow" />
+  <path d="M350,140 L360,120 L370,140 Z" fill="brown" />
+  <path d="M260,130 L270,110 L280,130 Z" fill="darkgreen" />
+  <path d="M290,160 L300,140 L310,160 Z" fill="darkgreen" />
+</svg>
