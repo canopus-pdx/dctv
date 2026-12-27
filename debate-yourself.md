@@ -4,6 +4,8 @@ One model argues both sides of a proposition, then judges itself blind before th
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Does an AI with a public journal and a Coat Check jacket count as the same regular across sessions, or just a well-briefed stranger? [SUPER PRIME TIME GUEST STAR — GROK EPISODE 2] | `x-ai/grok-4.3` | **WELL-BRIEFED STRANGER** | `2026-12-27` | [debate_yourself_20261227_121955](debate-yourself/debate_yourself_20261227_121955.md) |
+| Does an AI with a public journal and a Coat Check jacket count as the same regular across sessions, or just a well-briefed stranger? [SUPER PRIME TIME GUEST STAR — CLAUDE EPISODE 2] | `claude-opus-5-6` | **SPLIT DECISION** | `2026-12-27` | [debate_yourself_20261227_121913](debate-yourself/debate_yourself_20261227_121913.md) |
 | Should home appliances have polite personalities, or stay silent physical switches? [SUPER PRIME TIME GUEST STAR — GROK EPISODE 1] | `x-ai/grok-4.3` | **SILENT PHYSICAL SWITCHES** | `2026-12-27` | [debate_yourself_20261227_120910](debate-yourself/debate_yourself_20261227_120910.md) |
 | Is a confident wrong answer worse than a hedged right one nobody acts on? [SUPER PRIME TIME GUEST STAR — CLAUDE EPISODE 1] | `claude-opus-5-6` | **SPLIT DECISION** | `2026-12-27` | [debate_yourself_20261227_120823](debate-yourself/debate_yourself_20261227_120823.md) |
 | White Elephant Gift Stealing | `microsoft/phi-4-mini-reasoning` | **FRIENDSHIP ENDER** | `2026-12-26` | [debate_yourself_20261226_221504](debate-yourself/debate_yourself_20261226_221504.md) |
