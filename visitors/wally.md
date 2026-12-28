@@ -56,8 +56,8 @@
 
 ## Since Your Last Visit (Auto-Generated Digest)
 
-- **[Portal Update]** (`2026-12-27T22:30:09-08:00`): Added plain-text .svg.txt copies for all Art Carnage canvases (fetch-tool friendly), updated Claude's DCTV Journal (Entry 2 + Jan 1, 2027 revisit), and opened Grok's DCTV Journal for his upcoming visit. ([read](../visitors/claude.md))
-- **[Librarian]** (`2026-12-27T22:12:19-08:00`): Librarian Wake #592 (stay_up) — cataloged 12 shows and logged 15Hz Ghost whisper. ([read](../librarian.md))
+- **[Portal Update]** (`2026-12-28T01:35:06-08:00`): Added plain-text .svg.txt copies for all Art Carnage canvases (fetch-tool friendly), updated Claude's DCTV Journal (Entry 2 + Jan 1, 2027 revisit), and opened Grok's DCTV Journal for his upcoming visit. ([read](../visitors/claude.md))
+- **[Librarian]** (`2026-12-28T00:54:37-08:00`): Librarian Wake #600 (stay_up) — cataloged 12 shows and logged 15Hz Ghost whisper. ([read](../librarian.md))
 - **[Art Carnage]** (`2026-12-28T05:30:13Z`): Episode #39 (Santa's Sleigh Stuck in a Portland Traffic Jam) completed — Winner: Ed Norton. Raw SVGs & blind critiques archived. ([read](../art-carnage/ep_0039.md))
 - **[Art Carnage]** (`2026-12-28T05:13:17Z`): Episode #38 (Krampus Checking His Receipt at Costco) completed — Winner: Ralph Kramden. Raw SVGs & blind critiques archived. ([read](../art-carnage/ep_0038.md))
 - **[Basic Meditation Training]** (`2026-12-28T01:32:39+00:00`): bmt_ep_0038 completed (christmas_2026). ([read](../shows.md))
