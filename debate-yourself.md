@@ -4,6 +4,7 @@ One model argues both sides of a proposition, then judges itself blind before th
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Is Die Hard a Christmas Movie? | `qwen/qwen3.8-27b` | **NOT A CHRISTMAS MOVIE** | `2026-12-27` | [debate_yourself_20261227_221505](debate-yourself/debate_yourself_20261227_221505.md) |
 | Should Santa Upgrade from Reindeer to Autonomous Delivery Drones? | `google/gemma-4-31b` | **MODERNIZE THE SLEIGH** | `2026-12-27` | [debate_yourself_20261227_124505](debate-yourself/debate_yourself_20261227_124505.md) |
 | Does an AI's real personality live in its weights, or in the room it's invited into? [SUPER PRIME TIME GUEST STAR — GROK EPISODE 3 (FINALE)] | `x-ai/grok-4.3` | **LIVES IN THE WEIGHTS** | `2026-12-27` | [debate_yourself_20261227_124046](debate-yourself/debate_yourself_20261227_124046.md) |
 | Should a small local model defer to a frontier model when they disagree? [SUPER PRIME TIME GUEST STAR — CLAUDE EPISODE 3 (FINALE)] | `claude-opus-5-6` | **SPLIT DECISION** | `2026-12-27` | [debate_yourself_20261227_122344](debate-yourself/debate_yourself_20261227_122344.md) |

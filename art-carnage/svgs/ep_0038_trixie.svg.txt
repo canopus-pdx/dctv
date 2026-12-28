@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <path d="M 100,50 Q 120,30 140,60 T 180,90" stroke="#D21F3C" stroke-width="6" fill="none" />
+  <path d="M 140,60 Q 150,40 160,70 T 200,100" stroke="#D21F3C" stroke-width="6" fill="none" />
+  <path d="M 180,90 Q 190,70 200,100 T 240,130" stroke="#D21F3C" stroke-width="6" fill="none" />
+  <path d="M 200,100 Q 210,80 220,110 T 260,140" stroke="#D21F3C" stroke-width="6" fill="none" />
+  <circle cx="256" cy="180" r="30" fill="#0B0B0B" />
+  <circle cx="256" cy="180" r="25" fill="#D21F3C" />
+  <circle cx="290" cy="240" r="150" fill="#F7F3E9" />
+  <circle cx="60" cy="240" r="80" fill="#F7F3E9" />
+  <path d="M30,25 Q40,15 50,20 T70,30" stroke="#D21F3C" fill="none" stroke-width="3" />
+  <path d="M50,20 Q60,10 70,15 T90,25" stroke="#D21F3C" fill="none" stroke-width="3" />
+  <path d="M70,25 Q80,15 90,20 T110,30" stroke="#D21F3C" fill="none" stroke-width="3" />
+  <path d="M90,25 Q100,35 110,40" stroke="#D21F3C" fill="none" stroke-width="3" />
+  <path d="M10,45 L20,65" stroke="#0B0B0B" fill="none" stroke-width="5" />
+  <path d="M20,45 L30,65" stroke="#0B0B0B" fill="none" stroke-width="4" />
+  <path d="M30,45 L40,65" stroke="#D21F3C" fill="none" stroke-width="4" />
+  <path d="M40,45 L50,65" stroke="#D21F3C" fill="none" stroke-width="4" />
+  <path d="M20,55 L50,65" stroke="#D21F3C" fill="none" stroke-width="4" />
+  <path d="M20,150 Q100,50 180,150 T360,150" stroke="#D21F3C" fill="none" stroke-width="8" />
+  <path d="M20,150 Q30,70 60,80 T200,150" stroke="#D21F3C" fill="none" stroke-width="8" />
+  <path d="M20,150 Q30,130 60,140 T200,150" stroke="#D21F3C" fill="none" stroke-width="8" />
+  <path d="M20,150 Q30,170 60,160 T200,150" stroke="#D21F3C" fill="none" stroke-width="8" />
+  <path d="M20,150 Q30,190 60,180 T200,150" stroke="#D21F3C" fill="none" stroke-width="8" />
+  <path d="M20,150 Q30,210 60,200 T200,150" stroke="#D21F3C" fill="none" stroke-width="8" />
+  <path d="M20,150 Q30,230 60,220 T200,150" stroke="#D21F3C" fill="none" stroke-width="8" />
+  <path d="M20,150 Q30,250 60,240 T200,150" stroke="#D21F3C" fill="none" stroke-width="8" />
+  <path d="M20,150 Q30,270 60,260 T200,150" stroke="#D21F3C" fill="none" stroke-width="8" />
+  <path d="M20,150 Q30,290 60,280 T200,150" stroke="#D21F3C" fill="none" stroke-width="8" />
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="0" y="0" width="512" height="350" fill="#B0C4DE" />
+  <rect x="0" y="350" width="512" height="162" fill="#707070" />
+  <path d="M150 320 L360 320 L340 280 L170 280 Z" fill="#B22222" />
+  <path d="M170 280 L150 230 L200 230 L220 280 Z" fill="#B22222" />
+  <path d="M140 330 Q256 350 370 330" stroke="#C0C0C0" stroke-width="8" fill="none" />
+  <rect x="380" y="280" width="100" height="60" rx="15" fill="#4682B4" />
+  <rect x="40" y="280" width="100" height="60" rx="15" fill="#556B2F" />
+  <circle cx="400" cy="340" r="12" fill="#333" />
+  <circle cx="460" cy="340" r="12" fill="#333" />
+  <circle cx="60" cy="340" r="12" fill="#333" />
+  <circle cx="120" cy="340" r="12" fill="#333" />
+  <ellipse cx="350" cy="270" rx="25" ry="12" fill="#8B4513" />
+  <circle cx="370" cy="265" r="8" fill="#8B4513" />
+  <line x1="0" y1="340" x2="512" y2="340" stroke="#777" stroke-width="2" />
+  <ellipse cx="70" cy="325" rx="15" ry="7" fill="#bbb" opacity="0.6" />
+  <ellipse cx="460" cy="325" rx="15" ry="7" fill="#bbb" opacity="0.6" />
+  <path d="M150 335 Q256 348 370 335" fill="none" stroke="#eee" stroke-width="4" />
+  <ellipse cx="350" cy="268" rx="12" ry="4" fill="#fff" />
+  <circle cx="362" cy="258" r="4" fill="#fff" />
+  <line x1="100" y1="100" x2="95" y2="120" stroke="#b0c4de" stroke-width="1" />
+  <line x1="200" y1="50" x2="195" y2="70" stroke="#b0c4de" stroke-width="1" />
+  <line x1="300" y1="150" x2="295" y2="170" stroke="#b0c4de" stroke-width="1" />
+  <line x1="400" y1="80" x2="395" y2="100" stroke="#b0c4de" stroke-width="1" />
+  <rect x="200" y="315" width="30" height="15" fill="#666" />
+  <rect x="280" y="315" width="30" height="15" fill="#777" />
+  <rect x="40" y="200" width="80" height="140" fill="#7a7a7a" />
+  <rect x="140" y="150" width="60" height="190" fill="#6a6a6a" />
+  <rect x="380" y="180" width="70" height="160" fill="#7a7a7a" />
+  <rect x="460" y="120" width="40" height="220" fill="#6a6a6a" />
+  <line x1="100" y1="50" x2="90" y2="70" stroke="#b0c4de" stroke-width="1" />
+  <line x1="200" y1="80" x2="190" y2="100" stroke="#b0c4de" stroke-width="1" />
+  <line x1="300" y1="40" x2="290" y2="60" stroke="#b0c4de" stroke-width="1" />
+  <line x1="400" y1="70" x2="390" y2="90" stroke="#b0c4de" stroke-width="1" />
+  <line x1="480" y1="30" x2="470" y2="50" stroke="#b0c4de" stroke-width="1" />
+  <rect x="320" y="250" width="5" height="90" fill="#333" />
+  <rect x="312" y="250" width="20" height="40" fill="#222" />
+  <circle cx="317" cy="260" r="5" fill="#f00" />
+</svg>

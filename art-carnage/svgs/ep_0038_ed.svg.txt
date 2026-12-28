@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="0" y="400" width="512" height="112" fill="#D3D3D3" />
+  <ellipse cx="256" cy="300" rx="70" ry="110" fill="#2B2B2B" />
+  <circle cx="256" cy="180" r="45" fill="#2B2B2B" />
+  <path d="M 230 160 Q 210 120 200 150" stroke="#5C4033" stroke-width="12" fill="none" />
+  <path d="M 282 160 Q 302 120 312 150" stroke="#5C4033" stroke-width="12" fill="none" />
+  <rect x="270" y="190" width="40" height="300" fill="#FFFFFF" />
+  <path d="M 190 300 Q 220 250 260 210" stroke="#2B2B2B" stroke-width="25" fill="none" />
+  <path d="M 322 300 Q 290 250 275 210" stroke="#2B2B2B" stroke-width="25" fill="none" />
+  <rect x="100" y="350" width="120" height="15" rx="5" fill="#888" />
+  <circle cx="220" cy="350" r="12" fill="#FFD700" />
+  <rect x="0" y="450" width="512" height="8" fill="#FFD700" />
+  <polyline points="220,345 270,345 270,390" fill="none" stroke="#888" stroke-width="5" />
+  <circle cx="260" cy="310" r="5" fill="#FFD700" />
+  <circle cx="275" cy="315" r="5" fill="#FFD700" />
+  <line x1="285" y1="200" x2="305" y2="200" stroke="#BBB" stroke-width="1" />
+  <line x1="285" y1="205" x2="300" y2="205" stroke="#BBB" stroke-width="1" />
+  <line x1="285" y1="220" x2="305" y2="220" stroke="#BBB" stroke-width="1" />
+  <line x1="285" y1="225" x2="300" y2="225" stroke="#BBB" stroke-width="1" />
+  <line x1="285" y1="240" x2="305" y2="240" stroke="#BBB" stroke-width="1" />
+  <line x1="285" y1="245" x2="300" y2="245" stroke="#BBB" stroke-width="1" />
+  <line x1="275" y1="390" x2="295" y2="390" stroke="#DDD" stroke-width="1" />
+  <line x1="275" y1="395" x2="290" y2="395" stroke="#DDD" stroke-width="1" />
+  <line x1="275" y1="400" x2="295" y2="400" stroke="#DDD" stroke-width="1" />
+  <line x1="275" y1="405" x2="290" y2="405" stroke="#DDD" stroke-width="1" />
+  <line x1="275" y1="410" x2="295" y2="410" stroke="#DDD" stroke-width="1" />
+  <line x1="275" y1="415" x2="290" y2="415" stroke="#DDD" stroke-width="1" />
+  <circle cx="240" cy="315" r="3" fill="#FFD700" />
+  <circle cx="270" cy="430" r="6" fill="#2B2B2B" />
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="0" y="0" width="512" height="350" fill="#DCDCDC" />
+  <rect x="0" y="350" width="512" height="162" fill="#4A4A4A" />
+  <path d="M180 340 L332 340 L310 380 L202 380 Z" fill="#B22222" />
+  <path d="M180 340 L200 280 L250 280 L250 340" fill="#B22222" />
+  <rect x="60" y="320" width="110" height="70" rx="10" fill="#008080" />
+  <rect x="80" y="290" width="70" height="40" rx="5" fill="#008080" />
+  <rect x="342" y="320" width="110" height="70" rx="10" fill="#E1AD01" />
+  <rect x="362" y="290" width="70" height="40" rx="5" fill="#E1AD01" />
+  <ellipse cx="160" cy="345" rx="22" ry="12" fill="#8B4513" />
+  <ellipse cx="130" cy="345" rx="22" ry="12" fill="#8B4513" />
+  <ellipse cx="100" cy="345" rx="22" ry="12" fill="#8B4513" />
+  <line x1="202" y1="380" x2="150" y2="390" stroke="#C0C0C0" stroke-width="4" />
+  <line x1="310" y1="380" x2="360" y2="390" stroke="#C0C0C0" stroke-width="4" />
+  <circle cx="80" cy="390" r="12" fill="#222" />
+  <circle cx="150" cy="390" r="12" fill="#222" />
+  <line x1="0" y1="375" x2="512" y2="375" stroke="#888" stroke-dasharray="30,15" stroke-width="3" />
+  <rect x="135" y="295" width="70" height="25" fill="#B0E0E6" />
+  <rect x="355" y="295" width="70" height="25" fill="#FFFACD" />
+  <path d="M185,300 L245,300 L320,340" fill="none" stroke="#FFD700" stroke-width="4" />
+  <line x1="180" y1="375" x2="330" y2="375" stroke="#AAA" stroke-width="6" />
+  <rect x="60" y="325" width="40" height="15" fill="#556B2F" />
+  <rect x="410" y="325" width="40" height="15" fill="#4682B4" />
+  <circle cx="50" cy="375" r="8" fill="#999" />
+  <circle cx="340" cy="335" r="4" fill="#f00" />
+  <circle cx="340" cy="355" r="4" fill="#f00" />
+  <circle cx="330" cy="375" r="8" fill="#999" />
+  <polyline points="180,365 320,365" stroke="#ffd700" stroke-width="3" />
+  <ellipse cx="200" cy="385" rx="20" ry="2" fill="#444" />
+</svg>

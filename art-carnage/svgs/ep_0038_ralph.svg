@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="0" y="450" width="512" height="62" fill="#BDBDBD" />
+  <ellipse cx="256" cy="300" rx="80" ry="120" fill="#4B3621" />
+  <circle cx="256" cy="180" r="50" fill="#4B3621" />
+  <polygon points="220,160 210,100 240,150" fill="#8B4513" />
+  <polygon points="292,160 302,100 272,150" fill="#8B4513" />
+  <rect x="260" y="210" width="40" height="250" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1" />
+  <ellipse cx="260" cy="215" rx="15" ry="10" fill="#4B3621" />
+  <ellipse cx="270" cy="450" rx="15" ry="10" fill="#4B3621" />
+  <circle cx="240" cy="175" r="6" fill="#FFFFFF" />
+  <circle cx="272" cy="175" r="6" fill="#FFFFFF" />
+  <circle cx="240" cy="175" r="3" fill="#000000" />
+  <circle cx="272" cy="175" r="3" fill="#000000" />
+  <path d="M 240 200 Q 256 190 272 200" stroke="#2A1B0C" stroke-width="3" fill="none" />
+  <path d="M 256 205 Q 265 230 256 240" stroke="#D21F3C" stroke-width="5" fill="none" />
+  <rect x="350" y="380" width="100" height="70" fill="#D3D3D3" />
+  <rect x="260" y="210" width="40" height="8" fill="#E31837" />
+  <line x1="265" y1="230" x2="295" y2="230" stroke="#ccc" stroke-width="2" />
+  <line x1="265" y1="240" x2="295" y2="240" stroke="#ccc" stroke-width="2" />
+  <line x1="265" y1="250" x2="295" y2="250" stroke="#ccc" stroke-width="2" />
+  <line x1="265" y1="260" x2="295" y2="260" stroke="#ccc" stroke-width="2" />
+  <line x1="265" y1="270" x2="295" y2="270" stroke="#ccc" stroke-width="2" />
+  <circle cx="260" cy="310" r="7" fill="#4B3621" />
+  <circle cx="260" cy="380" r="7" fill="#4B3621" />
+  <ellipse cx="240" cy="350" rx="35" ry="70" fill="#5D4228" />
+  <circle cx="234" cy="170" r="4" fill="#000" />
+  <circle cx="278" cy="170" r="4" fill="#000" />
+  <line x1="254" y1="230" x2="286" y2="230" stroke="#AAA" stroke-width="2" />
+  <line x1="254" y1="245" x2="286" y2="245" stroke="#AAA" stroke-width="2" />
+  <line x1="254" y1="260" x2="286" y2="260" stroke="#AAA" stroke-width="2" />
+  <line x1="254" y1="275" x2="286" y2="275" stroke="#AAA" stroke-width="2" />
+  <line x1="254" y1="290" x2="286" y2="290" stroke="#AAA" stroke-width="2" />
+  <line x1="254" y1="305" x2="286" y2="305" stroke="#AAA" stroke-width="2" />
+  <line x1="254" y1="320" x2="286" y2="320" stroke="#AAA" stroke-width="2" />
+  <line x1="254" y1="335" x2="286" y2="335" stroke="#AAA" stroke-width="2" />
+  <ellipse cx="256" cy="440" rx="60" ry="12" fill="#333" opacity="0.2" />
+</svg>
