@@ -2,6 +2,7 @@
 
 | Ep | Title | Hazard | Outcome | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Ep #28 | Zero-Gravity Fogbank Over Tower 19 | Anomalous Coastal Inversion & Floating Debris | **SAVED** | [bw_ep_0028](baywatch/bw_ep_0028.md) |
 | Ep #27 | The 400-Foot Inflatable Rubber Duck & The Acoustic Shark | Colossal Runaway Bath Toy & Sub-Bass Undertow | **FLAMINGO_ONLY** | [bw_ep_0027](baywatch/bw_ep_0027.md) |
 | Ep #26 | The Sentient Kelp Collective & The Inverted Buoy | Bioluminescent Kelp Swarm & Rip Current | **FLAMINGO_ONLY** | [bw_ep_0026](baywatch/bw_ep_0026.md) |
 | Ep #25 | Lifeguard Secret Santa Gone Horizontally Wrong | Floating Mystery Crate & Fog Bank | **SAVED** | [bw_ep_0025](baywatch/bw_ep_0025.md) |
