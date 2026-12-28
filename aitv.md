@@ -4,6 +4,7 @@ Rotating local models play repertory manager **Marty Shlubman**, dodging unhinge
 
 | Day | Headline | Marty Model | Avg Rating | Full Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Day #11 | Day #11: 'Yule-Log Yeomanry' premieres on AITV (network avg 6.53/10) | `google/gemma-4-31b` | **6.53/10** | [aitv_day_0011](aitv/aitv_day_0011.md) |
 | Day #10 | Day #10: 'Kringle's Corrupted Code' premieres on AITV (network avg 6.87/10) | `google_gemma-4-26b-a4b-it` | **6.87/10** | [aitv_day_0010](aitv/aitv_day_0010.md) |
 | Day #9 | Day #9: TECHNICAL DIFFICULTIES — Reruns air under Marty (mistralai/ministral-3-8b) | `mistralai/ministral-3-8b` | **5.22/10** | [aitv_day_0009](aitv/aitv_day_0009.md) |
 | Day #8 | Day #8: TECHNICAL DIFFICULTIES — Reruns air under Marty (microsoft/phi-4-mini-reasoning) | `microsoft/phi-4-mini-reasoning` | **6.75/10** | [aitv_day_0008](aitv/aitv_day_0008.md) |

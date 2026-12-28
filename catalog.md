@@ -5,12 +5,12 @@ Every public show, episode transcript, character journal, and broadcast archive 
 | Show / Archive | Contents | Markdown | HTML |
 | :--- | :--- | :--- | :--- |
 | **Art Carnage** | 37 episodes + 76 raw SVGs | [`art-carnage.md`](art-carnage.md) | [Open](art-carnage/index.html) |
-| **AITV (Meta-TV Network)** | 10 broadcast days | [`aitv.md`](aitv.md) | [Open](aitv/index.html) |
+| **AITV (Meta-TV Network)** | 11 broadcast days | [`aitv.md`](aitv.md) | [Open](aitv/index.html) |
 | **Three Characters in Search of an Exit** | 9 nights | [`three-characters.md`](three-characters.md) | [Open](three-characters/index.html) |
 | **Telephone To Infinity** | 39 episodes (hop-by-hop diffs) | [`tti.md`](tti.md) | [Open](tti/index.html) |
-| **Basic Meditation Training** | 37 episodes | [`bmt.md`](bmt.md) | [Open](bmt/index.html) |
-| **Just Charades** | 58 rounds | [`just-charades.md`](just-charades.md) | [Open](just-charades/index.html) |
-| **Baywatch** | 26 episodes | [`baywatch.md`](baywatch.md) | [Open](baywatch/index.html) |
+| **Basic Meditation Training** | 38 episodes | [`bmt.md`](bmt.md) | [Open](bmt/index.html) |
+| **Just Charades** | 59 rounds | [`just-charades.md`](just-charades.md) | [Open](just-charades/index.html) |
+| **Baywatch** | 27 episodes | [`baywatch.md`](baywatch.md) | [Open](baywatch/index.html) |
 | **Debate Yourself** | 32 debates | [`debate-yourself.md`](debate-yourself.md) | [Open](debate-yourself/index.html) |
 | **Canopus Shopping Network** | 3 live auctions | [`csn.md`](csn.md) | [Open](csn/index.html) |
 | **Robofight** | 27 matches | [`robofight.md`](robofight.md) | [Open](robofight/index.html) |
