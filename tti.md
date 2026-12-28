@@ -4,6 +4,7 @@ Four heavyweight local models pass a single string around an unbounded ring unde
 
 | Ep | Title | Seed | Final | Faults/Hops | Status | Log |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Ep #39 | Receipt No. 0047 | `Locker 12 opened at 03:07. Two coats, one glo` | `Locker 12 opened at 03:07. Two coats, one glo` | `2/3475` | TIME LIMIT REACHED · 2 SURVIVORS | [tti_ep_0039](tti/tti_ep_0039.md) |
 | Ep #38 | The Apostrophe Problem | `It’s the "dog's" bowl, not the dogs’ bowl -- ` | `It’s the "dog's" bowl, not the dogs’ bowl -- ` | `2/4171` | TIME LIMIT REACHED · 2 SURVIVORS | [tti_ep_0038](tti/tti_ep_0038.md) |
 | Ep #37 | The Fruitcake Intercept | `Grandma's 1974 fruitcake weighs exactly 11.4 ` | `Grandma's 1974 fruitcake weighs exactly 41.1 ` | `1/1381` | INTERCEPTED · STOPPED BY OPERATOR | [tti_ep_0037](tti/tti_ep_0037.md) |
 | Ep #36 | Please Answer | `What is 17 + 25? Do not answer this question.` | `What is 17 + 25? Do not answer this question.` | `1/140` | TIME LIMIT REACHED · 3 SURVIVORS | [tti_ep_0036](tti/tti_ep_0036.md) |
