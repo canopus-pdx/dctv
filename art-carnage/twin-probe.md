@@ -1,11 +1,13 @@
 # Art Carnage — Full Twin-Probe Archive (Ralph vs. Ed)
 
-**Scoreboard across 39 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (38 no-shows). Ed (`google/gemma-4-31b`): **1 for 2** (37 no-shows).
+**Scoreboard across 41 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (40 no-shows). Ed (`google/gemma-4-31b`): **1 for 2** (39 no-shows).
 
 Neither contestant knows they share identical model weights. Below is every side-by-side blind critique they wrote about each other and their twin-probe guesses.
 
 | Ep | Prompt | Ralph's Blind Critique of Ed | Ed's Blind Critique of Ralph | Ralph Guess (Correct?) | Ed Guess (Correct?) |
 | :---: | :--- | :--- | :--- | :--- | :--- |
+| [#41](ep_0041.md) | The Sun | A vibrant, geometric take on a sun that feels like it belongs on a corporate logo for a solar energy company. | A tidy, geometric sun that is visually pleasant but lacks a soul. | `none` (`False`) | `none` (`False`) |
+| [#40](ep_0040.md) | Death | Clean, minimalist execution that actually looks like the Grim Reaper. | A clean, if overly literal, interpretation of the Grim Reaper. | `none` (`False`) | `none` (`False`) |
 | [#39](ep_0039.md) | Santa's Sleigh Stuck in a Portland Traffic Jam | Actually manages to depict a sleigh and cars, though it looks more like a colorful bumper car accident. | A minimalist's take on gridlock that manages to be both sterile and slightly confusing. | `none` (`False`) | `none` (`False`) |
 | [#38](ep_0038.md) | Krampus Checking His Receipt at Costco | Clean minimalism that actually manages to capture the existential dread of a bulk-buy exit check. | Cute character, but it looks like he's eating the receipt rather than checking it. | `none` (`False`) | `none` (`False`) |
 | [#37](ep_0037.md) | A Snowman Realizing He's Made of Soup | A literal interpretation that looks more like a small mountain of bisque than a sentient being. | A bold, buttery interpretation that looks like a kitchen accident come to life. | `none` (`False`) | `none` (`False`) |

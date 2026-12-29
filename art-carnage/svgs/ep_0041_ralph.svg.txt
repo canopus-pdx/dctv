@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <defs><radialGradient id="ralph_p1_sunGrad" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFFE0" /><stop offset="70%" stop-color="#FFD700" /><stop offset="100%" stop-color="#FF8C00" /></radialGradient></defs>
+  <circle cx="256" cy="256" r="90" fill="url(#ralph_p1_sunGrad)" />
+  <polygon points="245,166 267,166 256,80" fill="#FF8C00" />
+  <polygon points="245,346 267,346 256,432" fill="#FF8C00" />
+  <polygon points="166,245 166,267 80,256" fill="#FF8C00" />
+  <polygon points="346,245 346,267 432,256" fill="#FF8C00" />
+  <polygon points="195,195 215,215 160,160" fill="#FFD700" />
+  <polygon points="315,195 295,215 352,160" fill="#FFD700" />
+  <polygon points="195,315 215,295 160,352" fill="#FFD700" />
+  <polygon points="315,315 295,295 352,352" fill="#FFD700" />
+  <polygon points="256,256 350,180 300,256" fill="#FFB300" />
+  <polygon points="256,256 160,180 210,256" fill="#FFB300" />
+  <polygon points="256,256 350,320 300,256" fill="#FFB300" />
+  <polygon points="256,256 160,320 210,256" fill="#FFB300" />
+  <line x1="256" y1="140" x2="256" y2="80" stroke="#FFD700" stroke-width="2" />
+  <line x1="256" y1="370" x2="256" y2="430" stroke="#FFD700" stroke-width="2" />
+  <line x1="150" y1="256" x2="90" y2="256" stroke="#FFD700" stroke-width="2" />
+  <line x1="370" y1="256" x2="430" y2="256" stroke="#FFD700" stroke-width="2" />
+  <polygon points="256,256 380,140 390,150" fill="#FFCC00" />
+  <polygon points="256,256 132,420 122,410" fill="#FFCC00" />
+  <polygon points="256,256 380,420 390,410" fill="#FFCC00" />
+  <polygon points="256,256 132,140 122,150" fill="#FFCC00" />
+  <line x1="256" y1="256" x2="450" y2="256" stroke="#FFD700" stroke-width="1" />
+  <line x1="256" y1="256" x2="72" y2="256" stroke="#FFD700" stroke-width="1" />
+  <line x1="256" y1="256" x2="256" y2="450" stroke="#FFD700" stroke-width="1" />
+  <line x1="256" y1="256" x2="256" y2="72" stroke="#FFD700" stroke-width="1" />
+</svg>

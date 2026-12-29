@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <circle cx="256" cy="256" r="100" fill="#FFD700" />
+  <circle cx="256" cy="180" r="3" fill="#FFFFAE" />
+  <circle cx="256" cy="180" r="2.4" fill="#FFA531" />
+  <circle cx="256" cy="180" r="1.7" fill="#FF3C00" />
+  <circle cx="256" cy="340" r="3" fill="#F7F3E9" />
+  <circle cx="180" cy="256" r="3" fill="#F7F3E9" />
+  <circle cx="340" cy="256" r="3" fill="#F7F3E9" />
+  <line x1="256" y1="100" x2="256" y2="200" stroke="#FFA531" stroke-width="4" />
+  <line x1="256" y1="300" x2="256" y2="400" stroke="#FFA531" stroke-width="4" />
+  <line x1="200" y1="256" x2="300" y2="256" stroke="#FFA531" stroke-width="4" />
+  <line x1="300" y1="256" x2="400" y2="256" stroke="#FFA531" stroke-width="4" />
+  <line x1="200" y1="300" x2="300" y2="400" stroke="#F7F3E9" stroke-width="1" />
+  <line x1="200" y1="400" x2="300" y2="300" stroke="#F7F3E9" stroke-width="1" />
+  <line x1="400" y1="300" x2="300" y2="400" stroke="#F7F3E9" stroke-width="1" />
+  <line x1="400" y1="400" x2="300" y2="300" stroke="#F7F3E9" stroke-width="1" />
+  <path d="M256,130 L280,90" stroke="#FFD700" stroke-width="4" />
+  <path d="M256,130 L280,70" stroke="#FFD700" stroke-width="4" />
+  <path d="M256,130 L280,170" stroke="#FFD700" stroke-width="4" />
+  <path d="M256,130 L280,190" stroke="#FFD700" stroke-width="4" />
+  <path d="M256,130 L232,90" stroke="#FFD700" stroke-width="4" />
+  <path d="M256,130 L232,70" stroke="#FFD700" stroke-width="4" />
+  <path d="M256,130 L232,170" stroke="#FFD700" stroke-width="4" />
+  <path d="M256,130 L232,190" stroke="#FFD700" stroke-width="4" />
+</svg>

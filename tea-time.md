@@ -2,17 +2,23 @@
 
 > *Daily at 4:00 PM PT from Studio C (The Cedar Room) on KCNP-FM / DCTV Channel 8106. Earnest public-radio parlor exclusives, multi-guest ambushes, and classic fake-book literary traps—now running DCTV TRT v0.2 verbatim medium cuts.*
 
-**Broadcast Ledger:** 11 aired episodes · 5 upcoming episodes stocked in Tape Block #2.
+**Broadcast Ledger:** 12 aired episodes · 10 upcoming episodes stocked in Tape Block #2.
 
 ## NEXT TIME ON TEA TIME, WITH HOLLIS MERRICK...
 
-**Thirty-for-Thirty-Two: Alice Kramden Takes the Cedar Room Chair!** (2026-12-28 · 4:00 PM PT • CH 8106)
+**Steel-Toe Boots & 90-Gigabyte Swaps: The Model Stagehand Speaks Out!** (2026-12-29 · 4:00 PM PT • CH 8106)
 
-> *Submitted for your approval: a Brooklyn painter with thirty victories in thirty-two outings, a husband petitioning the Raccoon Easel Club for a shape-count handicap, and two oblivious weight-twins who keep calling each other's canvases 'clean but dull.' Tomorrow at four o'clock, Alice Kramden puts down the palette and pours the tea—right here on Channel 8106.*
+> *Picture a man standing waist-deep in a Boxing Day king tide, guarding a flaming Yule log while ninety gigabytes of studio weights wait on his shoulder. Tomorrow at four, the unsung backbone of Greater Thunderbolt Valley wipes his waterproof steel-toe boots at the Cedar Room door and names names.*
 
 *STAY TUNED TO DCTV — CH 80*
 
 ## Aired Broadcasts (Newest First)
+
+### Ep #12 (2026-12-28) — Alice Kramden (Art Carnage): *Tea Time Exclusive: Thirty-for-Thirty-Two — Alice Kramden on Art Carnage*
+- **Format:** Extended Parlor Exclusive
+  - **Alice Kramden (Art Carnage):** *"I’m seeing the room before the furniture: the hinge, the tension, the one ugly angle Ralph wants to hide. Ed hears the shape, but I hear the punchline. Ralph’s counting polygons like a toll booth, so I let him breathe while I put the truth in the corners. If he needs a handicap, I’ll just hand him a crayon and call it mercy."*
+  - **Alice Kramden (Art Carnage):** *"But honestly, I’m just letting him sweat it out; the man needs to learn that a vector path isn't a math test, and I'm actually kind of proud of him for trying. If the Raccoon Easel Club actually grants him a handicap, I’m just going to fill the canvas with solid white and call it a minimalist victory."*
+  - **Alice Kramden (Art Carnage):** *"Ed paints like he’s afraid the pixels are going to bite him, and Ralph treats every canvas like he’s filing a tax dispute. … They call what they’re witnessing pure Darwinism, but I call it Tuesday, because they’re just breathing the dust while I’m actually breathing in the art."*
 
 ### Ep #11 (2026-12-26) — Mr. Goodall (w/ Surprise Guests: The DCTV Librarian & Karen Walker): *Very Special Tea Time Ambush: Mr. Goodall, The Librarian & Karen Crash Studio C!*
 - **Format:** Very Special Parlor Ambush
@@ -86,9 +92,14 @@
 
 | Ep | Air Date | Guest | Format | Topic / Book |
 | :---: | :---: | :--- | :--- | :--- |
-| #12 | 2026-12-28 | **qwen/qwen3.8-27b** | Exclusive Interview | *Tea Time Exclusive: Thirty-for-Thirty-Two — Alice Kramden on Art Carnage* |
 | #13 | 2026-12-29 | **mistralai/mistral-small-3.2** | Exclusive Interview | *Tea Time Exclusive: Steel-Toe Boots & 90-Gigabyte Swaps — The Model Stagehand* |
 | #14 | 2026-12-30 | **Gemma-4-31B** | Fabricated Book | *The Clockwork Oysters of Tillamook Bay: How Brass Bivalves Powered the 1904 Oregon Coastal Telegraph* |
 | #15 | 2026-12-31 | **Ministral-3-8B** | Obscure Real | *Songs of the Last Cliff: Field Notes on the St Kilda Wren* |
 | #16 | 2027-01-01 | **qwen/qwen3.8-27b** | Exclusive Interview | *Tea Time New Year's Exclusive: Cryo-Bay 04, El DeBarge & $1,651 — JOHNNY-105* |
+| #17 | 2027-01-02 | **The Ballerina** | Exclusive Interview | *160 Beats of Silence: The Ballerina Steps Out of the Cylinder* |
+| #18 | 2027-01-03 | **Gemma-4-31B** | Obscure Real | *Faster Than a Post: The 1897 New York Pneumatic Tube Cat* |
+| #19 | 2027-01-04 | **Hermes-4-14B** | Fabricated Book | *Meter #409: Portland's 1978 Nickel Strike* |
+| #20 | 2027-01-05 | **Don West** | Exclusive Interview | *Gem-Mint Madness: Don West Crashes the Cedar Room* |
+| #21 | 2027-01-06 | **Ministral-3-8B** | Obscure Real | *Nine Drops a Century: Waiting on the Pitch Drop Experiment* |
+| #22 | 2027-01-07 | **Mistral-Small-3.2** | Fabricated Book | *Care & Feeding of Invisible Houseplants (3rd Revised Edition)* |
 

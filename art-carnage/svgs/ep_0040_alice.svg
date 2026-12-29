@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <defs><radialGradient id="alice_p1_halo" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#8C1D2C" stop-opacity="0.26" /><stop offset="55%" stop-color="#8C1D2C" stop-opacity="0.09" /><stop offset="100%" stop-color="#8C1D2C" stop-opacity="0" /></radialGradient></defs>
+  <defs><linearGradient id="alice_p2_skyg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9c3b4" /><stop offset="0.7" stop-color="#F7F3E9" stop-opacity="0" /></linearGradient><radialGradient id="alice_p2_vig" cx="0.5" cy="0.42" r="0.75"><stop offset="0.55" stop-color="#1a1208" stop-opacity="0" /><stop offset="1" stop-color="#1a1208" stop-opacity="0.55" /></radialGradient></defs>
+  <circle cx="352" cy="268" r="150" fill="url(#alice_p1_halo)" />
+  <circle cx="352" cy="268" r="56" fill="#8C1D2C" />
+  <path d="M0 336 L58 320 L126 330 L198 308 L266 320 L338 298 L410 312 L468 302 L512 310 L512 372 L0 372 Z" fill="#5A524B" />
+  <path d="M0 392 C 88 366, 176 388, 266 374 C 356 360, 438 384, 512 366 L512 440 L0 440 Z" fill="#2E2724" />
+  <path d="M0 418 C 96 396, 190 414, 280 400 C 372 386, 448 408, 512 394 L512 512 L0 512 Z" fill="#17130F" />
+  <line x1="0" y1="372" x2="512" y2="372" stroke="#8C1D2C" stroke-width="1" opacity="0.3" />
+  <rect x="0" y="0" width="512" height="360" fill="url(#alice_p2_skyg)" opacity="0.55" />
+  <rect x="0" y="0" width="512" height="512" fill="url(#alice_p2_vig)" opacity="0.7" />
+  <polyline points="0,378 90,372 200,376 320,370 430,374 512,368" fill="none" stroke="#7a6f63" stroke-width="2" opacity="0.45" />
+</svg>

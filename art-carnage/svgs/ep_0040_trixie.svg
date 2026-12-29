@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <circle cx="256" cy="170" r="80" fill="#4F4E4D" />
+  <path d="M256,170 L340,280" stroke="#4F4E4D" stroke-width="15" fill="none" />
+  <path d="M256,170 L172,280" stroke="#4F4E4D" stroke-width="15" fill="none" />
+  <path d="M256,170 L340,380" stroke="#4F4E4D" stroke-width="15" fill="none" />
+  <path d="M256,170 L172,380" stroke="#4F4E4D" stroke-width="15" fill="none" />
+  <path d="M340,280 L172,280" stroke="#4F4E4D" stroke-width="50" fill="none" />
+  <path d="M172,380 L340,380" stroke="#4F4E4D" stroke-width="50" fill="none" />
+  <path d="M200,300 L250,250 L300,300" stroke="#222" fill="none" />
+  <path d="M250,300 L275,150" stroke="#222" fill="none" />
+  <path d="M300,300 L250,250" stroke="#222" fill="none" />
+  <path d="M150,300 L200,250" stroke="#222" fill="none" />
+  <path d="M250,340 L275,190" stroke="#222" fill="none" />
+  <path d="M150,340 L200,290" stroke="#222" fill="none" />
+  <path d="M300,340 L250,290" stroke="#222" fill="none" />
+  <path d="M250,340 L178,340" stroke="#222" fill="none" />
+  <path d="M178,340 L200,360" stroke="#222" fill="none" />
+  <path d="M350,340 L278,340" stroke="#222" fill="none" />
+  <path d="M350,340 L328,360" stroke="#222" fill="none" />
+  <path d="M180,360 L250,400" stroke="#222" fill="none" />
+  <path d="M330,360 L250,400" stroke="#222" fill="none" />
+  <path d="M350,410 L278,410" stroke="#222" fill="none" />
+  <path d="M350,410 L278, 390" stroke="#222" fill="none" />
+</svg>

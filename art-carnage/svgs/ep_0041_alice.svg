@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <defs><linearGradient id="alice_p1_sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1226" /><stop offset="0.55" stop-color="#2A3B63" /><stop offset="0.88" stop-color="#E8A62B" /><stop offset="1" stop-color="#F2C25A" /></linearGradient></defs>
+  <rect x="0" y="0" width="512" height="512" fill="#F7F3E9" />
+  <rect x="0" y="0" width="512" height="372" fill="url(#alice_p1_sky)" />
+  <circle cx="214" cy="268" r="152" fill="#D6431E" />
+  <circle cx="214" cy="268" r="224" fill="none" stroke="#E9A227" stroke-width="1" opacity="0.35" />
+  <circle cx="214" cy="268" r="186" fill="none" stroke="#E9A227" stroke-width="2" opacity="0.8" />
+  <circle cx="166" cy="226" r="152" fill="#101A33" />
+  <line x1="0" y1="330" x2="512" y2="330" stroke="#E9A227" stroke-width="1" opacity="0.45" />
+  <line x1="0" y1="348" x2="512" y2="348" stroke="#E9A227" stroke-width="1" opacity="0.3" />
+  <line x1="0" y1="362" x2="512" y2="362" stroke="#101A33" stroke-width="1" opacity="0.5" />
+  <rect x="0" y="366" width="512" height="6" fill="#E9A227" />
+  <rect x="0" y="372" width="512" height="140" fill="#14161A" />
+  <polyline points="0,372 0,344 34,344 34,326 62,326 62,352 96,352 96,318 128,318 128,360 160,360 160,338 196,338 196,372 232,372 232,346 268,346 268,320 300,320 300,356 336,356 336,330 372,330 372,364 408,364 408,336 442,336 442,358 478,358 478,342 512,342 512,372" fill="#14161A" />
+  <rect x="110" y="298" width="10" height="24" fill="#14161A" />
+  <rect x="286" y="302" width="9" height="20" fill="#14161A" />
+  <line x1="0" y1="330" x2="512" y2="330" stroke="#E9A227" stroke-width="1" opacity="0.45" />
+  <line x1="0" y1="344" x2="512" y2="344" stroke="#D6431E" stroke-width="1" opacity="0.3" />
+  <rect x="40" y="346" width="5" height="7" fill="#E9A227" />
+  <rect x="108" y="332" width="5" height="7" fill="#E9A227" />
+  <rect x="172" y="352" width="5" height="7" fill="#E9A227" />
+  <rect x="278" y="336" width="5" height="7" fill="#E9A227" />
+  <rect x="348" y="346" width="5" height="7" fill="#D6431E" />
+  <rect x="420" y="346" width="5" height="7" fill="#E9A227" />
+  <line x1="30" y1="325" x2="60" y2="325" stroke="#E9A227" stroke-width="1" opacity="0.6" />
+  <line x1="265" y1="322" x2="300" y2="322" stroke="#E9A227" stroke-width="1" opacity="0.6" />
+  <path d="M300 118 A152 152 0 0 1 300 352" stroke="#E9A227" stroke-width="1.5" fill="none" opacity="0.65" />
+  <line x1="28" y1="252" x2="362" y2="252" stroke="#F7F3E9" stroke-width="0.8" opacity="0.22" />
+</svg>

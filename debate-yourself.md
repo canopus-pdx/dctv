@@ -4,6 +4,7 @@ One model argues both sides of a proposition, then judges itself blind before th
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Kazakhstan Potassium vs. All Other Countries' Inferior Potassium | `google/gemma-4-31b` | **ALL POTASSIUM EQUAL** | `2026-12-28` | [debate_yourself_20261228_221505](debate-yourself/debate_yourself_20261228_221505.md) |
 | Should 'Respect' Officially Be Spelled 'Restecp'? | `qwen_qwen3-4b-instruct-2507` | **SPLIT DECISION** | `2026-12-28` | [debate_yourself_20261228_124505](debate-yourself/debate_yourself_20261228_124505.md) |
 | Is Die Hard a Christmas Movie? | `qwen/qwen3.8-27b` | **NOT A CHRISTMAS MOVIE** | `2026-12-27` | [debate_yourself_20261227_221505](debate-yourself/debate_yourself_20261227_221505.md) |
 | Should Santa Upgrade from Reindeer to Autonomous Delivery Drones? | `google/gemma-4-31b` | **MODERNIZE THE SLEIGH** | `2026-12-27` | [debate_yourself_20261227_124505](debate-yourself/debate_yourself_20261227_124505.md) |

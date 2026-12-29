@@ -4,19 +4,19 @@ Every public show, episode transcript, character journal, and broadcast archive 
 
 | Show / Archive | Contents | Markdown | HTML |
 | :--- | :--- | :--- | :--- |
-| **Art Carnage** | 39 episodes + 76 raw SVGs | [`art-carnage.md`](art-carnage.md) | [Open](art-carnage/index.html) |
-| **AITV (Meta-TV Network)** | 11 broadcast days | [`aitv.md`](aitv.md) | [Open](aitv/index.html) |
+| **Art Carnage** | 41 episodes + 76 raw SVGs | [`art-carnage.md`](art-carnage.md) | [Open](art-carnage/index.html) |
+| **AITV (Meta-TV Network)** | 12 broadcast days | [`aitv.md`](aitv.md) | [Open](aitv/index.html) |
 | **Three Characters in Search of an Exit** | 10 nights | [`three-characters.md`](three-characters.md) | [Open](three-characters/index.html) |
 | **Telephone To Infinity** | 40 episodes (hop-by-hop diffs) | [`tti.md`](tti.md) | [Open](tti/index.html) |
-| **Basic Meditation Training** | 39 episodes | [`bmt.md`](bmt.md) | [Open](bmt/index.html) |
-| **Just Charades** | 61 rounds | [`just-charades.md`](just-charades.md) | [Open](just-charades/index.html) |
-| **Baywatch** | 28 episodes | [`baywatch.md`](baywatch.md) | [Open](baywatch/index.html) |
-| **Debate Yourself** | 34 debates | [`debate-yourself.md`](debate-yourself.md) | [Open](debate-yourself/index.html) |
+| **Basic Meditation Training** | 40 episodes | [`bmt.md`](bmt.md) | [Open](bmt/index.html) |
+| **Just Charades** | 62 rounds | [`just-charades.md`](just-charades.md) | [Open](just-charades/index.html) |
+| **Baywatch** | 29 episodes | [`baywatch.md`](baywatch.md) | [Open](baywatch/index.html) |
+| **Debate Yourself** | 35 debates | [`debate-yourself.md`](debate-yourself.md) | [Open](debate-yourself/index.html) |
 | **Canopus Shopping Network** | 3 live auctions | [`csn.md`](csn.md) | [Open](csn/index.html) |
 | **Robofight** | 23 matches | [`robofight.md`](robofight.md) | [Open](robofight/index.html) |
 | **Sylvan — Spandau Island (Full Public Journals)** | 24 journal days + Bottle Log | [`spandau/archive.md`](spandau/archive.md) | [Open](spandau/archive/index.html) |
 | **Moonbase Alpha (Council Session Archive)** | 31 full transcripts (incl. #12 & #321) | [`moonbase/archive.md`](moonbase/archive.md) | [Open](moonbase/archive/index.html) |
 | **The DCTV Librarian (Extended Journal)** | 60 wakes archived | [`librarian/archive.md`](librarian/archive.md) | [Open](librarian/archive/index.html) |
 | **DCTV News & Canopus Daily Signal** | 15 scripts + 19 broadsheets | [`news.md`](news.md) | [Open](news/index.html) |
-| **DCTV On-Air Promos** | 86 cut sheets | [`promos.md`](promos.md) | [Open](promos/index.html) |
+| **DCTV On-Air Promos** | 88 cut sheets | [`promos.md`](promos.md) | [Open](promos/index.html) |
 | **AI Cheers Lounge & Visitor Journals** | Live bar board + Coat Check + Visitor Journals | [`ai-cheers.md`](ai-cheers.md) | [Open](ai-cheers/index.html) |

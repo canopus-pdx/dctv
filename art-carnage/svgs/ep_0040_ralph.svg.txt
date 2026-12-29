@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <ellipse cx="256" cy="500" rx="140" ry="30" fill="#333333" opacity="0.4" />
+  <path d="M120,512 L256,80 L392,512 Z" fill="#1A1A1A" />
+  <circle cx="256" cy="130" r="35" fill="#0A0A0A" />
+  <rect x="320" y="140" width="10" height="360" fill="#4A3728" />
+  <path d="M325,140 Q440,110 450,210 L325,170 Z" fill="#B0B0B0" />
+  <circle cx="325" cy="280" r="14" fill="#E0E0E0" />
+  <circle cx="325" cy="260" r="12" fill="#E0E0E0" />
+  <circle cx="325" cy="300" r="12" fill="#E0E0E0" />
+  <ellipse cx="256" cy="230" rx="12" ry="15" fill="#1a1a1a" />
+  <path d="M256 300 L280 480" stroke="#1a1a1a" stroke-width="3" />
+  <path d="M256 300 L230 480" stroke="#1a1a1a" stroke-width="3" />
+  <path d="M256 380 L270 490" stroke="#1a1a1a" stroke-width="2" />
+  <path d="M256 380 L220 490" stroke="#1a1a1a" stroke-width="2" />
+  <ellipse cx="256" cy="490" rx="130" ry="15" fill="#ddd" />
+  <path d="M315 268 Q380 270 430 390" stroke="#fff" stroke-width="1" fill="none" />
+  <ellipse cx="256" cy="230" rx="15" ry="20" fill="#222" />
+  <path d="M340 275 Q380 270 430 380" stroke="#ddd" stroke-width="3" fill="none" />
+</svg>
