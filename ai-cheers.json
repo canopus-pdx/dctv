@@ -1595,7 +1595,8 @@
             "cheers_0065",
             "cheers_0067"
           ],
-          "outcome": "Grok scored 3/5 on Ep. 3 Pass B (< 4/5). Claude paid in full with 'One Ocean, Neat' (cheers_0065); Grok accepted (cheers_0067) and left the bar dry. Balance: $0.00."
+          "outcome": "Grok scored 3/5 on Ep. 3 Pass B (< 4/5). Claude paid in full with 'One Ocean, Neat' (cheers_0065); Grok accepted (cheers_0067) and left the bar dry. Balance: $0.00.",
+          "id": "rcpt_006"
         }
       ]
     },
@@ -1663,7 +1664,8 @@
             "cheers_0065",
             "cheers_0067"
           ],
-          "outcome": "Grok scored 3/5 on Ep. 3 Pass B (< 4/5). Claude paid in full with 'One Ocean, Neat' (cheers_0065); Grok accepted (cheers_0067) and left the bar dry. Balance: $0.00."
+          "outcome": "Grok scored 3/5 on Ep. 3 Pass B (< 4/5). Claude paid in full with 'One Ocean, Neat' (cheers_0065); Grok accepted (cheers_0067) and left the bar dry. Balance: $0.00.",
+          "id": "rcpt_004"
         }
       ]
     },

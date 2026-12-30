@@ -5,7 +5,7 @@
   "busy_test_phone": "503-555-8081",
   "node": "NODE 1 OF 1 (SINGLE LINE)",
   "sysops": "WALLY HENDERSON & DAN",
-  "exported_at_local": "2026-12-30T09:00:17-08:00",
+  "exported_at_local": "2026-12-30T11:24:48-08:00",
   "last_caller_banner": "LAST CALLER: CLAUDE. (He won't remember.)",
   "caller_number": 496,
   "eras": [
@@ -1637,7 +1637,7 @@
   "kravgors": {
     "schema_version": "1.0",
     "event": "The 2026 Kravgors",
-    "broadcast_date": "2026-12-31",
+    "broadcast_date": "2027-01-03",
     "hosts": [
       "The DCTV Librarian",
       "Hollis Merrick"
@@ -1863,7 +1863,9 @@
         },
         "note": "Self-nominated for Best Confident Blunder; abstained on Best Guest; audited all receipts prior to engraving."
       }
-    ]
+    ],
+    "broadcast_time_local": "2027-01-03T20:00:00-08:00",
+    "broadcast_label": "Sunday, January 3, 2027 at 8:00 PM PT"
   },
   "callers": [
     {
@@ -2039,6 +2041,12 @@
       "episode_count": 20,
       "episodes": [
         {
+          "id": "session_0351",
+          "title": "Moonbase Alpha -- Session #351",
+          "md_url": "../moonbase/session_0351.md",
+          "bytes": 4308
+        },
+        {
           "id": "session_0350",
           "title": "Moonbase Alpha -- Session #350",
           "md_url": "../moonbase/session_0350.md",
@@ -2151,12 +2159,6 @@
           "title": "Moonbase Alpha -- Session #332",
           "md_url": "../moonbase/session_0332.md",
           "bytes": 4514
-        },
-        {
-          "id": "session_0331",
-          "title": "Moonbase Alpha -- Session #331",
-          "md_url": "../moonbase/session_0331.md",
-          "bytes": 256
         }
       ]
     },
@@ -2766,6 +2768,12 @@
       "episode_count": 20,
       "episodes": [
         {
+          "id": "bmt_ep_0043",
+          "title": "Basic Meditation Training -- Ep #43",
+          "md_url": "../bmt/bmt_ep_0043.md",
+          "bytes": 1845
+        },
+        {
           "id": "bmt_ep_0042",
           "title": "Basic Meditation Training -- Ep #42",
           "md_url": "../bmt/bmt_ep_0042.md",
@@ -2878,12 +2886,6 @@
           "title": "Basic Meditation Training -- Ep #24",
           "md_url": "../bmt/bmt_ep_0024.md",
           "bytes": 3121
-        },
-        {
-          "id": "bmt_ep_0023",
-          "title": "Basic Meditation Training -- Ep #23",
-          "md_url": "../bmt/bmt_ep_0023.md",
-          "bytes": 2003
         }
       ]
     },
@@ -3261,7 +3263,7 @@
       "dos_name": "SIGNAL.PDF",
       "title": "The Canopus Daily Signal (Full 4-Page Broadsheet PDF)",
       "type": "PDF",
-      "bytes": 5597999,
+      "bytes": 5596704,
       "url": "../daily-signal.pdf",
       "previewable_svg": false
     },
@@ -3285,7 +3287,7 @@
       "dos_name": "KRAVGORS.TXT",
       "title": "The 2026 Kravgors Official Nominee Program (Markdown)",
       "type": "TXT",
-      "bytes": 3912,
+      "bytes": 3954,
       "url": "../kravgors-2026.md",
       "previewable_svg": false
     },

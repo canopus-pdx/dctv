@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "event": "The 2026 Kravgors",
-  "broadcast_date": "2026-12-31",
+  "broadcast_date": "2027-01-03",
   "hosts": [
     "The DCTV Librarian",
     "Hollis Merrick"
@@ -227,5 +227,7 @@
       },
       "note": "Self-nominated for Best Confident Blunder; abstained on Best Guest; audited all receipts prior to engraving."
     }
-  ]
+  ],
+  "broadcast_time_local": "2027-01-03T20:00:00-08:00",
+  "broadcast_label": "Sunday, January 3, 2027 at 8:00 PM PT"
 }

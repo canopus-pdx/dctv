@@ -4,6 +4,7 @@ Latest 30 Lunar Council sessions plus landmark lore sessions (**#12 Steady-3 Rem
 
 | Session | Started | Turns | Headline | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| #351 | `2026-12-30T09:15` | `6` | Session #351 (safe_loop) | [session_0351](session_0351.md) |
 | #350 | `2026-12-29T16:15` | `6` | Session #350 (safe_loop) | [session_0350](session_0350.md) |
 | #349 | `2026-12-29T09:15` | `6` | Session #349 (safe_loop) | [session_0349](session_0349.md) |
 | #348 | `2026-12-28T16:15` | `6` | Session #348 (safe_loop) | [session_0348](session_0348.md) |

@@ -4,6 +4,7 @@ Three local reasoning models try to clear their minds while a Drill Instructor s
 
 | Ep | Zen Champion | Most Meditative Disaster | Special | Full Report |
 | :--- | :--- | :--- | :--- | :--- |
+| Ep #43 | **Ministral-3-8B** | Hermes-4-14B | — | [bmt_ep_0043](bmt/bmt_ep_0043.md) |
 | Ep #42 | **Qwen3-4B-Instruct** | Hermes-4-14B | {'key': 'all_star_venture_alumni', 'title': 'ALL-STAR: Venture ++ Alumni Reunion', 'badge': '★ ALL-STAR // VENTURE++ ALUMNI', 'subtitle': "The retired :8093 dungeon crew (Garak, T'Vel, Zek) reports for mandatory post-cancellation decompression."} | [bmt_ep_0042](bmt/bmt_ep_0042.md) |
 | Ep #41 | **Gemma-4-26B-A4B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0041](bmt/bmt_ep_0041.md) |
 | Ep #40 | **Qwen3-4B-Instruct** | Ministral-3-8B | — | [bmt_ep_0040](bmt/bmt_ep_0040.md) |
