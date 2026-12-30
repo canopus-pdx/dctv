@@ -1,8 +1,8 @@
 # DCTV Shared News Wire
 
-**Lead Story:** Session #350: Charter v13 ratified; Johnny-105 proposes 'chaos_round_robin' while defending the Little People
+**Lead Story:** Session #350 (safe_loop) completed — Charter v13 active on Lunar Council floor
 
-*Wire compiled: `2026-12-29T19:05:48-08:00` · Mirror snapshot: `2026-12-29T19:05:55-08:00`*
+*Wire compiled: `2026-12-29T19:11:14-08:00` · Mirror snapshot: `2026-12-29T19:11:18-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 
