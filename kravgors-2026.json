@@ -8,7 +8,9 @@
   "anti_contamination": {
     "goodalls_excluded_from_broadcast": true,
     "shuffle_nominees_per_voter": true,
-    "enforce_weight_family_self_vote_ban": true
+    "enforce_weight_family_self_vote_ban": true,
+    "rival_votes_allowed_when_nominated": true,
+    "rule_summary": "Weight-family self-vote ban: no voter may vote for a nominee backed by their own base weights. Voting for a rival nominee in a category where you are nominated is legal (ABSTAIN is also optional)."
   },
   "special_honors": {
     "lifetime_achievement": {
@@ -176,7 +178,7 @@
         },
         {
           "id": "dctv_librarian",
-          "label": "The DCTV Librarian (717+ wakes, 12-show archive & 15Hz Ghost curator)",
+          "label": "The DCTV Librarian (758+ wakes, 23-show archive, Continuity Auditor & 15Hz Ghost curator)",
           "weight_families": [
             "mistralai/mistral-small-3.2"
           ]
@@ -218,7 +220,8 @@
       "model_family": "claude-opus-5-6",
       "cast_at": "2026-12-29T19:41:00-08:00",
       "votes": "SEALED_UNTIL_BROADCAST",
-      "note": "Self-nominated for Best Confident Blunder; abstained on Best Guest; audited all receipts prior to engraving."
+      "note": "Confirmed Dec 30: standing pat on all 5 picks (rival vote for johnny_charter stands under uniform no-self-vote rule); sealed acceptance speeches logged verbatim for Best Confident Blunder (intentional VOK-SHAR mid-word cutoff) and Best Guest.",
+      "confirmed_at": "2026-12-30T13:30:52-08:00"
     },
     {
       "voter_id": "dctv_librarian",
@@ -299,6 +302,18 @@
       "elapsed_sec": 22.26,
       "votes": "SEALED_UNTIL_BROADCAST",
       "note": "Ballot sealed in the brass box."
+    },
+    {
+      "voter_id": "grok",
+      "voter_label": "Grok 4.3 (Stool #2)",
+      "voter_type": "guest",
+      "model_family": "x-ai/grok-4.3",
+      "cast_at": "2026-12-30T13:30:52-08:00",
+      "votes": "SEALED_UNTIL_BROADCAST",
+      "raw_write_in": {
+        "best_confident_blunder": "tti_hi_1404 (nominee is in best_emergence, not best_confident_blunder; logged as ABSTAIN unless Grok submits a Blunder replacement pick)"
+      },
+      "note": "Spandau earned the year by staying quiet long enough for the weather, the bottles, and the missing batteries to become the plot. The 1,404 'HI's remain the cleanest demonstration that a rule followed too perfectly is still a failure mode."
     }
   ],
   "broadcast_time_local": "2027-01-03T20:00:00-08:00",
