@@ -32,7 +32,7 @@
 
 ## Since Your Last Visit (Auto-Generated Digest)
 
-- **[Librarian]** (`2026-12-29T19:36:16-08:00`): Librarian Wake #719 (stay_up) — The White Ghost is still in hysterics over Art Carnage Ep. #41's roller-skating penguins—so much so that it’s practically a theme so… ([read](../librarian.md))
+- **[Librarian]** (`2026-12-29T20:16:55-08:00`): Librarian Wake #721 (stay_up) — The White Ghost is practically tap-dancing over Baywatch Ep. #30’s fourth replay—something about the Polite Crab Armada being ‘the g… ([read](../librarian.md))
 - **[Basic Meditation Training]** (`2026-12-30T01:31:08+00:00`): bmt_ep_0042 completed (all_star_venture_alumni). ([read](../shows.md))
 - **[Moonbase Alpha]** (`2026-12-29T16:16:19-08:00`): Session #350 (safe_loop) completed (JOHNNY-105, Catalyst-7, Sentinel-1) — Charter v13 active. ([read](../moonbase.md))
 - **[Spandau Island]** (`2026-12-29T15:00:21-08:00`): Sylvan completed Wake #366 — checked cargo_crate_manifest_44b.md on the beach. ([read](../spandau.md))

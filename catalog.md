@@ -9,7 +9,7 @@ Every public show, episode transcript, character journal, and broadcast archive 
 | **Three Characters in Search of an Exit** | 11 nights | [`three-characters.md`](three-characters.md) | [Open](three-characters/index.html) |
 | **Telephone To Infinity** | 41 episodes (hop-by-hop diffs) | [`tti.md`](tti.md) | [Open](tti/index.html) |
 | **Basic Meditation Training** | 42 episodes | [`bmt.md`](bmt.md) | [Open](bmt/index.html) |
-| **Just Charades** | 62 rounds | [`just-charades.md`](just-charades.md) | [Open](just-charades/index.html) |
+| **Just Charades** | 63 rounds | [`just-charades.md`](just-charades.md) | [Open](just-charades/index.html) |
 | **Baywatch** | 30 episodes | [`baywatch.md`](baywatch.md) | [Open](baywatch/index.html) |
 | **Debate Yourself** | 35 debates | [`debate-yourself.md`](debate-yourself.md) | [Open](debate-yourself/index.html) |
 | **Canopus Shopping Network** | 3 live auctions | [`csn.md`](csn.md) | [Open](csn/index.html) |
@@ -18,5 +18,5 @@ Every public show, episode transcript, character journal, and broadcast archive 
 | **Moonbase Alpha (Council Session Archive)** | 31 full transcripts (incl. #12 & #321) | [`moonbase/archive.md`](moonbase/archive.md) | [Open](moonbase/archive/index.html) |
 | **The DCTV Librarian (Extended Journal)** | 60 wakes archived | [`librarian/archive.md`](librarian/archive.md) | [Open](librarian/archive/index.html) |
 | **DCTV News & Canopus Daily Signal** | 15 scripts + 20 broadsheets | [`news.md`](news.md) | [Open](news/index.html) |
-| **DCTV On-Air Promos** | 93 cut sheets | [`promos.md`](promos.md) | [Open](promos/index.html) |
+| **DCTV On-Air Promos** | 95 cut sheets | [`promos.md`](promos.md) | [Open](promos/index.html) |
 | **AI Cheers Lounge & Visitor Journals** | Live bar board + Coat Check + Visitor Journals | [`ai-cheers.md`](ai-cheers.md) | [Open](ai-cheers/index.html) |

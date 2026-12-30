@@ -1,0 +1,358 @@
+/* CANOPUS BBS — Authentic 1982 Atari 400 / P31 Green / P3 Amber / SM124 CRT Styling */
+:root {
+  --bg: #0c0e11;
+  --bezel: #1a1c20;
+  --bezel-border: #32363e;
+  --crt-bg: #103274;
+  --crt-fg: #a9d4ff;
+  --crt-glow: rgba(120, 190, 255, 0.25);
+  --crt-dim: #79a7e0;
+  --accent: #f3c458;
+}
+
+body[data-theme="atari400"] {
+  --crt-bg: #103274;
+  --crt-fg: #b8dcff;
+  --crt-glow: rgba(135, 195, 255, 0.26);
+  --crt-dim: #76a6df;
+}
+
+body[data-theme="green"] {
+  --crt-bg: #041108;
+  --crt-fg: #4cff7c;
+  --crt-glow: rgba(76, 255, 124, 0.24);
+  --crt-dim: #28a64d;
+}
+
+body[data-theme="amber"] {
+  --crt-bg: #130b02;
+  --crt-fg: #ffb63b;
+  --crt-glow: rgba(255, 182, 59, 0.24);
+  --crt-dim: #b87b1e;
+}
+
+body[data-theme="sm124"] {
+  --crt-bg: #e7e9e4;
+  --crt-fg: #111315;
+  --crt-glow: rgba(0, 0, 0, 0.04);
+  --crt-dim: #4c5258;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 12px;
+  background: var(--bg);
+  color: #d8dee6;
+  font-family: "SFMono-Regular", Menlo, Monaco, Consolas, "Courier New", monospace;
+  min-height: 100vh;
+}
+
+.bbs-shell {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 275px;
+  gap: 14px;
+  align-items: start;
+}
+
+@media (max-width: 960px) {
+  .bbs-shell { grid-template-columns: 1fr; }
+}
+
+.monitor-housing {
+  background: linear-gradient(180deg, #24272d 0%, #16181c 100%);
+  border: 2px solid var(--bezel-border);
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.65);
+}
+
+.modem-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: #101215;
+  border: 1px solid #2c3038;
+  border-radius: 6px;
+  padding: 7px 10px;
+  margin-bottom: 10px;
+}
+
+.modem-brand {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: #c9b991;
+  font-weight: 700;
+}
+
+.modem-leds {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.led-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 9px;
+  color: #8a929e;
+  letter-spacing: 0.06em;
+}
+
+.led-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #331313;
+  border: 1px solid #512222;
+  margin-bottom: 2px;
+  transition: background 0.06s, box-shadow 0.06s;
+}
+
+.led-dot.on {
+  background: #ff3b30;
+  box-shadow: 0 0 8px #ff3b30, 0 0 2px #fff;
+}
+
+.crt-frame {
+  position: relative;
+  background: var(--crt-bg);
+  border: 4px solid #090b0d;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: inset 0 0 36px rgba(0, 0, 0, 0.55);
+}
+
+.crt-frame::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.14) 0px,
+    rgba(0, 0, 0, 0.14) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  opacity: 0.42;
+}
+
+body[data-theme="sm124"] .crt-frame::after {
+  opacity: 0.10;
+}
+
+.crt-screen {
+  height: 540px;
+  overflow-y: auto;
+  padding: 14px 16px 8px;
+  color: var(--crt-fg);
+  text-shadow: 0 0 6px var(--crt-glow);
+  line-height: 1.32;
+  cursor: text;
+}
+
+.crt-screen.cols-40 {
+  font-size: 17px;
+  letter-spacing: 0.04em;
+}
+
+.crt-screen.cols-80 {
+  font-size: 13.5px;
+  letter-spacing: 0.01em;
+}
+
+#crt-output {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: inherit;
+}
+
+.ansi-bold { font-weight: 700; }
+.ansi-rev {
+  background: var(--crt-fg);
+  color: var(--crt-bg);
+  padding: 0 2px;
+}
+
+.more-prompt {
+  display: inline-block;
+  background: var(--crt-fg);
+  color: var(--crt-bg);
+  padding: 1px 6px;
+  font-weight: 700;
+}
+
+.prompt-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(0, 0, 0, 0.28);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 8px 14px;
+  position: relative;
+  z-index: 2;
+}
+
+body[data-theme="sm124"] .prompt-bar {
+  background: #d8dcd5;
+  border-top: 1px solid #9aa29e;
+}
+
+#prompt-label {
+  color: var(--crt-fg);
+  font-weight: 700;
+  font-size: 13.5px;
+  white-space: nowrap;
+}
+
+#cmd-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--crt-fg);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  caret-color: var(--crt-fg);
+}
+
+.status-bar {
+  margin-top: 8px;
+  font-size: 11px;
+  color: #9aa4b2;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.controls-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #2b3038;
+}
+
+.ctrl-group {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #111317;
+  padding: 4px 6px;
+  border-radius: 6px;
+  border: 1px solid #272c34;
+}
+
+.ctrl-label {
+  font-size: 10px;
+  color: #828c99;
+  text-transform: uppercase;
+  margin-right: 2px;
+}
+
+button.hw-btn {
+  background: #232730;
+  color: #cfd6df;
+  border: 1px solid #3c4350;
+  border-radius: 4px;
+  padding: 4px 7px;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+button.hw-btn:hover { background: #2f3542; }
+button.hw-btn.active {
+  background: #d99b26;
+  color: #111;
+  border-color: #f3c458;
+  font-weight: 700;
+}
+button.hw-btn.dial {
+  background: #1e6b3a;
+  color: #eafff0;
+  border-color: #34a85a;
+  font-weight: 700;
+}
+button.hw-btn.danger {
+  background: #6b2222;
+  color: #ffecec;
+  border-color: #a83c3c;
+}
+
+/* Torn 1982 Magazine Classified Clipping Sidebar */
+.side-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mag-clipping {
+  background: #efe5c8;
+  color: #1d1912;
+  padding: 12px 13px;
+  border: 2px dashed #6b5d43;
+  box-shadow: 3px 4px 0 rgba(0, 0, 0, 0.45);
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11.5px;
+  line-height: 1.38;
+  transform: rotate(-0.8deg);
+}
+
+.mag-clipping h3 {
+  margin: 0 0 6px;
+  font-size: 12px;
+  text-align: center;
+  border-top: 2px solid #1d1912;
+  border-bottom: 2px solid #1d1912;
+  padding: 3px 0;
+  letter-spacing: 0.05em;
+}
+
+.mag-clipping .phone-big {
+  font-size: 16px;
+  font-weight: 900;
+  text-align: center;
+  margin: 6px 0;
+  letter-spacing: 0.08em;
+}
+
+.mag-clipping .fine {
+  font-size: 10px;
+  color: #463c2c;
+  margin-top: 6px;
+}
+
+.side-card {
+  background: #15181d;
+  border: 1px solid #2b303a;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: #b7c0cc;
+}
+
+.side-card h4 {
+  margin: 0 0 6px;
+  font-size: 11px;
+  color: #f3c458;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.side-card a { color: #79c0ff; text-decoration: none; }
+.side-card a:hover { text-decoration: underline; }
+.side-card ul { margin: 4px 0 0; padding-left: 16px; }
+.side-card li { margin-bottom: 3px; }

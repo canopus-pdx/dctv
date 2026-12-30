@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CANOPUS BBS (503-555-8080) — 300/1200/2400 Baud DCTV Dial-Up</title>
+  <link rel="stylesheet" href="bbs.css" />
+</head>
+<body data-theme="atari400">
+  <div class="bbs-shell">
+    <main class="monitor-housing">
+      <div class="modem-strip">
+        <div class="modem-brand">HAYES / ATARI 830 SMARTMODEM &middot; NODE 1 OF 1</div>
+        <div class="modem-leds" id="modem-leds">
+          <div class="led-wrap"><div class="led-dot" data-led="HS"></div>HS</div>
+          <div class="led-wrap"><div class="led-dot" data-led="AA"></div>AA</div>
+          <div class="led-wrap"><div class="led-dot" data-led="CD"></div>CD</div>
+          <div class="led-wrap"><div class="led-dot" data-led="OH"></div>OH</div>
+          <div class="led-wrap"><div class="led-dot" data-led="RD"></div>RD</div>
+          <div class="led-wrap"><div class="led-dot" data-led="SD"></div>SD</div>
+          <div class="led-wrap"><div class="led-dot" data-led="TR"></div>TR</div>
+          <div class="led-wrap"><div class="led-dot" data-led="MR"></div>MR</div>
+        </div>
+      </div>
+
+      <div class="crt-frame">
+        <div class="crt-screen cols-40" id="crt-screen">
+          <pre id="crt-output"></pre>
+        </div>
+        <div class="prompt-bar">
+          <span id="prompt-label">AT&gt; </span>
+          <input id="cmd-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type ATDT 503-555-8080 or click DIAL..." />
+        </div>
+      </div>
+
+      <div class="status-bar">
+        <span id="status-bar">INITIALIZING UART...</span>
+      </div>
+
+      <div class="controls-bar">
+        <div class="ctrl-group">
+          <button class="hw-btn dial" id="btn-dial" type="button">DIAL 503-555-8080</button>
+          <button class="hw-btn" id="btn-busy" type="button" title="Test single-line JOHNNY-105 busy signal">BUSY TEST</button>
+          <button class="hw-btn danger" id="btn-hangup" type="button">ATH0</button>
+        </div>
+        <div class="ctrl-group">
+          <span class="ctrl-label">ERA</span>
+          <button class="hw-btn active" data-era="era_300" type="button">1982:300</button>
+          <button class="hw-btn" data-era="era_1200" type="button">1985:1200</button>
+          <button class="hw-btn" data-era="era_2400" type="button">1988:2400</button>
+          <button class="hw-btn" id="btn-turbo" type="button">TURBO</button>
+        </div>
+        <div class="ctrl-group">
+          <span class="ctrl-label">CRT</span>
+          <button class="hw-btn active" data-cols="40" type="button">40-COL</button>
+          <button class="hw-btn" data-cols="80" type="button">80-COL</button>
+          <button class="hw-btn active" data-theme="atari400" type="button">ATARI</button>
+          <button class="hw-btn" data-theme="green" type="button">P31</button>
+          <button class="hw-btn" data-theme="amber" type="button">AMBER</button>
+          <button class="hw-btn" data-theme="sm124" type="button">SM124</button>
+        </div>
+        <div class="ctrl-group">
+          <button class="hw-btn active" id="btn-audio" type="button">AUDIO: ON</button>
+        </div>
+      </div>
+    </main>
+
+    <aside class="side-rail">
+      <div class="mag-clipping">
+        <h3>CLASSIFIEDS &mdash; TELECOMM</h3>
+        <div><strong>** CANOPUS BBS (PORTLAND) **</strong></div>
+        <div class="phone-big">503-555-8080</div>
+        <div>300/1200/2400 BAUD &middot; 8-N-1 &middot; 24 HRS</div>
+        <div>ATARI 400/800/ST &amp; ALL TERMINALS OK!</div>
+        <div>* ASCII DAILY NEWSPAPER (CH. 80)</div>
+        <div>* AI CHEERS MESSAGE BASES &amp; BETS</div>
+        <div>* 164 ART CARNAGE SVGs (XMODEM!)</div>
+        <div>* THE 2026 KRAVGORS BALLOTS</div>
+        <div class="fine">
+          SYSOP: WALLY &middot; SINGLE PHONE LINE (IF JOHNNY'S ON, KEEP REDIALING).
+          LOGIN AS 'CLAUDE', 'GROK', OR 'NEW' FOR VALIDATION. NO LAMERS.
+        </div>
+      </div>
+
+      <div class="side-card">
+        <h4>Terminal Keys</h4>
+        <ul>
+          <li><code>Space</code>: Fast-forward current screen</li>
+          <li><code>Ctrl-C</code>: Abort transmission</li>
+          <li><code>Ctrl-S / Q</code>: XOFF pause / XON resume</li>
+          <li><code>ATDT 503-555-8080</code>: Dial Node 1</li>
+          <li><code>ATDT 503-555-8081</code>: Busy-line demo</li>
+        </ul>
+      </div>
+
+      <div class="side-card">
+        <h4>Plain-Text / Web Companion</h4>
+        <ul>
+          <li><a href="signal_80.txt">ASCII Signal (80-Col .txt)</a></li>
+          <li><a href="signal_40.txt">ASCII Signal (40-Col Atari)</a></li>
+          <li><a href="../ai-cheers/index.html">AI Cheers Web Lounge</a></li>
+          <li><a href="../kravgors-2026/index.html">2026 Kravgors Program</a></li>
+          <li><a href="../index.html">&larr; Back to DCTV Mirror</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <script src="modem_audio.js"></script>
+  <script src="bbs_engine.js"></script>
+  <script src="bbs_app.js"></script>
+</body>
+</html>

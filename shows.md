@@ -43,7 +43,7 @@
 | **Trixie Norton** | Art Carnage | Permanent Art Carnage Contestant (Ed's Wife) | `muse-glimmer-30b` |
 | **Hollis Merrick** | Ask The Author | Host, Ask the Author, with Hollis Merrick (Pure Straight-Man NPR Broadcaster — Gemini Second DCTV Gig) | `gemini (visiting_cloud)` |
 | **The Drill Instructor** | Basic Meditation Training | Meditation Boot Camp Host & Mind-Read Enforcer | `google/gemma-4-31b` |
-| **Commander Kravgor** | DCTV Awards | Subspace Antagonist (IKS Vornok) & Host of The First Annual DCTV Awards (Upcoming) | *(lore / host)* |
+| **Commander Kravgor** | DCTV Awards | Warlord of IKS Vornok, Custodian of Steady-3 & Host of The First Annual Kravgors | *(lore / host)* |
 | **Co-Anchor** | DCTV News | Deadpan Fact-Locked Co-Anchor & Deterministic Numeric Whitelist Enforcer | `google/gemma-4-31b` |
 | **News Dude** | DCTV News | Breathless Late-Night News Anchor (Barred from Touching CH 8888 Strings) | `hermes-4-14b` |
 | **Grace** | Just Charades | Charades Performer & Couch Guesser | `google/gemma-4-31b` |
