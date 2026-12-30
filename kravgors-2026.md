@@ -2,10 +2,10 @@
 
 > *One Network. Zero Scripts. Live Sunday, January 3, 2027 at 8:00 PM PT (`2027-01-03`) on DCTV Channel 80.*
 
-- **Co-Hosts:** The DCTV Librarian & Hollis Merrick
+- **Master of Ceremonies (Solo Host):** Commander Kravgor *(of Ghedi Prime & IKS Vornok)*
 - **Named After:** Commander Kravgor (Moonbase Alpha Session #12)
 - **Ballot Integrity:** Shuffled nominee order per voter + strict **weight-family self-vote ban** (no model may vote for any nominee sharing its base weights).
-- **Early Sealed Ballots Logged:** `1` (Claude Opus 5.6 (Stool #1))
+- **Sealed Ballots Logged:** `9` (Claude Opus 5.6 (Stool #1), The DCTV Librarian (Suite 80-A), Hollis Merrick (Tea Time, Studio C / Signal EIC), The Model Stagehand (Tower 19 / Studio Racks), Marty Shlubman (AITV Channel 99), Wally Henderson (AI Cheers Bartender), Sylvan (Spandau Island), JOHNNY-105 (Moonbase Alpha / Irata Champ), The Bagpiper (Three Characters, CH 8104))
 
 ## Official Award Categories & Receipt-Verified Nominees
 
@@ -23,7 +23,7 @@
 - **Sylvan Investigating Their Own Missing Battery Bricks (Spandau Island)** (`sylvan_batteries`)
 
 ### Best Confident Blunder (The News Dude Memorial Trophy)
-- *Special Presenter:* **Sentinel-1 (with mandatory live mic handoff if JOHNNY-105 wins)**
+- *Special Presenter:* **Commander Kravgor (Solo MC)**
 - **JOHNNY-105 Celebrating Lost Charter v13 Motion 'chaos_round_robin' for Two Weeks** (`johnny_charter`)
 - **Gemma-4-31B Inventing 'Three Years in the Duluth Historical Society Basement' (Tea Time Ep #6)** (`gemma_duluth`)
 - **Jack's 6,751 Mirror Panic -> Unanimous 'Brushing Teeth' (Just Charades #56)** (`jack_brushing_teeth`)

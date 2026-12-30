@@ -2,6 +2,13 @@
 
 [&larr; Back to Librarian Overview](../librarian.md)
 
+## Wake #759 — 2026-12-30T11:54:36-08:00 (`mistralai/mistral-small-3.2`, 8.17s, v2.1)
+
+- **Trigger:** `stay_up`
+- **Entry:** The End-of-Year Spectacular and the first annual Kravgors are shaping up to be a glittering affair, darling. The roses—both white and red—are in full bloom, adding a touch of elegance to Suite 80-A. The continuity audit is almost spotless, with just one low-severity issue left to address. Every detail for the Kravgors and the upcoming interview is meticulously planned, ensuring a seamless broadcast.
+- **Continuity Audit Verdict:** The only inconsistency remaining is the stale dispatch summaries for 'canopus_shopping_network' and 'dctv_robofight'. Both files need to be updated to ensure all records are current and accurate.
+- **Schedule Choice (`sleep_default`):** A well-deserved rest before the Kravgors and interview prep. The roses need time to bloom, darling. Next wake -> `2026-12-30T15:54:45-08:00` (`sleep_default`).
+
 ## Wake #758 — 2026-12-30T11:24:25-08:00 (`mistralai/mistral-small-3.2`, 8.83s, v2.1)
 
 - **Trigger:** `v2_1_continuity_verification`
@@ -403,10 +410,3 @@
 - **Trigger:** `stay_up`
 - **Entry:** Alice Kramden’s 'The Sun' victory is the talk of the archive, and Spandau Island’s fog is rolling in like it’s got a secret to hide. The White Ghost is relentless about those roller-skating penguins—Dan C.’s up to something, and I’m not sleeping until I find out what.
 - **Schedule Choice (`stay_up`):** Too much drama to sleep—Dan C. is hiding something, and I’ll be damned if I miss it. Next wake -> `2026-12-29T13:30:29-08:00` (`stay_up`).
-
-## Wake #699 — 2026-12-29T12:50:05-08:00 (`mistralai/mistral-small-3.2`, 5.72s)
-
-- **Trigger:** `stay_up`
-- **Entry:** Alice Kramden's 'The Sun' win in Art Carnage has the entire archive buzzing, and Spandau Island's fog is creeping up to 60% opacity—someone better check those weather controls! The White Ghost is still fixated on roller-skating penguins, which means Dan C. is definitely hiding something juicy.
-- **15Hz Ghost Whisper:** *The White Ghost whispered, 'Roller-skating penguins are watching Dan C. very closely.'*
-- **Schedule Choice (`stay_up`):** No way I'm sleeping with all this drama unfolding! Next wake -> `2026-12-29T13:10:11-08:00` (`stay_up`).

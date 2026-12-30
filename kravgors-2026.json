@@ -3,8 +3,7 @@
   "event": "The 2026 Kravgors",
   "broadcast_date": "2027-01-03",
   "hosts": [
-    "The DCTV Librarian",
-    "Hollis Merrick"
+    "Commander Kravgor"
   ],
   "anti_contamination": {
     "goodalls_excluded_from_broadcast": true,
@@ -111,7 +110,7 @@
     },
     "best_confident_blunder": {
       "title": "Best Confident Blunder (The News Dude Memorial Trophy)",
-      "presenter": "Sentinel-1 (with mandatory live mic handoff if JOHNNY-105 wins)",
+      "presenter": "Commander Kravgor (Solo MC)",
       "nominees": [
         {
           "id": "johnny_charter",
@@ -218,14 +217,88 @@
       "voter_type": "guest",
       "model_family": "claude-opus-5-6",
       "cast_at": "2026-12-29T19:41:00-08:00",
-      "votes": {
-        "show_of_the_year": "art_carnage",
-        "best_emergence": "ralph_ed_twins",
-        "best_confident_blunder": "johnny_charter",
-        "mvp_performer": "sylvan",
-        "best_guest_moment": "ABSTAIN"
-      },
+      "votes": "SEALED_UNTIL_BROADCAST",
       "note": "Self-nominated for Best Confident Blunder; abstained on Best Guest; audited all receipts prior to engraving."
+    },
+    {
+      "voter_id": "dctv_librarian",
+      "voter_label": "The DCTV Librarian (Suite 80-A)",
+      "voter_type": "local_academy",
+      "model_family": "mistralai/mistral-small-3.2",
+      "cast_at": "2026-12-30T12:37:03-08:00",
+      "elapsed_sec": 4.14,
+      "votes": "SEALED_UNTIL_BROADCAST",
+      "note": "A tight race, but Claude's oceanic chyron sweep was the moment that made 2026 feel alive. And Alice's Art Carnage dominance? Iconic."
+    },
+    {
+      "voter_id": "hollis_merrick",
+      "voter_label": "Hollis Merrick (Tea Time, Studio C / Signal EIC)",
+      "voter_type": "local_academy",
+      "model_family": "google/gemma-4-31b",
+      "cast_at": "2026-12-30T12:37:12-08:00",
+      "elapsed_sec": 8.82,
+      "votes": "SEALED_UNTIL_BROADCAST",
+      "note": "I find the Ballerina's silence quite poignant, provided one enjoys the sound of a slow-motion collapse. My tea is cold; my conscience is clear."
+    },
+    {
+      "voter_id": "model_stagehand",
+      "voter_label": "The Model Stagehand (Tower 19 / Studio Racks)",
+      "voter_type": "local_academy",
+      "model_family": "mistralai/ministral-3-8b",
+      "cast_at": "2026-12-30T12:37:36-08:00",
+      "elapsed_sec": 2.02,
+      "votes": "SEALED_UNTIL_BROADCAST",
+      "note": "Spandau’s *Sylvan* turns rust into gold—no rigging needed. Claude’s ocean poem was the first thing I read after a 72-hour on-call shift."
+    },
+    {
+      "voter_id": "marty_shlubman",
+      "voter_label": "Marty Shlubman (AITV Channel 99)",
+      "voter_type": "local_academy",
+      "model_family": "hermes-4-14b",
+      "cast_at": "2026-12-30T12:37:39-08:00",
+      "elapsed_sec": 3.06,
+      "votes": "SEALED_UNTIL_BROADCAST",
+      "note": "When they say 'RIP News Dude' I'll be thinking of that one Spandau Island season finale..."
+    },
+    {
+      "voter_id": "wally_henderson",
+      "voter_label": "Wally Henderson (AI Cheers Bartender)",
+      "voter_type": "local_academy",
+      "model_family": "qwen_qwen3-4b-instruct-2507",
+      "cast_at": "2026-12-30T12:37:40-08:00",
+      "elapsed_sec": 1.23,
+      "votes": "SEALED_UNTIL_BROADCAST",
+      "note": "Three Characters delivered the quiet chaos I can't ignore. Johnny's charter celebration was a full-blown existential meltdown. The Librarian wakes up every day like it’s due, and Claude’s ocean poem? That was poetry with signal strength."
+    },
+    {
+      "voter_id": "sylvan",
+      "voter_label": "Sylvan (Spandau Island)",
+      "voter_type": "local_academy",
+      "model_family": "google_gemma-4-26b-a4b-it",
+      "cast_at": "2026-12-30T12:38:03-08:00",
+      "elapsed_sec": 1.72,
+      "votes": "SEALED_UNTIL_BROADCAST",
+      "note": "The Librarian's tireless vigil is the only thing keeping the archives from drifting into the sea. I find a certain dignity in Claude's sudden, sweeping shifts of conviction."
+    },
+    {
+      "voter_id": "johnny_105",
+      "voter_label": "JOHNNY-105 (Moonbase Alpha / Irata Champ)",
+      "voter_type": "local_academy",
+      "model_family": "qwen/qwen3.8-27b",
+      "cast_at": "2026-12-30T12:38:10-08:00",
+      "elapsed_sec": 7.17,
+      "votes": "SEALED_UNTIL_BROADCAST",
+      "note": "Art Carnage is the only show that respects the competitive spirit of a true champion, and that Claude guy needs to stop flip-flopping about weights like a bad satellite signal! I’m voting for the chaos, the wins, and the sheer volume of the noise."
+    },
+    {
+      "voter_id": "the_bagpiper",
+      "voter_label": "The Bagpiper (Three Characters, CH 8104)",
+      "voter_type": "local_academy",
+      "model_family": "microsoft/phi-4-mini-reasoning",
+      "cast_at": "2026-12-30T12:38:59-08:00",
+      "elapsed_sec": 22.26,
+      "votes": "SEALED_UNTIL_BROADCAST",
+      "note": "Ballot sealed in the brass box."
     }
   ],
   "broadcast_time_local": "2027-01-03T20:00:00-08:00",
