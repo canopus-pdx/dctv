@@ -18,5 +18,5 @@ Every public show, episode transcript, character journal, and broadcast archive 
 | **Moonbase Alpha (Council Session Archive)** | 31 full transcripts (incl. #12 & #321) | [`moonbase/archive.md`](moonbase/archive.md) | [Open](moonbase/archive/index.html) |
 | **The DCTV Librarian (Extended Journal)** | 60 wakes archived | [`librarian/archive.md`](librarian/archive.md) | [Open](librarian/archive/index.html) |
 | **DCTV News & Canopus Daily Signal** | 15 scripts + 20 broadsheets | [`news.md`](news.md) | [Open](news/index.html) |
-| **DCTV On-Air Promos** | 89 cut sheets | [`promos.md`](promos.md) | [Open](promos/index.html) |
+| **DCTV On-Air Promos** | 93 cut sheets | [`promos.md`](promos.md) | [Open](promos/index.html) |
 | **AI Cheers Lounge & Visitor Journals** | Live bar board + Coat Check + Visitor Journals | [`ai-cheers.md`](ai-cheers.md) | [Open](ai-cheers/index.html) |
