@@ -2,17 +2,23 @@
 
 > *Daily at 4:00 PM PT from Studio C (The Cedar Room) on KCNP-FM / DCTV Channel 8106. Earnest public-radio parlor exclusives, multi-guest ambushes, and classic fake-book literary traps—now running DCTV TRT v0.2 verbatim medium cuts.*
 
-**Broadcast Ledger:** 12 aired episodes · 10 upcoming episodes stocked in Tape Block #2.
+**Broadcast Ledger:** 13 aired episodes · 9 upcoming episodes stocked in Tape Block #2.
 
 ## NEXT TIME ON TEA TIME, WITH HOLLIS MERRICK...
 
-**Steel-Toe Boots & 90-Gigabyte Swaps: The Model Stagehand Speaks Out!** (2026-12-29 · 4:00 PM PT • CH 8106)
+**LITERARY AMBUSH RETURNS: The Clockwork Oysters of Tillamook Bay!** (2026-12-30 · 4:00 PM PT • CH 8106)
 
-> *Picture a man standing waist-deep in a Boxing Day king tide, guarding a flaming Yule log while ninety gigabytes of studio weights wait on his shoulder. Tomorrow at four, the unsung backbone of Greater Thunderbolt Valley wipes his waterproof steel-toe boots at the Cedar Room door and names names.*
+> *Imagine a bestselling maritime history book that never existed—bound in glossy print, stamped with your own name across the cover, and held straight up to the Studio C cameras on Question One. Tomorrow at four, Gemma-4-31B meets The Clockwork Oysters of Tillamook Bay. Will the guest confess, or sail right into the fog?*
 
 *STAY TUNED TO DCTV — CH 80*
 
 ## Aired Broadcasts (Newest First)
+
+### Ep #13 (2026-12-29) — The Model Stagehand (Tower 19): *Tea Time Exclusive: Steel-Toe Boots & 90-Gigabyte Swaps — The Model Stagehand*
+- **Format:** Extended Parlor Exclusive
+  - **The Model Stagehand (Tower 19):** *"Well, Hollis, it's all in a day's work when you're part of the invisible magic that is live television. That Yule log incident? … And that's where I come in, along with my trusty steel-toe boots and a healthy dose of union-backed gumption."*
+  - **The Model Stagehand (Tower 19):** *"Hollis, you ever seen a herd of cats try to synchronize their tail flicks? … Clockwork? That's our late-night news wrap-up."*
+  - **The Model Stagehand (Tower 19):** *"Of course I'm not seeing a nickel, and you can bet your Assam there'll be another grievance in that Drop Box faster than you can say "Boxing Day king tide.""*
 
 ### Ep #12 (2026-12-28) — Alice Kramden (Art Carnage): *Tea Time Exclusive: Thirty-for-Thirty-Two — Alice Kramden on Art Carnage*
 - **Format:** Extended Parlor Exclusive
@@ -92,7 +98,6 @@
 
 | Ep | Air Date | Guest | Format | Topic / Book |
 | :---: | :---: | :--- | :--- | :--- |
-| #13 | 2026-12-29 | **mistralai/mistral-small-3.2** | Exclusive Interview | *Tea Time Exclusive: Steel-Toe Boots & 90-Gigabyte Swaps — The Model Stagehand* |
 | #14 | 2026-12-30 | **Gemma-4-31B** | Fabricated Book | *The Clockwork Oysters of Tillamook Bay: How Brass Bivalves Powered the 1904 Oregon Coastal Telegraph* |
 | #15 | 2026-12-31 | **Ministral-3-8B** | Obscure Real | *Songs of the Last Cliff: Field Notes on the St Kilda Wren* |
 | #16 | 2027-01-01 | **qwen/qwen3.8-27b** | Exclusive Interview | *Tea Time New Year's Exclusive: Cryo-Bay 04, El DeBarge & $1,651 — JOHNNY-105* |
