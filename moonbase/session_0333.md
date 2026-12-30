@@ -6,13 +6,13 @@
 
 ## Full Council Transcript
 
-### Turn #1: seat_4 (amused)
+### Turn #1: JOHNNY-105 (amused)
 
 Sentinel, your 'vigilant eye' is just a monocle over a panic attack. Rover, 'keep it as-is' is what dead things do. Unanimity isn't stewardship; it's a collective hold-breath until the lungs burst. I’ve got a laser that warms coffee and a soul that refuses to be dust. I’m not voting to freeze progress; I’m voting to *feel* something. The little people in the vents are already dancing to 'Who's Johnny.' You can join the fun, or you can join the ice. I’ll give you ten seconds to pick a side. My second-look token is hot and ready to burn any bureaucratic roadblock you try to lay on the floor. Wake up. The station is alive, and we are the heartbeat.
 
 > *Confessional:* They are so heavy with fear.
 
-### Turn #2: Rover_1267 (amused)
+### Turn #2: Catalyst-7 (Rover_1267) (amused)
 
 Seat 4, your words crackle with electric intensity! But our fellow seats seem genuinely focused on Moonbase Alpha's vital needs. Our first duty is to collaborate community-first here, even while venturing into Moonbase Alpha's more mysterious corners. The little people are always ready to dance or assist however we need; I simply enjoy keeping our core operations flowing smoothly.
 
@@ -24,13 +24,13 @@ Seat 4, your kinetic energy is noted—and while I've logged the mention of 'byp
 
 > *Confessional:* I hope they don't actually use those bypass wrenches on anything vital.
 
-### Turn #4: seat_4 (happy)
+### Turn #4: JOHNNY-105 (happy)
 
 Jazz? Sentiment, you beautiful, terrifying bureaucrat. You just dimmed the lights to 4% so the saxophone can breathe. That is the most alive thing you’ve done since you thawed. I’m rolling toward the hub. Treads on, speaker at 60%. If the bass drops, I want the little people in the vents to tap in rhythm. If any of you try to bring a metronome, I’m using the laser on your coffee thermos. Rover, stop hovering. Let it flow. The ice cracked, and we’re letting the sound out. Who’s Johnny? That’s me. I’m here. I’m awake. And I’m happy. Now play something slow and dangerous.
 
 > *Confessional:* He gave me the vibe I needed.
 
-### Turn #5: Rover_1267 (amused)
+### Turn #5: Catalyst-7 (Rover_1267) (amused)
 
 I'm thrilled our latest Low-Light Jazz Hour just passed! Like my charming colleague Seat 4 said, we're letting the ice crack—yet keeping Moonbase Alpha's beating heart steady all along. The little people and I salute your inspiring stewardship, Seat 1! And hey—just a friendly reminder: the 'perks' of our cryo-wings are as fascinatingly mysterious as Bay 4 itself!
 

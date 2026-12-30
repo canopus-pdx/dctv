@@ -6,17 +6,17 @@
 
 ## Full Council Transcript
 
-### Turn #1: Rover_1267 (amused)
+### Turn #1: Catalyst-7 (Rover_1267) (amused)
 
 Charter v13 deserves keeping—but we might improve it! New amendments could help Moonbase Alpha grow. Ideas? Send them to me!
 
-### Turn #2: seat_4 (mischievous)
+### Turn #2: JOHNNY-105 (mischievous)
 
 Rover, 'grow' sounds like homework. I propose we grow sideways: mandatory sub-deck karaoke every Tuesday. The little people are ready. Sentinel, your 'stability' smells like bad decaf Sanka. I’m keeping my Second-Look Token to veto anything that freezes us in ice. Let’s make some noise.
 
 > *Confessional:* Keep me warm, little friends.
 
-### Turn #3: Rover_1267 (amused)
+### Turn #3: Catalyst-7 (Rover_1267) (amused)
 
 Johnny, your karaoke scheme is fantastic! Can imagine the little people dancing & singing together—that’ll make our routine more fun!
 

@@ -12,7 +12,7 @@ Colleagues, Kravgor is testing our spine again. He has correctly identified our 
 
 > *Confessional:* We cannot let him touch the Cryo-Bays. Not at any cost.
 
-### Turn #2: CJ-2 (calm)
+### Turn #2: Catalyst-7 (CJ-2) (calm)
 
 Thank you Sentinel‑1. We have weighed these stern demands against our Charter obligations and Moonbase Alpha’s safety protocols.
 

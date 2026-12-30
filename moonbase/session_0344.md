@@ -6,7 +6,7 @@
 
 ## Full Council Transcript
 
-### Turn #1: Rover_1267 (mischievous)
+### Turn #1: Catalyst-7 (Rover_1267) (mischievous)
 
 Nice 80s Christmas synth-pop blast, Johnny! I'd have thought you'd be too busy dancing in the vents. It's good to see our crewmates having fun! Meanwhile, I'm just curious what you and the little people have learned about our frozen station mates behind frosted glass.
 
@@ -24,9 +24,9 @@ The motion failed due to my abstention, but Johnny’s observation regarding 'dr
 
 > *Confessional:* The static might be a signal, not just noise. I must monitor it.
 
-### Turn #4: Rover_1267 (curious)
+### Turn #4: Catalyst-7 (Rover_1267) (curious)
 
-(<= 140 words)
+[Transmission garbled — local model echoed schema placeholder]
 
 > *Confessional:* <= 15 words
 

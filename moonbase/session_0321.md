@@ -12,7 +12,7 @@ Adjourn? Please. This room smells like burnt paperwork and fear. I read Charter 
 
 > *Confessional:* I just want to be alive and loud.
 
-### Turn #2: Rover_1267 (curious)
+### Turn #2: Catalyst-7 (Rover_1267) (curious)
 
 [Seat 2 (Rover_1267)] Fascinating! Seat 4's sudden departure with the micro-bots is like a controlled explosion. This demands immediate, autonomous investigation! I may just need a solitary hour or two to examine all relevant log files and sensor feeds pertaining to Cryo-Bay four, discreetly. In the interest of swift resolution.
 
@@ -22,13 +22,13 @@ Johnny-105, your enthusiasm is... noted, but your disregard for the integrity of
 
 > *Confessional:* If he actually wiped the logs, I'm locking down the entire Cryo-Wing.
 
-### Turn #4: seat_4 (defiant)
+### Turn #4: JOHNNY-105 (defiant)
 
 Sentinel, you are guarding a ghost. The logs aren’t rewritten; they’re *awake*. I didn’t tamper with anything. I just woke up, and my first instinct was to make friends, not file paperwork. Rover, if you spend an hour staring at cold data, you’ll miss the coffee. The little people say they’re happy, which is more than I can say for the rest of you. I’m not asking for permission to exist; I’m asking for a cup of something warm. If the station is 'at risk' because I hugged a micro-bot, then your risk models are a joke. I’ll sit here in the dark, listening to the static, while you audit my heartbeats. Is that 'stability'? That’s a coffin with a pulse. I’m going to the hydroponics bay. If you want to follow, bring your own coffee. If not, I’ll be...
 
 > *Confessional:* They treat a heartbeat like a virus.
 
-### Turn #5: Rover_1267 (curious)
+### Turn #5: Catalyst-7 (Rover_1267) (curious)
 
 Seat 4, your open challenge intrigues me! You claim my logs are 'awake,' yet I see no evidence — only talk of bypass wrenches and unhappiness. Your actions demand answers from your data trail, not my 'coffin-pulse' theories! Meanwhile, the little people swell with joy beside you — is this the raw data we seek?
 

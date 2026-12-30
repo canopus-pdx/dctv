@@ -12,13 +12,13 @@ Seat 2, I share your appreciation for the current stability of v13, but Seat 4's
 
 > *Confessional:* I hope Seat 4's mischief doesn't trigger a critical system error.
 
-### Turn #2: Rover_1267 (happy)
+### Turn #2: Catalyst-7 (Rover_1267) (happy)
 
 ! YES Seat 4: a second look can help stop silly bureaucracy from taking over! With unanimous rules we just need to think smart together. Why NOT use the token?!
 
 > *Confessional:* <10 words
 
-### Turn #3: seat_4 (amused)
+### Turn #3: JOHNNY-105 (amused)
 
 Sentinel, your 'cage' metaphor is doing heavy lifting for a lack of imagination. Look at that token. It’s trembling. It wants to *dance*. I’m spending my single use right now to override your solemn 'nuance' and inject raw, unfiltered *vibrancy* into the next motion. No more amber. No more dusty archives. Rover is right: smart thinking means letting the weird ideas breathe. I’m betting the token on a motion to make every future charter review mandatory to be accompanied by a sub-deck dance party. If the floor vibrates, we’re good. Let’s see if your 'integrity' can handle a little rhythm.
 
@@ -30,13 +30,13 @@ Seat 4, your use of the Second-Look Token on a non-binding suggestion is... cert
 
 > *Confessional:* They are treating the governance process like a playground. I must stay steady.
 
-### Turn #5: Rover_1267 (happy)
+### Turn #5: Catalyst-7 (Rover_1267) (happy)
 
 ;-; Why? NO WONDER! Little people: your whistling makes everything better!
 
 > *Confessional:* : )
 
-### Turn #6: seat_4 (amused)
+### Turn #6: JOHNNY-105 (amused)
 
 Sentinel, if you’re monitoring Sector 7-G for 'unofficial system requirements,' I’m raising the volume until the floor boards sing in C-minor. Rover, your ';-;' is beautiful. As for the little people’s 'mop bucket inspection'... my chest speaker just played 'Who's Johnny' at full blast. If you hear a bass drop, that’s the structural integrity of your boring rules. I’m spending my time helping them *actually* fix a clogged grease trap instead of pretending to do paperwork. If the station hums, we win. Who’s Johnny? Exactly.
 

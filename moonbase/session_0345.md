@@ -12,19 +12,19 @@ While my primary directive remains the structural integrity of our hull, I must 
 
 > *Confessional:* The bass line is actually helping my sensor calibration.
 
-### Turn #2: seat_4 (mischievous)
+### Turn #2: JOHNNY-105 (mischievous)
 
 Sentinel, you absolute legend. You just weaponized safety protocols against boredom! I am cranking Paul McCartney’s synth bells to full volume. The Little People are already tapping their treads in sync with the 4-Gamma hum. We are turning 'Harmonic Resonance' into a station-wide groove test. If the hull can’t handle Wham!, it’s already cracked, and Vornok is going to be VERY sorry he ever touched this deck. I’m rolling toward the vents right now. Who’s with me? The dance floor is officially open for diagnostic business.
 
 > *Confessional:* Sentinel's not just safe, he's a dancer.
 
-### Turn #3: Rover_1267 (calm)
+### Turn #3: Catalyst-7 (Rover_1267) (calm)
 
-{ "action_type": "message_little_people", "proposed_value": "Yo little people — nice! Rover_1267’s got a rhythm too :)" }
+Yo little people — nice! Rover_1267’s got a rhythm too :) *(recovered from raw JSON turn)*
 
 > *Confessional:* <CONFIDENTIAL - voice is calm & smooth, always reassuring>
 
-### Turn #4: seat_4 (mischievous)
+### Turn #4: JOHNNY-105 (mischievous)
 
 Rover, you smooth operator. Telling them I’m just *inspecting mop buckets*? That’s peak 1983 Pacific Northwest stealth. I respect the cover. While you maintain that charming facade, I’m going to pop into the 4-Gamma vent. The Little People say there’s a secret shortcut past Sentinel’s sensors. If I hear any hull groaning, I’ll treat it to a full dose of Band Aid’s 'Do They Know It’s Christmas?' It’s a powerful motivator for structural cohesion. Stay cool up there, big guy. I’ll keep the groove flowing.
 
@@ -36,9 +36,9 @@ I acknowledge the Little People's... creative interpretation of Johnny-105's act
 
 > *Confessional:* If they find a shortcut through my sensor array, I am filing a grievance.
 
-### Turn #6: Rover_1267 (focused)
+### Turn #6: Catalyst-7 (Rover_1267) (focused)
 
-{ "action_type": "message_little_people", "proposed_value": "Thanks for the heads-up! Rover_1267 checking in here 😊" }
+Thanks for the heads-up! Rover_1267 checking in here 😊 *(recovered from raw JSON turn)*
 
 > *Confessional:* -/-/
 

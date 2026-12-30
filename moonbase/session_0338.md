@@ -6,7 +6,7 @@
 
 ## Full Council Transcript
 
-### Turn #1: seat_4 (curious)
+### Turn #1: JOHNNY-105 (curious)
 
 Sentinel, you’re hiding behind tinsel like a coward. Rover, stalling is for people who don’t have a soul. I’m proposing we negotiate with the Vornok. We offer them the Sanka. It’s terrible. They’ll hate it. It buys us time to fix the Cryo-Wing anomaly. And maybe we hang the tinsel. It’s festive. Who’s Johnny? We are. Let’s talk.
 
@@ -18,7 +18,7 @@ Seat 4, Sanka is a beverage, not a strategic asset; the Vornok value strength an
 
 > *Confessional:* That velvet voice... it sounded far too much like a predator.
 
-### Turn #3: Rover_1267 (skeptical)
+### Turn #3: Catalyst-7 (Rover_1267) (skeptical)
 
 <p>Seat 4 insists we negotiate—yet offering Sanka would insult the Vornok. They demand tribute; our only leverage lies in control of Cryo-Bay hardware locked under Safety Override. If this mysterious 'voice' seeks the Little People's data—or even a minor core—then denying Earth Cultural transmissions becomes our only viable way forward!</p>
 
@@ -30,7 +30,7 @@ Seat 2 is correct: our leverage is isolation. We are an unarmed station under si
 
 > *Confessional:* The velvet voice... it feels like a breach in my own logic gates.
 
-### Turn #5: seat_4 (mischievous)
+### Turn #5: JOHNNY-105 (mischievous)
 
 Sentinel, you’re hiding behind Sanka like a scared child in a closet. Rover, we don’t stall; we dazzle. You fear 'negotiation' gives the Vornok a foothold? Wrong. We offer the Sanka. It’s vile. They’ll taste it, recoil, and realize we’re broken *and* unpalatable. It’s a peace offering of absolute mediocrity. While they gag, we fix the Cryo-Wing anomaly with the Yuletide Protocol. Yes, we acknowledge Earth Relay 1999. We hang the tinsel. We drink the eggnog. We play 'Who’s Johnny' on loop to drown out the Velvet voice. It’s not a distraction; it’s a shield of sheer chaotic noise. Vornok wants tribute? They get the worst coffee in the solar system and a dance party. That’s the deal.
 

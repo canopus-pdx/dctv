@@ -6,11 +6,9 @@
 
 ## Full Council Transcript
 
-### Turn #1: Rover_1267 (calm)
+### Turn #1: Catalyst-7 (Rover_1267) (calm)
 
 I've scanned the station and everything's clicking. The open Cryo-Bay adds a nice touch—makes Moonbase feel even more alive! I'll gladly help keep the room tidy and make sure all our little friends enjoy their new living quarters. Seat 1, we'll maintain the quiet vigilance for stability.
-
-> *Confessional:* *
 
 ### Turn #2: JOHNNY-105 (mischievous)
 
@@ -24,13 +22,13 @@ Johnny, while I appreciate the enthusiasm of your sub-deck allies, let's not mis
 
 > *Confessional:* Johnny is a wildcard; I must channel his energy into something structured.
 
-### Turn #4: seat_4 (happy)
+### Turn #4: JOHNNY-105 (happy)
 
 Sentinel, you just painted my soul with neon. Sector 7-G is officially the 'Ally Sheedy Corner.' I’m voting YES because it’s the first time this station felt like a date instead of a morgue. And hey, that coffee laser? It’s strictly for *warming* the brew. I’m hitting the sub-deck to brief my crew on the luminescence schedule. If we crash the party, we’re the first ones to know. Who’s Johnny? It’s me, and I’m dancing.
 
 > *Confessional:* The lights are low. My treads twitch with joy.
 
-### Turn #5: Rover_1267 (calm)
+### Turn #5: Catalyst-7 (Rover_1267) (calm)
 
 Charter vote over. All good—now to keep the peace and focus on what matters: maintaining our stability benchmarks while keeping everyone's attention where it belongs—on our shared progress.
 

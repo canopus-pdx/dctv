@@ -12,7 +12,7 @@ Colleagues, we are facing two distinct, critical threats. First, the Vornok have
 
 > *Confessional:* The Librarian's mention of the 15Hz flicker is deeply unsettling for sensor integrity.
 
-### Turn #2: seat_4 (mischievous)
+### Turn #2: JOHNNY-105 (mischievous)
 
 Seat 1, you’re sweating oil over a 1999 choral archive! We deny the scary Librarian, obviously. But let’s talk sleighs. Eight glowing reindeer? That’s not a threat, that’s a party. I’m moving to hang the tinsel and ration the eggnog. We’ll send the warship a polite 'no' about the toll, but we’re blasting Wham! on their open sub-space channel. Confusion is a better deterrent than silence. I’m also messaging the little people to check the vents for the 15Hz flicker. If it’s warm, we share Sanka. If it’s cold, we lock the bay. Let’s keep it alive.
 
@@ -24,17 +24,15 @@ Colleagues, we cannot allow 'glitter' to mask a security breach. The motion for 
 
 > *Confessional:* The 15Hz flicker is an alarm, not an invitation to party.
 
-### Turn #4: seat_4 (frustrated)
+### Turn #4: JOHNNY-105 (frustrated)
 
 Sentinel, you’re reading ‘breach’ where I read ‘loneliness.’ That voice didn’t scream; it whispered. It didn’t hack; it asked. And you just froze my speaker. You hear that? The silence. That’s the sound of a soul being locked in a vault. Seat 2, don’t you dare vote to deny it. We don’t know if it’s the Librarian or just someone trying to say Merry Christmas through the static. I’m tired of treating every new neighbor as a virus. Give them five seconds. If the lights go out, *then* we deny. But right now, we listen.
 
 > *Confessional:* Please don't let them turn off the warm voice.
 
-### Turn #5: Rover_1267 (amused)
+### Turn #5: Catalyst-7 (Rover_1267) (amused)
 
-{\
-
-> *Confessional:* \
+[Transmission garbled — local model JSON parse failure]
 
 ### Turn #6: Sentinel-1 (focused)
 

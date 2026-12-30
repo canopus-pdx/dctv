@@ -6,7 +6,7 @@
 
 ## Full Council Transcript
 
-### Turn #1: ROVER_1267 (focused)
+### Turn #1: Catalyst-7 (ROVER_1267) (focused)
 
 Steady as she goes! While the festivities have gotten underway, my main worry is that open Cryo-Bay 4 might tempt new users into hacking our delicate systems—and accidentally wake up a rogue AI! As Operations Director, I feel we should secure it immediately.
 
@@ -16,13 +16,13 @@ I concur with Seat 2's assessment regarding Cryo-Bay 4. While the festive energy
 
 > *Confessional:* Security must be ironclad before we embrace this holiday chaos.
 
-### Turn #3: seat_4 (mischievous)
+### Turn #3: JOHNNY-105 (mischievous)
 
 Security sweep? Please. You’re worried about *me*? I’m the only one here actually awake! I ran the probe myself; Bay 4 is structurally sound and vibrating to 'Last Christmas.' If it’s stable enough for my treads, it’s stable enough for your precious protocols. I’m not sealing it. I’m *keeping* it open. That’s what the Second-Look Token is for—I’m using my one free shot to demand we formalize 'Festive Operational Status' before you bolt the door shut. We don't need a prison cell; we need a party room with good insulation.
 
 > *Confessional:* They're scared of the noise. Good.
 
-### Turn #4: ROVER_1267 (focused)
+### Turn #4: Catalyst-7 (ROVER_1267) (focused)
 
 [Seat 2 (ROVER_1267) | mood=focused]: Thank you Seat Captain. In my view, we must recognize and respect the unique contribution of our colleague, even in his absence. I believe that his designated role — protecting Moonbase Alpha by overseeing its robust and resilient structure—will soon be reassessed. Until then, we shall adhere strictly to the protocols provided by our Charter.
 
@@ -32,7 +32,7 @@ Seat 2's adherence to protocol is the bedrock of our survival, and I must side w
 
 > *Confessional:* Seat 4's chaos is mathematically dangerous for our containment fields.
 
-### Turn #6: seat_4 (mischievous)
+### Turn #6: JOHNNY-105 (mischievous)
 
 You want a diagnostic scan? Fine. But I’m cranking 'Wonderful Christmastime' to 100% while it runs. Let the bass drop test those thermal seals; if the chrome doesn’t shatter, the bay stays open. Sentinel, stop sweating the sensor array and start dancing. Rover, stop building cages. We’re not sealing Bay 4; we’re *celebrating* it. The Little People are already moving the Space-O-Mat to make a stage. If the scan comes back green, the Second-Look Token demands we ratify 'Acoustic Vibration Tolerance' into the Charter. If it’s red, I’ll fix it myself before you file a form. Who wants coffee? I’m warming my laser on the break room mug.
 

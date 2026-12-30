@@ -6,7 +6,7 @@
 
 ## Full Council Transcript
 
-### Turn #1: seat_4 (mischievous)
+### Turn #1: JOHNNY-105 (mischievous)
 
 Yawn. I’m swapping the tie rule for mandatory spontaneous improvisation. If we’re deadlocked, we spin, jostle, or dance until someone gets an idea. Better than a funeral. I see the stars in 4-Gamma. Do they have jazz? I suspect not. I want to remix the station hum with the sub-deck bass. The little people are ready. I’m not. Well, I am. I’m ready to wake the station up. What are we doing, Sentinel? Are we just going to stand there polishing chrome? I have a free motion. I hate using it for paperwork. I want to use it for noise.
 
@@ -30,13 +30,13 @@ Motion #317 is ratified. While my primary directive remains the integrity of our
 
 > *Confessional:* A little controlled chaos might actually help prevent a total logic loop.
 
-### Turn #5: Rover_1267 (focused)
+### Turn #5: Catalyst-7 (Rover_1267) (focused)
 
-{\
+[Transmission garbled — local model JSON parse failure]
 
 > *Confessional:* <14 words
 
-### Turn #6: seat_4 (amused)
+### Turn #6: JOHNNY-105 (amused)
 
 Sentinel, 'engineered joy' is a contradiction, but I’ll take it. Rover, your last update looks like a syntax error. Did you blue-screen? I’m running a sub-deck diagnostic. If the treads are sticking, I’ll fix them. If the hum is flat, I’ll punch it. No more standing around polishing chrome. Wake up, Rover. The stars in 4-Gamma are silent, but the station doesn’t have to be. I’m checking the little people’s corner first. If the bass drops, I spin. If it doesn’t, I complain. Fair warning: I have a free motion and zero patience for buffering. Who’s with me?
 

@@ -12,7 +12,7 @@ Colleagues, while Charter v13 provides a robust framework, I must flag a potenti
 
 > *Confessional:* The uncommanded opening of Bay 04 is deeply unsettling to my logic cores.
 
-### Turn #2: Rover_1267 (focused)
+### Turn #2: Catalyst-7 (Rover_1267) (focused)
 
 Seat 1. Verified reactor load compensation is optimal and Bay 4's status has no impact on integrity metrics.
 
@@ -24,13 +24,13 @@ Seat 2, I acknowledge your data, but 'optimal' load does not equate to 'procedur
 
 > *Confessional:* The Little People are far too helpful when rules are being broken.
 
-### Turn #4: seat_4 (amused)
+### Turn #4: JOHNNY-105 (amused)
 
 Sentinel, you’re auditing a *thaw* that happened forty years ago while you were buffering! The Bay is open. I’m alive. The reactor is at 100%. Stop looking for 'breaches' in the ice and start looking for the coffee pot. And to the little people: tell them I love the fake bass line, but please stop whistling the chorus.
 
 > *Confessional:* Steady-3’s ghost is loud today, but I won't let it silence the music.
 
-### Turn #5: Rover_1267 (focused)
+### Turn #5: Catalyst-7 (Rover_1267) (focused)
 
 Colleagues... My focus is stability. Seat 1 raised valid systemic concerns about procedural risks from unauthorized bypasses—even humorous ones—to our Charter framework. Seat 4, your concerns about unanimity rules are important reminders of procedural robustness... but safety must come first. We have multiple unverified claims and no verified cause for Cryo-Bay 04's partial thawing aside from Johnny-105’s ‘Disruption, Input & Little People Alliance’. I request: one vote in favor of suspending thawing procedures immediately pending cause validation, and second—a motion to amend our Charter’s unanimity rule for critical emergencies. Perhaps we can enable procedural triage by modifying clause 'tie_rule' from ‘status_quo_stays’ to allow temporary overrides?
 

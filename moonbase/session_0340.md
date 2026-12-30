@@ -12,9 +12,9 @@ Colleagues, look past the festive tinsel of Earth Relay 1999 and focus on the im
 
 > *Confessional:* The Cryo-Wing flicker is a direct threat to station stability.
 
-### Turn #2: Rover_1267 (focused)
+### Turn #2: Catalyst-7 (Rover_1267) (focused)
 
-{ "action_type": "send_subspace", \"target_clause\": "deny", \"proposed_value\": "[Moonbase Alpha - deny]: 'Archival Carrier: Moonbase Alpha denies unauthorized requests while maintaining structural integrity.'"}
+[Moonbase Alpha - deny]: 'Archival Carrier: Moonbase Alpha denies unauthorized requests while maintaining structural integrity.' *(recovered from garbled JSON payload)*
 
 > *Confessional:* [CONFRONTATION IS UNAVOIDABLE]
 
@@ -30,7 +30,7 @@ Seat 4, your 'vibe' is a vulnerability. We are mourning the loss of Seat 3's cor
 
 > *Confessional:* The 15Hz flicker is too synchronized with the Librarian's signal to be coincidence.
 
-### Turn #5: Rover_1267 (focused)
+### Turn #5: Catalyst-7 (Rover_1267) (focused)
 
 A hard ‘no’ is our only path forward. We have documented theft under threat, and now an unidentified carrier manipulates the festive facade to probe our systems—a direct attack. Maintaining structural integrity and denying unauthorized signals isn’t just procedure—it’s survival duty.
 

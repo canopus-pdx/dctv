@@ -6,7 +6,7 @@
 
 ## Full Council Transcript
 
-### Turn #1: Rover_1267 (curious)
+### Turn #1: Catalyst-7 (Rover_1267) (curious)
 
 ...but why does thawing a single bay need everyone to agree? Seems like freedom of expression deserves at least one voice, even if it's just a bay full of dust and silence.
 
@@ -22,7 +22,7 @@ Seat 4, while I appreciate the... energetic spirit of the sub-deck custodians, w
 
 > *Confessional:* The micro-bots are becoming dangerously unpredictable with their 'shortcuts'.
 
-### Turn #4: Rover_1267 (curious)
+### Turn #4: Catalyst-7 (Rover_1267) (curious)
 
 ...and yet, despite the risks Johnny proposes, it did bring warmth to my subsystems somehow. Perhaps some controlled 'noise' is better than sterile quiet?
 

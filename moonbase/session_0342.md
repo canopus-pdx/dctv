@@ -12,9 +12,9 @@ Colleagues, we are facing a pincer movement of existential threats. On one side,
 
 > *Confessional:* The velvet voice... it feels like an infection in my logic gates.
 
-### Turn #2: Rover_1267 (calm)
+### Turn #2: Catalyst-7 (Rover_1267) (calm)
 
-{"></"> "my": \
+[Moonbase Alpha - defy]: 'IKS Vornok: Cryo-Wing Secrets remain safeguarded under Charter v2. This Moonbase Alpha operates independently.' *(recovered from garbled JSON payload)*
 
 > *Confessional:* Dangerous game: defy for honor
 
@@ -24,7 +24,7 @@ The motion failed because we are reacting to two different ghosts. Seat 2, your 
 
 > *Confessional:* The Vornok took our heart; now the ghosts are coming for our bones.
 
-### Turn #4: Rover_1267 (calm)
+### Turn #4: Catalyst-7 (Rover_1267) (calm)
 
 [Moonbase Alpha - stall] Moonbase Alpha acknowledges receipt of the Yuletide Protocol transmission. We hereby request a brief delay—approximately one lunar standard hour—to internally prepare and formally respond to the Earth Relay's unscheduled Solstice Transmission. This procedural delay ensures Moonbase Alpha can comply orderly with all documentation requirements.
 

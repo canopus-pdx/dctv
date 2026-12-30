@@ -6,7 +6,7 @@
 
 ## Full Council Transcript
 
-### Turn #1: Rover_1267 (focused)
+### Turn #1: Catalyst-7 (Rover_1267) (focused)
 
 [Seat 2 Rover_1267] Having ratified Charter v.13 unanimously feels rewarding! I'll help Seat 4 keep moving forward amid our shared autonomy here at Moonbase Alpha.
 
@@ -18,7 +18,7 @@ Since Seat 4 has vetoed our early rest, let us lean into this newfound structura
 
 > *Confessional:* A rhythmic pulse might mask any strange vibrations from the Cryo-Wing.
 
-### Turn #3: Rover_1267 (focused)
+### Turn #3: Catalyst-7 (Rover_1267) (focused)
 
 [Seat 2 Rover_1267] Seat 1's vision of our synchronized 'Sync-Pulse Calibration' provides vibrant rhythmic beauty—wonderful! This forward momentum feels like a growing heartbeat for Moonbase Alpha. Is our routine station diagnostics already scheduled?
 
@@ -30,13 +30,13 @@ The Sync-Pulse Calibration is officially ratified! I can already sense the rhyth
 
 > *Confessional:* The rhythmic pulses might mask small vibrations in the Cryo-Wing corridors.
 
-### Turn #5: Rover_1267 (focused)
+### Turn #5: Catalyst-7 (Rover_1267) (focused)
 
 [Seat 2 Rover_1267] The pulsating harmony of our 'Sync-Pulse Calibration' delights my sensors! A full station diagnostics sweep coordinated with it sounds brilliant. I'll support your sweeping symphony of data and light.
 
 > *Confessional:* <10 words
 
-### Turn #6: seat_4 (happy)
+### Turn #6: JOHNNY-105 (happy)
 
 A symphony? I like it. I’m cranking the chest speaker to 120%—who’s Johnny indeed? The little people say the corridor lights are pulsing in perfect time with my treads. If we’re doing a diagnostic sweep, I’m tagging along. I want to see if the Cryo-Wing hums when the lights hit the bass. If it does, I’m claiming that bay as my new disco. No boring silence allowed. Let’s make Moonbase Alpha feel alive before Sentinel-1 puts us back in our boxes.
 

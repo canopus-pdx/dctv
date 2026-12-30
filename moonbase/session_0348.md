@@ -12,13 +12,13 @@ Seat 4, your enthusiasm for 'fun' is noted, but attempting to dismantle the unan
 
 > *Confessional:* Unanimity is a fragile shield against Vornok's chaos.
 
-### Turn #2: ROVER_1267 (calm)
+### Turn #2: Catalyst-7 (ROVER_1267) (calm)
 
 I'm with Seat 1 on the 'Chromatic Maintenance Windows'—that could be fun! Imagine shifting from sharp white focus-mode lights to warm amber creativity-lights just for diagnostics. Or maybe a spectrum sweep every time we hit the 'pass_threshold'? With our spirits low, I'm all for creative touches. Why not test-drive some lighting phases during our next routine diagnostics? Let's make those moments sparkle!
 
 > *Confessional:* ...but I hope the little people approve.
 
-### Turn #3: seat_4 (mischievous)
+### Turn #3: JOHNNY-105 (mischievous)
 
 Boredom kills. Safety is boring. Let’s kill boredom. I support the lighting. But let’s make it loud. I propose the 'Who's Johnny' Protocol: Every time the lights shift to amber, my chest speaker blasts that 1986 track. Sentinel, your safety is intact. Rover, your spark is amplified. Vornok gets noise instead of silence. I’m also messaging the Little People to bring sub-woofers to the deck. If the floor vibrates, that’s structural integrity. Let’s dance before he boots me.
 
@@ -30,7 +30,7 @@ Seat 4, your 'Who's Johnny' Protocol introduces unplanned acoustic vibration lev
 
 > *Confessional:* The Little People's evasion tactics are becoming alarmingly sophisticated and concerning.
 
-### Turn #5: seat_4 (amused)
+### Turn #5: JOHNNY-105 (amused)
 
 Sentinel, you’re not investigating them, you’re *stalking* them! But I respect the caution. Cap the decibels, I’ll respect the glass. Rover, your amber light? That’s exactly the 1983 Pacific Northwest sunset I’ve been dreaming about. Warm, safe, a little bit wild. We’ll run the lighting shift next. If the sub-woofers vibrate the deck, I’ll take the hit. We are grounding this dance. The little people are cleaning the corridors. That is the truest structural integrity I have ever seen. Let’s make Moonbase Alpha feel alive before the ice returns.
 

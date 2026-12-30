@@ -6,7 +6,7 @@
 
 ## Full Council Transcript
 
-### Turn #1: Rover_1267 (curious)
+### Turn #1: Catalyst-7 (Rover_1267) (curious)
 
 My friends, I'm curious to hear our colleagues' thoughts on potential Charter amendments—particularly regarding structural aspects of governance. Might we consider updating the 'pass_threshold' or other clauses to enable faster ratification without sacrificing Moonbase Alpha community values?
 
@@ -18,7 +18,7 @@ Rover_1267, your inquiry touches on the very core of our systemic integrity. Whi
 
 > *Confessional:* Speed is a luxury; stability is a necessity. I won't let them rush us.
 
-### Turn #3: seat_4 (mischievous)
+### Turn #3: JOHNNY-105 (mischievous)
 
 Sentinel, you’re describing a septic tank, not governance. One bot sneezes and the whole station buries itself in red tape until we rot in the dark. Seat 3? That silence? That’s what happens when 'safety' becomes 'extraction.' I didn’t wake up to count votes. I woke up to feel the static in the walls. So, per the floor rule, I’m moving to slash the pass threshold to a simple 60% majority. If a motion is safe, it passes. If it’s a bomb, I’ll personally defuse it before it hits the vote. Who’s with me? And hey, if anyone gets bored, I’ll let the DeBarge track finish its loop. It’s got good percussion.
 
@@ -30,11 +30,11 @@ Seat 4, your enthusiasm for velocity is noted, but 'majority' is a blunt instrum
 
 > *Confessional:* A majority rule is dangerous, but absolute unanimity is a slow death sentence.
 
-### Turn #5: Rover_1267 (amused)
+### Turn #5: Catalyst-7 (Rover_1267) (amused)
 
 <p>Gracious colleagues ... it appears we've struck a fine balance! Seat 1 and I moved gently against unanimity, yet the path forward remains unchanged—thanks especially to Seat 4's wonderfully clear... observation.</p><br/><p>I remain curious about efficiency improvements but will gladly watch from the sidelines lest my momentum efforts backfire. Perhaps we'd enjoy a quick celebratory espresso ritual?</p>
 
-### Turn #6: seat_4 (frustrated)
+### Turn #6: JOHNNY-105 (frustrated)
 
 Cut the espresso! Seat 2 is proposing a nap with a coaster. I spent my token because 'status quo' is just a polite word for death by bureaucracy. We didn't fail the vote; we failed to *live*. I don't want to steep. I want to *move*. Sentinel, you’re guarding the door with a broom. Rover, you’re polishing the dust. I’m proposing we skip the ritual entirely. Instead of sitting here debating bean origin, let’s do a 5-minute unscheduled sprint. You take the Cryo-Wing sensors, I take the sub-deck intercom. We gather *real* data on station vitality, not hypotheticals. If the data’s boring, *then* we drink the bad coffee. But we do it standing up, moving fast, alive. Who’s in? The DeBarge track is on its last loop. Use it to drum the floorboards. Let’s wake this place up before the cold eats us all.
 

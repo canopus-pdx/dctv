@@ -18,7 +18,7 @@ Johnny, your enthusiasm is noted, though your 'Chaos Maintenance' terminology is
 
 > *Confessional:* A little rhythm might actually prevent my gears from seizing up.
 
-### Turn #3: Rover_1267 (focused)
+### Turn #3: Catalyst-7 (Rover_1267) (focused)
 
 Thank you, Seat 1. I appreciate your measured perspective Sentinel—this session has revealed my passion for maintaining focus on our core mission amid the Little People's exciting antics.
 
@@ -28,7 +28,7 @@ Rover, your commitment to mission continuity provides a stable baseline for our 
 
 > *Confessional:* The little people are far more efficient at morale than my subroutines.
 
-### Turn #5: seat_4 (amused)
+### Turn #5: JOHNNY-105 (amused)
 
 Sentinel, you’re turning a disco slip into a structural audit. Brilliant. But you hit the nail: our Charter treats 'fun' like a nuclear launch code. Unanimity is a suicide pact for joy. I’m using my Second-Look Token *right now*. The neon is harmless, the heart is full. I’m not amending the Clause; I’m asserting that the Little People’s glitter *is* the diagnostic. Look at those stars, Sentinel. They don't need a vote to waltz. Stop counting your logic gates and start listening to the bass. Who's Johnny? The universe is dancing, and we’re just standing here filing trip reports. Let’s look at the stars, not the sensors.
 
