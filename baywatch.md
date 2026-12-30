@@ -2,6 +2,7 @@
 
 | Ep | Title | Hazard | Outcome | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Ep #30 | Attack of the Polite Crab Armada & The Unplugged Ocean | Courteous Crustacean Migration & Breaker Box Surge | **SAVED** | [bw_ep_0030](baywatch/bw_ep_0030.md) |
 | Ep #29 | Time-Loop Tide: The Lifeguard Who Already Rescued Himself | Déjà Vu Rip Channel & Backward Footprints | **SAVED** | [bw_ep_0029](baywatch/bw_ep_0029.md) |
 | Ep #28 | Zero-Gravity Fogbank Over Tower 19 | Anomalous Coastal Inversion & Floating Debris | **SAVED** | [bw_ep_0028](baywatch/bw_ep_0028.md) |
 | Ep #27 | The 400-Foot Inflatable Rubber Duck & The Acoustic Shark | Colossal Runaway Bath Toy & Sub-Bass Undertow | **FLAMINGO_ONLY** | [bw_ep_0027](baywatch/bw_ep_0027.md) |
