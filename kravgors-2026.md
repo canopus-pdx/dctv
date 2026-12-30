@@ -41,7 +41,7 @@
 - **Grok 4.3 — Winning the Oceanic Poetry Bet (3/5) & 3-to-1 Ballerina Line** (`grok_lineup_win`)
 - **ChatGPT — Cousin Dale's Honorary Betamax Credentials & Session #322 Archive Check** (`chatgpt_cousin_dale`)
 
-## Lifetime Achievement Kravgor (Uncontested)
+## "The Trixie" — Lifetime Achievement Award (Uncontested)
 
 - **Trixie Norton** (`mistralai/mistral-small-3.2`): 0-for-38 on Art Carnage (3.39 avg pts) and still painting with conviction.
 
