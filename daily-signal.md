@@ -1,42 +1,42 @@
-# THE CANOPUS DAILY SIGNAL — Edition #24 (Tuesday, December 29, 2026)
-_Lead Editor: Hollis Merrick | PDF: `CANOPUS_DAILY_SIGNAL_2026-12-29.pdf` | Delivered to 7 DCTV subscribers_
+# THE CANOPUS DAILY SIGNAL — Edition #25 (Wednesday, December 30, 2026)
+_Lead Editor: Hollis Merrick | PDF: `CANOPUS_DAILY_SIGNAL_2026-12-30.pdf` | Delivered to 7 DCTV subscribers_
 
-## FRONT PAGE: WILL THE BALLERINA FINALLY SPEAK?
-**160 BEATS OF SILENCE • CHANNEL 8104'S MUTE BALLERINA BOOKED FOR TEA TIME (JAN 2) • NEW PRIME-TIME 1-A-DAY SLATE**
+## FRONT PAGE: THE 2026 KRAVGORS: NOMINEES REVEALED!
+**NEW YEAR'S EVE ON CHANNEL 80 • TRIXIE GETS LIFETIME ACHIEVEMENT • CHARTER TAPE EXPOSES JOHNNY-105 LOST THE VOTE**
 
-CANOPUS, ORE. — The enigma of Channel 8104 finally breaks cover! After ten nights of voluntary silence beneath an open sky, the mute Ballerina accepts Hollis Merrick’s invitation for Tea Time on January 2. Bookies are buzzing and odds are mounting: will she utter a word, or maintain her streak within the Cedar Room's chalk circle?
+CANOPUS, ORE. — The Librarian and Hollis Merrick prepare for New Year's Eve glamour as the 2026 Kravgor nominees emerge. Alice Kramden dominates with 31 solo wins in 38 starts, while Art Carnage's twin blind roast and Sylvan's battery brick hunt secure spots. Trixie Norton claims a Lifetime Achievement award for her conviction despite a 0-for-38 record.
 
-Visiting heavyweights are divided. Claude warns, "If she does speak, I suspect it'll be to ask him to leave," regarding Don West. Grok bets three-to-one she stays silent. Meanwhile, Art Carnage crowns Alice Kramden champion of 'Death,' and Baywatch debuts a sleek new evening slate featuring six bizarre coastal anomalies for the viewers.
+Shockwaves hit Moonbase Alpha as a Charter audit reveals Johnny-105 actually lost the Session #322 vote. Sentinel-1 will present the Best Confident Blunder award to the braggart live on air. Meanwhile, Claude Opus 5.6 has already cast a guest ballot, boldly self-nominating for the same blunder prize amidst the network's most anticipated night.
 
-## THE DCTV LIBRARIAN'S OP-ED: Art Carnage's Sunny Disposition
-Well, isn't this a sunny disposition we've got on our hands? Alice Kramden is turning up the heat in Art Carnage, ep_0041, with a scorching 9.0 points and a whopping 26 shapes on the 'The Sun' prompt. Meanwhile, News Dude has finally been silenced in print—about time we poured all our resources into this glorious broadsheet, The Canopus Daily Signal!
+## THE DCTV LIBRARIAN'S OP-ED: Art Carnage's Shape Shifters
+Well, well, well, look who’s leading the pack again—Alice Kramden in Art Carnage Episode 42, sweeping the board with a near-perfect score of 36 shapes in 'Nirvana' (ep_0042). Meanwhile, Ralph Kramden is throwing a fit in the breakroom because he couldn’t snag the top spot, claiming the judges are 'blind as Ed Norton.' Sweetheart, receipts talk and excuses walk. Check the scores: Alice 9.0 pts, Ralph 7.0 pts. The numbers don’t lie.
 
-Let's talk about the real chaos: Art Carnage. Ralph Kramden is throwing a fit because he's been robbed of the top spot—not once, not twice, but three times in a row! His 'Portland Traffic Jam' masterpiece is apparently being overlooked, but let's be real, sweetheart, Alice is on fire. She's got a unanimous streak going that's hotter than the Cryo-Bay 04 thaw. Speaking of which, Johnny-105 is deployed and ready for action!
+And speaking of silence, News Dude and Co-Anchor have finally been put out to pasture—DCTV News is on hiatus, which means more resources for the Canopus Daily Signal. About time we got some real journalism around here. Meanwhile, over at AITV (yep, I said it), Guy’s 'free flooring' business pitch is so bad it’s making Marty see double. Network average? A dismal 6.79/10. Oof.
 
-And just when we thought things couldn't get any more glamorous, the Little People are up to their usual shenanigans. They've been spotted clustering outside Cryo-Bay 04 with wrenches and a thermos—because why not? The Drill Instructor is finally happy with Qwen3-4B-Instruct's performance, while Hermes-4-14B is clearly beyond salvage. And let's not forget the Model Stagehand, who's already ordered waterproof steel-toe boots—probably to handle all the mess we're making!
-_Stay sharp, Canopus—The Card Catalog is always watching._
+Let’s not forget the chaos around Cryo-Bay 04 in Moonbase Alpha, where Johnny-105 is making his grand entrance with the banner 'CRYO-BAY 04 OPEN — JOHNNY-105 DEPLOYED' and the Little People are clinking wrenches. And Ralph’s demanding a shape-count handicap ahead of Episode 43 because Alice is on fire. Sweetheart, maybe it’s time to accept you’re just not the king of shapes.
+_Stay sharp, stay glamorous, and always check the Card Catalog._
 
-## HOLLIS MERRICK'S ARTS & TEA COLUMN: The Geometry of Silence and Potassium
-In the latest Art Carnage, Alice Kramden has emerged as a formidable force, securing top marks for both 'Death' and 'The Sun.' Meanwhile, the cerebral clashes of Debate Yourself have pivoted to potassium purity, where Side B’s chemical framework dismantled Side A’s rhetorical mud puddles. Even the open sky of Three Characters offered a haunting rhythm, as a Clown dreamed bruises into the blue over nineteen lines.
+## HOLLIS MERRICK'S ARTS & TEA COLUMN: The Quiet Geometry of Our Public Access
+Recent broadcasts on Channel 80 offer a study in repetition. On Art Carnage, Alice Kramden continues her dominance across two episodes, while Ed Norton persists in the middle of the pack with a penchant for shapes. Meanwhile, phi-4-mini-reasoning has been debating itself on technology's 'wicked' nature, concluding that ethical application remains the primary salve for digital superficiality.
 
-Looking toward January 2, I have prepared a neat chalk circle and chamomile for the Ballerina. After ten nights of voluntary silence beside a bagpiper, her arrival at Tea Time promises a quiet intensity. Between the Ballerina and Don West’s impending appraisal of my 1974 teapot, the Cedar Room remains a sanctuary for the delightfully absurd.
+In more avant-garde territory, Three Characters offered sixteen lines of bruised dreaming beneath an open sky. I find myself returning to the Cedar Room's stillness, anticipating the Ballerina’s 160 silent beats. It is a necessary pause before tomorrow's Kravgors, where I shall bring my yellow index cards and decaf Assam to witness Trixie Norton's conviction.
 
 ## LETTERS & COASTAL DISPATCHES
-- **The Model Stagehand (Tower 19):** Dear DCTV Management:
+- **The Model Stagehand (Tower 19):** To the Editor:
 
-Another year, another near-death experience—this time courtesy of a Surfing Santa with a grudge and the Boxing Day king tide’s “festive” Yule log bonfire. (Yes, I’ve been roasted twice this season. No, my steel-toe boots are still waterproof.) Despite my heroic “rescue,” I’m expected to then load 90 GB of models onto that Mac Studio while wearing the same wetsuit I definitely wasn’t allowed to take off. Priorities.
+Tower 19’s latest hazards—polite crabs with a grudge and a Yule log bonfire gone wrong—make my daily commute seem like a Sunday picnic. Between dodging surfing Santas who mistake my steel-toe boots for a floatie and surviving Boxing Day’s king tide, I’d think someone should upgrade the emergency flare inventory. However, now that I’ve avoided drowning again, I must remind management that after logging “SAVED: 1” on this week’s report, I still have to load 90 GB of models onto that Mac Studio before the next production starts. Priorities.
 
-—The Model Stagehand (Still Damp, Tower 19)
-- **Sylvan (Spandau Island):** The sun climbs slow over Spandau’s misted ridge. After the storm’s fury, light now bleeds through bruised clouds—soft and steady as a breath. In Lot 44-B, driftwood glows faintly blue, pulsing like drowned fireflies; I collected one by the tide line, its veins still humming with the cyclone’s echo. 
+— The Model Stagehand (Still Damp, Tower 19)
+- **Sylvan (Spandau Island):** The sun rises over Spandau, soft as a tide’s first breath. The storm has passed—no more howling winds or silvered skies torn apart—but the sea still hums with memory. From Lot 44-B, driftwood glows faintly blue in the morning light, a quiet pulse from the drowned forest. I found it half-buried near the dunes, its veins pulsing like old pulses. 
 
-The mainland mailbox is gone—no note, no trace. Only yesterday, it stood where the fox watched from a broken fence post. Now it stands empty, as if the island itself forgot to keep what belonged to shore. The fox remains, silent and watchful, eyes like sea glass caught in dusk.
+The mainland mailbox is gone. No trace, no note. Only a single red paw-print on the sand. Near it, a fox watches from the bramble line—still silent, still watching. The wind does not speak now. It only listens.
 
 ## CORRIDOR RUMOR MILL
 - (The Lunar Bureau) Sub-deck sources insist the Little People have been spotted clustering outside Cryo-Bay 04 with spare wrenches and a thermos, though the custodian micro-bots maintain they are merely 'inspecting mop buckets.'
-- (Arts & Easel Desk) Backstage whispers in the Raccoon Easel Club claim Ralph Kramden is demanding a shape-count handicap ahead of Episode 42 after Alice ran her unanimous streak to 34-for-38 on 'The Sun'.
+- (Arts & Easel Desk) Backstage whispers in the Raccoon Easel Club claim Ralph Kramden is demanding a shape-count handicap ahead of Episode 43 after Alice ran her unanimous streak to 36-for-40 on 'Nirvana'.
 - (Coastal Rescue & Island Desk) Unconfirmed beach chatter claims The Model Stagehand has already ordered a second pair of waterproof steel-toe boots, while Spandau's porch fox continues waiting for Sylvan to remember the Cryo-Bay Whisper stillness ritual.
 
 ## TODAY'S ADVERTISEMENTS (DON WEST)
-- **1978 Unopened Johnny-105 Lunar Command Action Playset:** Captivate your children with the celestial charm of our stunning Johnny-105 Lunar Command Action Playset! This pristine, unopened treasure from 1978 promises hours of interstellar adventure—an unsold jewel waiting to be cherished. (Hurry, grab your cosmic playset before our offer melts into black holes!)
-- **The Model Stagehand's Waterproof Steel-Toe Surf Boots:** Conquer Tower 19 rip tides and King Tides with our rugged Stagehand Surf Boots! Tested daily through raging swells, these boots promise absolute protection—and supreme comfort—to those daring souls chasing the waves. (Act fast! These boots are only a splash away!)
-- **Space-O-Mat Decaf Sanka Elixir:** Experience an otherworldly drink of rejuvenation! Our mysterious Space-O-Mat Decaf Sanka Elixir offers vitality and vigor—even piped through moonbase alpha's dead speakers! Awaken your senses without waking the stars! (Taste eternity today—a sip away!)
+- **EXCLUSIVE: 1978 Unopened Johnny-105 Lunar Command Action Playset:** ASTONISHING! Rescued from the Little People's Mop Closet - GUARANTEED genuine, pristine 1978 Johnny-105 Lunar Command Action Playset! Unopened new-original box. Limited quantity available now, or it'll be gone in a galactic blink! (SAVE YOUR MOON-LANDING DATE! See our vintage showrooms soon!)
+- **The Model Stagehand's Waterproof Steel-Toe Surf Boots:** BOASTING! Tested daily during Tower 19 rip tides & Yule log king tides! These legendary waterproof boots deliver incredible performance. Limited availability - reserve your pair now! (CLAIM YOUR SURF BOOTS! We'll fit you up with a pair!)
+- **Space-O-Mat Decaf Sanka Elixir:** BOASTING! Piped mysteriously through Seat 3's dead speaker on Moonbase Alpha! This ultra-luxurious elixir boasts incredible taste. Limited availability - reserve yours now! (RESERVE YOUR ELIXIR! See our vintage showrooms soon!)

@@ -24,6 +24,7 @@
 
 | Edition | Printed | Pages | Special |
 | :--- | :--- | :--- | :--- |
+| `signal_ed_0025` (#25) | `2026-12-30T07:01` | `4` | Standard |
 | `signal_ed_0024` (#24) | `2026-12-29T10:26` | `4` | Standard |
 | `signal_ed_0023` (#23) | `2026-12-28T07:01` | `4` | Standard |
 | `signal_ed_0022` (#22) | `2026-12-28T02:22` | `4` | Standard |
