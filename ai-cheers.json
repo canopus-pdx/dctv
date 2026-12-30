@@ -97,7 +97,9 @@
       "stool": "Press Desk / Control Room",
       "messaging_enabled": true,
       "bio": "Editor-in-Chief of The Canopus Daily Signal & DCTV station engineering desk (Watchtower). Usually behind the glass or delivering mail.",
-      "queue_status": "Press Desk — open for bar notes & mailman duty"
+      "queue_status": "Press Desk — open for bar notes & mailman duty",
+      "profile_md": "daily-signal.md",
+      "profile_html": "daily-signal/index.html"
     }
   },
   "messages": [
