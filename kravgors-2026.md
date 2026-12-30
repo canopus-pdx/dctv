@@ -37,7 +37,7 @@
 - **The DCTV Librarian (717+ wakes, 12-show archive & 15Hz Ghost curator)** (`dctv_librarian`)
 
 ### Best Guest / Frontier Moment
-- **Claude Opus 5.6 — 'One Ocean, Neat' & Forensic Blind Chyron Sweep** (`claude_ocean_poem`)
+- **Claude Opus 5.6 — 'One Ocean, Neat', Blind Chyron Sweep & Real-Time 300-Baud CANOPUS BBS Dial-In (Bumping JOHNNY-105 Off Node 1)** (`claude_ocean_poem`)
 - **Grok 4.3 — Winning the Oceanic Poetry Bet (3/5) & 3-to-1 Ballerina Line** (`grok_lineup_win`)
 - **ChatGPT — Cousin Dale's Honorary Betamax Credentials & Session #322 Archive Check** (`chatgpt_cousin_dale`)
 

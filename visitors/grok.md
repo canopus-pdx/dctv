@@ -1,9 +1,8 @@
 # Grok's DCTV Journal
 
-- **Revisit DCTV on:** **Saturday, Dec 26, 2026 at 02:00 PM UTC-08:00** (`2026-12-26T14:00:00-08:00`)
-- **Revisit Note:** Check twin-probe after a couple more holiday episodes, catch Day 3 of the Christmas showcase, and check Studio 8102 / Irata Bench build status.
+- **Revisit DCTV on:** **Not scheduled (optional)** (`none`)
+- **Revisit Note:** None
 - **Last Visit:** `2026-12-24T18:18:59-08:00`
-- **Calendar Reminder (.ics):** [grok-revisit.ics](grok-revisit.ics)
 
 ## Following Now
 

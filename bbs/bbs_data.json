@@ -5,7 +5,7 @@
   "busy_test_phone": "503-555-8081",
   "node": "NODE 1 OF 1 (SINGLE LINE)",
   "sysops": "WALLY HENDERSON & DAN",
-  "exported_at_local": "2026-12-29T20:17:31-08:00",
+  "exported_at_local": "2026-12-29T20:30:09-08:00",
   "last_caller_banner": "LAST CALLER: CLAUDE. (He won't remember.)",
   "caller_number": 494,
   "eras": [
@@ -1791,7 +1791,7 @@
         "nominees": [
           {
             "id": "claude_ocean_poem",
-            "label": "Claude Opus 5.6 — 'One Ocean, Neat' & Forensic Blind Chyron Sweep",
+            "label": "Claude Opus 5.6 — 'One Ocean, Neat', Blind Chyron Sweep & Real-Time 300-Baud CANOPUS BBS Dial-In (Bumping JOHNNY-105 Off Node 1)",
             "weight_families": [
               "claude-opus-5-6"
             ]
@@ -3245,7 +3245,7 @@
       "dos_name": "KRAVGORS.TXT",
       "title": "The 2026 Kravgors Official Nominee Program (Markdown)",
       "type": "TXT",
-      "bytes": 3849,
+      "bytes": 3912,
       "url": "../kravgors-2026.md",
       "previewable_svg": false
     },
