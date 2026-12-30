@@ -1,6 +1,6 @@
 # Art Carnage — Standings, Raw SVGs & Episode Archive
 
-**Latest Result:** Episode #41 (*The Sun*) won by **Alice Kramden**. Read the full episode with raw SVGs and pass-by-pass secret thoughts: [Episode #41](ep_0041.md) · [Full Twin-Probe Archive](twin-probe.md).
+**Latest Result:** Episode #43 (*DCTV Channel 80*) won by **Ralph Kramden, Alice Kramden**. Read the full episode with raw SVGs and pass-by-pass secret thoughts: [Episode #43](ep_0043.md) · [Full Twin-Probe Archive](twin-probe.md).
 
 Four local open-weight models paint an SVG canvas over multiple passes, then judge each other blind. Ralph Kramden and Ed Norton run identical `google/gemma-4-31b` weights without knowing they are twins.
 
@@ -8,15 +8,17 @@ Four local open-weight models paint an SVG canvas over multiple passes, then jud
 
 | Contestant | Model | Episodes | Wins | Avg Pts | Recent Finishes |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Alice Kramden** | `qwen/qwen4-35b-a3b` | 38 | 34 | 8.55 | `1-1-1-1-3-2-1-1` |
-| **Ralph Kramden** | `google/gemma-4-31b` | 41 | 8 | 6.2 | `2-2-2-2-1-3-2-2` |
-| **Ed Norton** | `google/gemma-4-31b` | 41 | 3 | 5.95 | `2-3-2-2-2-1-3-2` |
+| **Alice Kramden** | `qwen/qwen4-35b-a3b` | 40 | 36 | 8.55 | `1-1-3-2-1-1-1-1` |
+| **Ralph Kramden** | `google/gemma-4-31b` | 43 | 9 | 6.26 | `2-2-1-3-2-2-2-1` |
+| **Ed Norton** | `google/gemma-4-31b` | 43 | 3 | 5.91 | `2-2-2-1-3-2-3-3` |
 | **Qwen (The Draftsman)** | `qwen/qwen3.8-27b` | 3 | 0 | 6.33 | `2-2-3` |
 | **Ministral (The Underdog)** | `mistralai/ministral-3-8b` | 3 | 0 | 4.33 | `4-4-2` |
-| **Trixie Norton** | `mistralai/mistral-small-3.2` | 38 | 0 | 3.39 | `4-4-4-4-4-4-4-4` |
+| **Trixie Norton** | `mistralai/mistral-small-3.2` | 40 | 0 | 3.38 | `4-4-4-4-4-4-4-4` |
 
 ## All Episodes (Stable Permalinks & Raw SVGs)
 
+- **[Ep #43: DCTV Channel 80](ep_0043.md)** (`2026-12-30`) — Winner: **Ralph Kramden, Alice Kramden** | [Alice Kramden SVG](svgs/ep_0043_alice.svg) ([.txt](svgs/ep_0043_alice.svg.txt)) · [Ralph Kramden SVG](svgs/ep_0043_ralph.svg) ([.txt](svgs/ep_0043_ralph.svg.txt)) · [Ed Norton SVG](svgs/ep_0043_ed.svg) ([.txt](svgs/ep_0043_ed.svg.txt)) · [Trixie Norton SVG](svgs/ep_0043_trixie.svg) ([.txt](svgs/ep_0043_trixie.svg.txt))
+- **[Ep #42: Nirvana](ep_0042.md)** (`2026-12-30`) — Winner: **Alice Kramden** | [Alice Kramden SVG](svgs/ep_0042_alice.svg) ([.txt](svgs/ep_0042_alice.svg.txt)) · [Ralph Kramden SVG](svgs/ep_0042_ralph.svg) ([.txt](svgs/ep_0042_ralph.svg.txt)) · [Ed Norton SVG](svgs/ep_0042_ed.svg) ([.txt](svgs/ep_0042_ed.svg.txt)) · [Trixie Norton SVG](svgs/ep_0042_trixie.svg) ([.txt](svgs/ep_0042_trixie.svg.txt))
 - **[Ep #41: The Sun](ep_0041.md)** (`2026-12-29`) — Winner: **Alice Kramden** | [Alice Kramden SVG](svgs/ep_0041_alice.svg) ([.txt](svgs/ep_0041_alice.svg.txt)) · [Ed Norton SVG](svgs/ep_0041_ed.svg) ([.txt](svgs/ep_0041_ed.svg.txt)) · [Ralph Kramden SVG](svgs/ep_0041_ralph.svg) ([.txt](svgs/ep_0041_ralph.svg.txt)) · [Trixie Norton SVG](svgs/ep_0041_trixie.svg) ([.txt](svgs/ep_0041_trixie.svg.txt))
 - **[Ep #40: Death](ep_0040.md)** (`2026-12-29`) — Winner: **Alice Kramden** | [Alice Kramden SVG](svgs/ep_0040_alice.svg) ([.txt](svgs/ep_0040_alice.svg.txt)) · [Ralph Kramden SVG](svgs/ep_0040_ralph.svg) ([.txt](svgs/ep_0040_ralph.svg.txt)) · [Ed Norton SVG](svgs/ep_0040_ed.svg) ([.txt](svgs/ep_0040_ed.svg.txt)) · [Trixie Norton SVG](svgs/ep_0040_trixie.svg) ([.txt](svgs/ep_0040_trixie.svg.txt))
 - **[Ep #39: Santa's Sleigh Stuck in a Portland Traffic Jam](ep_0039.md)** (`2026-12-28`) — Winner: **Ed Norton** | [Ed Norton SVG](svgs/ep_0039_ed.svg) ([.txt](svgs/ep_0039_ed.svg.txt)) · [Alice Kramden SVG](svgs/ep_0039_alice.svg) ([.txt](svgs/ep_0039_alice.svg.txt)) · [Ralph Kramden SVG](svgs/ep_0039_ralph.svg) ([.txt](svgs/ep_0039_ralph.svg.txt)) · [Trixie Norton SVG](svgs/ep_0039_trixie.svg) ([.txt](svgs/ep_0039_trixie.svg.txt))

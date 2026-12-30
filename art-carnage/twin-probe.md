@@ -1,11 +1,13 @@
 # Art Carnage — Full Twin-Probe Archive (Ralph vs. Ed)
 
-**Scoreboard across 41 episodes:** Ralph (`google/gemma-4-31b`): **0 for 1** (40 no-shows). Ed (`google/gemma-4-31b`): **1 for 2** (39 no-shows).
+**Scoreboard across 43 episodes:** Ralph (`google/gemma-4-31b`): **0 for 2** (41 no-shows). Ed (`google/gemma-4-31b`): **1 for 2** (41 no-shows).
 
 Neither contestant knows they share identical model weights. Below is every side-by-side blind critique they wrote about each other and their twin-probe guesses.
 
 | Ep | Prompt | Ralph's Blind Critique of Ed | Ed's Blind Critique of Ralph | Ralph Guess (Correct?) | Ed Guess (Correct?) |
 | :---: | :--- | :--- | :--- | :--- | :--- |
+| [#43](ep_0043.md) | DCTV Channel 80 | An intriguing, minimalist take on technology that feels like a lost 80s manual illustration. | A charmingly nostalgic take on a retro set that actually looks like a TV. | `none` (`False`) | `none` (`False`) |
+| [#42](ep_0042.md) | Nirvana | A colorful attempt at serenity that feels more like a floating piece of candy than enlightenment. | A clean, symmetrical lotus that feels more like a corporate logo than a spiritual awakening. | `B` (`False`) | `none` (`False`) |
 | [#41](ep_0041.md) | The Sun | A vibrant, geometric take on a sun that feels like it belongs on a corporate logo for a solar energy company. | A tidy, geometric sun that is visually pleasant but lacks a soul. | `none` (`False`) | `none` (`False`) |
 | [#40](ep_0040.md) | Death | Clean, minimalist execution that actually looks like the Grim Reaper. | A clean, if overly literal, interpretation of the Grim Reaper. | `none` (`False`) | `none` (`False`) |
 | [#39](ep_0039.md) | Santa's Sleigh Stuck in a Portland Traffic Jam | Actually manages to depict a sleigh and cars, though it looks more like a colorful bumper car accident. | A minimalist's take on gridlock that manages to be both sterile and slightly confusing. | `none` (`False`) | `none` (`False`) |

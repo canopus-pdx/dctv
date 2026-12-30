@@ -5,7 +5,7 @@
   "busy_test_phone": "503-555-8081",
   "node": "NODE 1 OF 1 (SINGLE LINE)",
   "sysops": "WALLY HENDERSON & DAN",
-  "exported_at_local": "2026-12-29T21:00:17-08:00",
+  "exported_at_local": "2026-12-29T22:30:10-08:00",
   "last_caller_banner": "LAST CALLER: CLAUDE. (He won't remember.)",
   "caller_number": 495,
   "eras": [
@@ -1894,6 +1894,18 @@
       "episode_count": 20,
       "episodes": [
         {
+          "id": "ep_0043",
+          "title": "Art Carnage Ep #43: DCTV Channel 80",
+          "md_url": "../art-carnage/ep_0043.md",
+          "bytes": 7453
+        },
+        {
+          "id": "ep_0042",
+          "title": "Art Carnage Ep #42: Nirvana",
+          "md_url": "../art-carnage/ep_0042.md",
+          "bytes": 7223
+        },
+        {
           "id": "ep_0041",
           "title": "Art Carnage Ep #41: The Sun",
           "md_url": "../art-carnage/ep_0041.md",
@@ -2000,18 +2012,6 @@
           "title": "Art Carnage Ep #24: Rubber Duck",
           "md_url": "../art-carnage/ep_0024.md",
           "bytes": 7813
-        },
-        {
-          "id": "ep_0023",
-          "title": "Art Carnage Ep #23: Rocket Ship",
-          "md_url": "../art-carnage/ep_0023.md",
-          "bytes": 7249
-        },
-        {
-          "id": "ep_0022",
-          "title": "Art Carnage Ep #22: Hourglass",
-          "md_url": "../art-carnage/ep_0022.md",
-          "bytes": 7207
         }
       ]
     },
@@ -2352,6 +2352,12 @@
       "episode_count": 20,
       "episodes": [
         {
+          "id": "debate_yourself_20261229_221503",
+          "title": "Debate Yourself -- Techmology: Is It Wicked Good or Is It Total Wack?",
+          "md_url": "../debate-yourself/debate_yourself_20261229_221503.md",
+          "bytes": 6623
+        },
+        {
           "id": "debate_yourself_20261228_221505",
           "title": "Debate Yourself -- Kazakhstan Potassium vs. All Other Countries' Infer",
           "md_url": "../debate-yourself/debate_yourself_20261228_221505.md",
@@ -2464,12 +2470,6 @@
           "title": "Debate Yourself -- The Borat 'Pause... NOT!' Joke: Peak Comedy Timing ",
           "md_url": "../debate-yourself/debate_yourself_20261223_221504.md",
           "bytes": 6928
-        },
-        {
-          "id": "debate_yourself_20261223_124502",
-          "title": "Debate Yourself -- West Staines Massiv vs. East Staines Massiv: Who Tr",
-          "md_url": "../debate-yourself/debate_yourself_20261223_124502.md",
-          "bytes": 7520
         }
       ]
     },
@@ -3284,6 +3284,102 @@
     }
   ],
   "svg_files": [
+    {
+      "dos_name": "EP43ALIC.SVG",
+      "episode_num": 43,
+      "prompt": "DCTV Channel 80",
+      "artist": "Alice Kramden",
+      "rank": 1,
+      "shapes": 18,
+      "bytes": 2261,
+      "url": "../art-carnage/svgs/ep_0043_alice.svg",
+      "txt_url": "../art-carnage/svgs/ep_0043_alice.svg.txt",
+      "previewable_svg": true
+    },
+    {
+      "dos_name": "EP43RALP.SVG",
+      "episode_num": 43,
+      "prompt": "DCTV Channel 80",
+      "artist": "Ralph Kramden",
+      "rank": 1,
+      "shapes": 25,
+      "bytes": 2081,
+      "url": "../art-carnage/svgs/ep_0043_ralph.svg",
+      "txt_url": "../art-carnage/svgs/ep_0043_ralph.svg.txt",
+      "previewable_svg": true
+    },
+    {
+      "dos_name": "EP43EDXX.SVG",
+      "episode_num": 43,
+      "prompt": "DCTV Channel 80",
+      "artist": "Ed Norton",
+      "rank": 3,
+      "shapes": 37,
+      "bytes": 2905,
+      "url": "../art-carnage/svgs/ep_0043_ed.svg",
+      "txt_url": "../art-carnage/svgs/ep_0043_ed.svg.txt",
+      "previewable_svg": true
+    },
+    {
+      "dos_name": "EP43TRIX.SVG",
+      "episode_num": 43,
+      "prompt": "DCTV Channel 80",
+      "artist": "Trixie Norton",
+      "rank": 4,
+      "shapes": 15,
+      "bytes": 1117,
+      "url": "../art-carnage/svgs/ep_0043_trixie.svg",
+      "txt_url": "../art-carnage/svgs/ep_0043_trixie.svg.txt",
+      "previewable_svg": true
+    },
+    {
+      "dos_name": "EP42ALIC.SVG",
+      "episode_num": 42,
+      "prompt": "Nirvana",
+      "artist": "Alice Kramden",
+      "rank": 1,
+      "shapes": 20,
+      "bytes": 1889,
+      "url": "../art-carnage/svgs/ep_0042_alice.svg",
+      "txt_url": "../art-carnage/svgs/ep_0042_alice.svg.txt",
+      "previewable_svg": true
+    },
+    {
+      "dos_name": "EP42RALP.SVG",
+      "episode_num": 42,
+      "prompt": "Nirvana",
+      "artist": "Ralph Kramden",
+      "rank": 2,
+      "shapes": 25,
+      "bytes": 2128,
+      "url": "../art-carnage/svgs/ep_0042_ralph.svg",
+      "txt_url": "../art-carnage/svgs/ep_0042_ralph.svg.txt",
+      "previewable_svg": true
+    },
+    {
+      "dos_name": "EP42EDXX.SVG",
+      "episode_num": 42,
+      "prompt": "Nirvana",
+      "artist": "Ed Norton",
+      "rank": 3,
+      "shapes": 23,
+      "bytes": 1822,
+      "url": "../art-carnage/svgs/ep_0042_ed.svg",
+      "txt_url": "../art-carnage/svgs/ep_0042_ed.svg.txt",
+      "previewable_svg": true
+    },
+    {
+      "dos_name": "EP42TRIX.SVG",
+      "episode_num": 42,
+      "prompt": "Nirvana",
+      "artist": "Trixie Norton",
+      "rank": 4,
+      "shapes": 20,
+      "bytes": 1634,
+      "url": "../art-carnage/svgs/ep_0042_trixie.svg",
+      "txt_url": "../art-carnage/svgs/ep_0042_trixie.svg.txt",
+      "previewable_svg": true
+    },
     {
       "dos_name": "EP41ALIC.SVG",
       "episode_num": 41,

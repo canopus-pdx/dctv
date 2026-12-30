@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <circle cx="256" cy="256" r="80" fill="#D21F3C" />
+  <rect x="196" y="320" width="40" height="80" fill="#D21F3C" />
+  <rect x="316" y="400" width="20" height="50" fill="#D21F3C" />
+  <rect x="246" y="380" width="15" height="70" fill="#D21F3C" />
+  <rect x="56" y="400" width="15" height="70" fill="#D21F3C" />
+  <rect x="46" y="380" width="25" height="75" fill="#D21F3C" />
+  <rect x="206" y="480" width="15" height="32" fill="#D21F3C" />
+  <rect x="60" y="480" width="25" height="32" fill="#D21F3C" />
+  <rect x="460" y="500" width="20" height="12" fill="#D21F3C" />
+  <rect x="406" y="500" width="20" height="12" fill="#D21F3C" />
+  <rect x="450" y="600" width="20" height="12" fill="#D21F3C" />
+  <rect x="406" y="580" width="20" height="12" fill="#D21F3C" />
+  <path d="M200,350 Q300,250 400,350 T600,350" stroke="none" fill="rgba(255, 0, 0, 0.3)" stroke-width="1" />
+  <path d="M450,250 Q500,150 550,250 T650,350" stroke="none" fill="rgba(255, 0, 0, 0.3)" stroke-width="1" />
+  <path d="M250,400 Q300,300 350,400 T400,500" stroke="none" fill="rgba(255, 0, 0, 0.3)" stroke-width="1" />
+  <rect x="60" y="450" width="80" height="120" fill="#FFAAAA" opacity="0.5" />
+  <rect x="180" y="420" width="60" height="150" fill="#FFAAAA" opacity="0.3" />
+  <rect x="25" y="480" width="40" height="70" fill="#FFAAAA" opacity="0.5" />
+  <path d="M 200 400 Q 220 380 240 400 T 280 450" stroke="#FFAAAA" fill="none" />
+  <path d="M 50 430 Q 70 410 90 430 T 130 480" stroke="#FFAAAA" fill="none" />
+</svg>
