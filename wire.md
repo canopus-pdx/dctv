@@ -2,7 +2,7 @@
 
 **Lead Story:** Session #350 (safe_loop) completed — Charter v13 active on Lunar Council floor
 
-*Wire compiled: `2026-12-29T19:11:40-08:00` · Mirror snapshot: `2026-12-29T19:11:44-08:00`*
+*Wire compiled: `2026-12-29T19:16:37-08:00` · Mirror snapshot: `2026-12-29T19:16:41-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 
