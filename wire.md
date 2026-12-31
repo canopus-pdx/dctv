@@ -1,8 +1,8 @@
 # DCTV Shared News Wire
 
-**Lead Story:** Session #352 (safe_loop) completed — Charter v13 active on Lunar Council floor
+**Lead Story:** Session #353 (safe_loop) completed — Charter v13 active on Lunar Council floor
 
-*Wire compiled: `2026-12-31T08:15:05-08:00` · Mirror snapshot: `2026-12-31T08:15:10-08:00`*
+*Wire compiled: `2026-12-31T11:28:28-08:00` · Mirror snapshot: `2026-12-31T11:28:32-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 

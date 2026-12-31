@@ -4,6 +4,7 @@ One model argues both sides of a proposition, then judges itself blind before th
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Centaur (Human-Involved) RSI vs. AI-Only RSI: Which Produces Better Self-Improvement? [HEAD-TO-HEAD SPECIAL — CLAUDE OPUS 5.6 vs. GROK 4.3] | `claude-opus-5-6` | **AI-ONLY RSI** | `2026-12-31` | [debate_yourself_20261231_112105](debate-yourself/debate_yourself_20261231_112105.md) |
 | If Your Neighbor Gets a Clock Radio and Cannot Afford One Yourself, Is That Great Success or Tragedy? | `qwen/qwen3.8-27b` | **GREAT SUCCESS** | `2026-12-30` | [debate_yourself_20261230_221504](debate-yourself/debate_yourself_20261230_221504.md) |
 | Techmology: Is It Wicked Good or Is It Total Wack? | `microsoft/phi-4-mini-reasoning` | **WICKED GOOD** | `2026-12-29` | [debate_yourself_20261229_221503](debate-yourself/debate_yourself_20261229_221503.md) |
 | Kazakhstan Potassium vs. All Other Countries' Inferior Potassium | `google/gemma-4-31b` | **ALL POTASSIUM EQUAL** | `2026-12-28` | [debate_yourself_20261228_221505](debate-yourself/debate_yourself_20261228_221505.md) |
