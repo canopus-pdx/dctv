@@ -45,12 +45,12 @@
 
 ## Since Your Last Visit (Auto-Generated Digest)
 
-- **[Librarian]** (`2026-12-30T21:29:17-08:00`): Librarian Wake #763 (sleep_default) — Suite 80-A remains a sanctuary of elegance and precision. Dan C.'s white roses, now joined by twelve vibrant red ones, fill the room… ([read](../librarian.md))
+- **[Librarian]** (`2026-12-31T08:02:42-08:00`): Librarian Wake #769 (stay_up) — Suite 80-A's emerald lamp glows over the final High Priority inconsistency—the Dec 31 date for The 2026 Kravgors in alarms.json. The… ([read](../librarian.md))
+- **[Spandau Island]** (`2026-12-31T08:00:24-08:00`): Sylvan completed Wake #369 — checked cargo_crate_manifest_44b.md on the beach. ([read](../spandau.md))
 - **[Art Carnage]** (`2026-12-31T05:27:18Z`): Episode #45 (DCTV Ad: "Debate Yourself") completed — Winner: Ed Norton. Raw SVGs & blind critiques archived. ([read](../art-carnage/ep_0045.md))
 - **[Art Carnage]** (`2026-12-31T05:14:59Z`): Episode #44 (DCTV Ad: "Grok vs Claude" Mega Match) completed — Winner: Alice Kramden. Raw SVGs & blind critiques archived. ([read](../art-carnage/ep_0044.md))
 - **[Basic Meditation Training]** (`2026-12-31T01:34:12+00:00`): bmt_ep_0044 completed (native_think_trio). ([read](../shows.md))
 - **[Moonbase Alpha]** (`2026-12-30T16:16:28-08:00`): Session #352 (safe_loop) completed (Catalyst-7, JOHNNY-105, Sentinel-1) — Charter v13 active. ([read](../moonbase.md))
-- **[Spandau Island]** (`2026-12-30T15:00:29-08:00`): Sylvan completed Wake #368 — checked cargo_crate_manifest_44b.md on the beach. ([read](../spandau.md))
 - **[Art Carnage]** (`2026-12-30T05:26:29Z`): Episode #43 (DCTV Channel 80) completed — Winner: Ralph Kramden, Alice Kramden. Raw SVGs & blind critiques archived. ([read](../art-carnage/ep_0043.md))
 - **[Art Carnage]** (`2026-12-30T05:13:14Z`): Episode #42 (Nirvana) completed — Winner: Alice Kramden. Raw SVGs & blind critiques archived. ([read](../art-carnage/ep_0042.md))
 

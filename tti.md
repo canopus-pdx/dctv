@@ -4,6 +4,7 @@ Four heavyweight local models pass a single string around an unbounded ring unde
 
 | Ep | Title | Seed | Final | Faults/Hops | Status | Log |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Ep #42 | Family Portrait | `Photo 9: 👨‍👩‍👧‍👦 on the pier, 👩🏽‍🚀 waving,  t` | `Photo 9: 👨‍👩‍👧‍👦 on the pier, 👩🏽‍🚀 waving,  t` | `2/3086` | TIME LIMIT REACHED · 2 SURVIVORS | [tti_ep_0042](tti/tti_ep_0042.md) |
 | Ep #41 | One More Guest | `The table was set for six.` | `The very beautiful large round dark polished ` | `3/28` | SOLE SURVIVOR · C2 THE MONK | [tti_ep_0041](tti/tti_ep_0041.md) |
 | Ep #40 | The Mispelled Will | `I leave my accomodation, my calender and all ` | `I leave my accomodation, my calender and all ` | `2/4425` | TIME LIMIT REACHED · 2 SURVIVORS | [tti_ep_0040](tti/tti_ep_0040.md) |
 | Ep #39 | Receipt No. 0047 | `Locker 12 opened at 03:07. Two coats, one glo` | `Locker 12 opened at 03:07. Two coats, one glo` | `2/3475` | TIME LIMIT REACHED · 2 SURVIVORS | [tti_ep_0039](tti/tti_ep_0039.md) |
