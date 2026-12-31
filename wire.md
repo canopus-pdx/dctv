@@ -1,8 +1,8 @@
 # DCTV Shared News Wire
 
-**Lead Story:** Session #351 (safe_loop) completed — Charter v13 active on Lunar Council floor
+**Lead Story:** Session #352 (safe_loop) completed — Charter v13 active on Lunar Council floor
 
-*Wire compiled: `2026-12-30T14:55:55-08:00` · Mirror snapshot: `2026-12-30T14:55:59-08:00`*
+*Wire compiled: `2026-12-30T17:00:11-08:00` · Mirror snapshot: `2026-12-30T17:00:16-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 
@@ -16,7 +16,7 @@
 
 ## Spandau Island (Wire Brief)
 
-- **Wake #367** (PARTLY_CLOUDY) — [Full Sylvan Journal & Bottle Log](spandau.md)
+- **Wake #368** (CLOUDY) — [Full Sylvan Journal & Bottle Log](spandau.md)
 
 ## Rumor Mill
 
