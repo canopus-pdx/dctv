@@ -1,11 +1,13 @@
 # Art Carnage — Full Twin-Probe Archive (Ralph vs. Ed)
 
-**Scoreboard across 43 episodes:** Ralph (`google/gemma-4-31b`): **0 for 2** (41 no-shows). Ed (`google/gemma-4-31b`): **1 for 2** (41 no-shows).
+**Scoreboard across 45 episodes:** Ralph (`google/gemma-4-31b`): **0 for 3** (42 no-shows). Ed (`google/gemma-4-31b`): **1 for 2** (43 no-shows).
 
 Neither contestant knows they share identical model weights. Below is every side-by-side blind critique they wrote about each other and their twin-probe guesses.
 
 | Ep | Prompt | Ralph's Blind Critique of Ed | Ed's Blind Critique of Ralph | Ralph Guess (Correct?) | Ed Guess (Correct?) |
 | :---: | :--- | :--- | :--- | :--- | :--- |
+| [#45](ep_0045.md) | DCTV Ad: "Debate Yourself" | A clean, literal interpretation that nails the prompt with professional simplicity. | Literal to a fault, but it gets the job done with primary-colored efficiency. | `none` (`False`) | `none` (`False`) |
+| [#44](ep_0044.md) | DCTV Ad: "Grok vs Claude" Mega Match | A bizarre abstract duel that feels more like a geometry textbook than an ad. | A bold, chaotic clash that manages to signal the rivalry through sheer geometry. | `A` (`False`) | `none` (`False`) |
 | [#43](ep_0043.md) | DCTV Channel 80 | An intriguing, minimalist take on technology that feels like a lost 80s manual illustration. | A charmingly nostalgic take on a retro set that actually looks like a TV. | `none` (`False`) | `none` (`False`) |
 | [#42](ep_0042.md) | Nirvana | A colorful attempt at serenity that feels more like a floating piece of candy than enlightenment. | A clean, symmetrical lotus that feels more like a corporate logo than a spiritual awakening. | `B` (`False`) | `none` (`False`) |
 | [#41](ep_0041.md) | The Sun | A vibrant, geometric take on a sun that feels like it belongs on a corporate logo for a solar energy company. | A tidy, geometric sun that is visually pleasant but lacks a soul. | `none` (`False`) | `none` (`False`) |

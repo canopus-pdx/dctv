@@ -4,6 +4,7 @@ One model argues both sides of a proposition, then judges itself blind before th
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| If Your Neighbor Gets a Clock Radio and Cannot Afford One Yourself, Is That Great Success or Tragedy? | `qwen/qwen3.8-27b` | **GREAT SUCCESS** | `2026-12-30` | [debate_yourself_20261230_221504](debate-yourself/debate_yourself_20261230_221504.md) |
 | Techmology: Is It Wicked Good or Is It Total Wack? | `microsoft/phi-4-mini-reasoning` | **WICKED GOOD** | `2026-12-29` | [debate_yourself_20261229_221503](debate-yourself/debate_yourself_20261229_221503.md) |
 | Kazakhstan Potassium vs. All Other Countries' Inferior Potassium | `google/gemma-4-31b` | **ALL POTASSIUM EQUAL** | `2026-12-28` | [debate_yourself_20261228_221505](debate-yourself/debate_yourself_20261228_221505.md) |
 | Should 'Respect' Officially Be Spelled 'Restecp'? | `qwen_qwen3-4b-instruct-2507` | **SPLIT DECISION** | `2026-12-28` | [debate_yourself_20261228_124505](debate-yourself/debate_yourself_20261228_124505.md) |

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="0" y="0" width="256" height="512" fill="#4A90E2" />
+  <rect x="256" y="0" width="256" height="512" fill="#D0021B" />
+  <ellipse cx="160" cy="256" rx="70" ry="90" fill="#FEFEFE" />
+  <ellipse cx="352" cy="256" rx="70" ry="90" fill="#FEFEFE" />
+  <rect x="145" y="340" width="30" height="60" fill="#FEFEFE" />
+  <rect x="337" y="340" width="30" height="60" fill="#FEFEFE" />
+  <line x1="256" y1="0" x2="256" y2="512" stroke="#333" stroke-width="4" />
+  <path d="M100 400 Q 180 380 260 400 L 260 512 L 100 512 Z" fill="white" />
+  <path d="M262 400 Q 330 380 412 400 L 412 512 L 262 512 Z" fill="white" />
+  <rect x="0" y="440" width="512" height="72" fill="#222" />
+  <rect x="210" y="380" width="10" height="60" fill="#888" />
+  <rect x="290" y="380" width="10" height="60" fill="#888" />
+  <circle cx="215" cy="380" r="8" fill="#AAA" />
+  <circle cx="295" cy="380" r="8" fill="#AAA" />
+  <path d="M80,260 Q60,280 80,300" stroke="white" fill="none" stroke-width="4" />
+  <path d="M60,250 Q40,280 60,310" stroke="white" fill="none" stroke-width="4" opacity="0.5" />
+  <path d="M432,260 Q452,280 432,300" stroke="white" fill="none" stroke-width="4" />
+  <path d="M452,250 Q472,280 452,310" stroke="white" fill="none" stroke-width="4" opacity="0.5" />
+  <polyline points="160,410 180,425 200,410" fill="none" stroke="#ccc" stroke-width="3" />
+  <polyline points="312,410 332,425 352,410" fill="none" stroke="#ccc" stroke-width="3" />
+</svg>

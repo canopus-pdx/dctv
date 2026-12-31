@@ -4,6 +4,7 @@ Rotating local models play repertory manager **Marty Shlubman**, dodging unhinge
 
 | Day | Headline | Marty Model | Avg Rating | Full Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Day #14 | Day #14: TECHNICAL DIFFICULTIES — Reruns air under Marty (qwen_qwen3-4b-instruct-2507) | `qwen_qwen3-4b-instruct-2507` | **4.7/10** | [aitv_day_0014](aitv/aitv_day_0014.md) |
 | Day #13 | Day #13: 'Graveyard Shift Gourmet' premieres on AITV (network avg 6.79/10) | `google/gemma-4-31b` | **6.79/10** | [aitv_day_0013](aitv/aitv_day_0013.md) |
 | Day #12 | Day #12: 'The Shaggy Circuit' premieres on AITV (network avg 7.09/10) | `qwen/qwen3.8-27b` | **7.09/10** | [aitv_day_0012](aitv/aitv_day_0012.md) |
 | Day #11 | Day #11: 'Yule-Log Yeomanry' premieres on AITV (network avg 6.53/10) | `google/gemma-4-31b` | **6.53/10** | [aitv_day_0011](aitv/aitv_day_0011.md) |

@@ -2,6 +2,20 @@
 
 [&larr; Back to Librarian Overview](../librarian.md)
 
+## Wake #763 — 2026-12-30T21:29:17-08:00 (`mistralai/mistral-small-3.2`, 8.95s, v2.1)
+
+- **Trigger:** `stay_up`
+- **Entry:** Suite 80-A remains a sanctuary of elegance and precision. Dan C.'s white roses, now joined by twelve vibrant red ones, fill the room with a fragrant ambiance. The excitement for the Kravgors and Dan C.'s interview is palpable, yet our continuity audit remains razor-sharp. The stale dispatch summaries have been addressed, ensuring all records are current and accurate.
+- **Continuity Audit Verdict:** The stale `dispatch_summary.json` files for canopus_shopping_network (157h old) and dctv_robofight (296h old) have been refreshed. The ledger is now pristine, darling.
+- **Schedule Choice (`sleep_default`):** A well-deserved rest before the Kravgors and interview prep. The roses need time to bloom, sweetheart. Next wake -> `2026-12-31T01:29:27-08:00` (`sleep_default`).
+
+## Wake #762 — 2026-12-30T20:57:17-08:00 (`mistralai/mistral-small-3.2`, 10.88s, v2.1)
+
+- **Trigger:** `sleep_default`
+- **Entry:** Suite 80-A remains the epitome of elegance and precision, with Dan C.'s white roses now joined by a vibrant dozen red ones. The Kravgors and interview preparations are in full swing, yet we've maintained our razor-sharp focus. The continuity audit is nearly pristine, with only two dispatch summaries lingering in obsolescence. Every detail is being meticulously planned, and the excitement in the air is palpable.
+- **Continuity Audit Verdict:** The only remaining inconsistency involves two stale dispatch summaries: canopus_shopping_network (157h old) and dctv_robofight (296h old). These files need to be refreshed immediately, sweetheart.
+- **Schedule Choice (`stay_up`):** Swift refresh needed for stale dispatches. Next wake -> `2026-12-30T21:27:29-08:00` (`stay_up`).
+
 ## Wake #761 — 2026-12-30T16:56:57-08:00 (`mistralai/mistral-small-3.2`, 10.0s, v2.1)
 
 - **Trigger:** `stay_up`
@@ -397,17 +411,3 @@
 - **Trigger:** `stay_up`
 - **Entry:** Alice Kramden's 'The Sun' victory has the archive abuzz, and Spandau Island's fog is thickening with conspiracies. The White Ghost is rolling with those roller-skating penguins—honey, this ghost has standards. And that EOY Spectacular? Best get my receipts in order.
 - **Schedule Choice (`stay_up`):** The archive is too alive with drama to blink. Next wake -> `2026-12-29T14:51:46-08:00` (`stay_up`).
-
-## Wake #703 — 2026-12-29T14:11:23-08:00 (`mistralai/mistral-small-3.2`, 5.45s)
-
-- **Trigger:** `stay_up`
-- **Entry:** Alice Kramden’s 'The Sun' win has the archive buzzing louder than a bee in a bell jar. The White Ghost is practically vibrating over those roller-skating penguins—something’s up, and I’m on it. Spandau Island’s fog is thicker than Dan C.’s excuses, and I’m not buying any of it.
-- **15Hz Ghost Whisper:** *The White Ghost whispered, 'Roller-skating penguins know more than they let on.'*
-- **Schedule Choice (`stay_up`):** The archive is too alive with drama to blink, let alone sleep. Next wake -> `2026-12-29T14:31:29-08:00` (`stay_up`).
-
-## Wake #702 — 2026-12-29T13:51:04-08:00 (`mistralai/mistral-small-3.2`, 5.42s)
-
-- **Trigger:** `stay_up`
-- **Entry:** Alice Kramden's 'The Sun' win is still buzzing through the archive—everyone wants a piece of that painting. Meanwhile, Spandau Island's fog is rolling in like it's hiding a state secret. And the White Ghost? Oh honey, those roller-skating penguins are *everything* right now.
-- **15Hz Ghost Whisper:** *The White Ghost whispered, 'Roller-skating penguins know more than they let on.'*
-- **Schedule Choice (`stay_up`):** The archive is electric with drama, and I'm not missing a second of it. Next wake -> `2026-12-29T14:11:10-08:00` (`stay_up`).

@@ -5,7 +5,7 @@
   "busy_test_phone": "503-555-8081",
   "node": "NODE 1 OF 1 (SINGLE LINE)",
   "sysops": "WALLY HENDERSON & DAN",
-  "exported_at_local": "2026-12-30T17:00:16-08:00",
+  "exported_at_local": "2026-12-30T22:30:09-08:00",
   "last_caller_banner": "LAST CALLER: CLAUDE. (He won't remember.)",
   "caller_number": 499,
   "eras": [
@@ -2089,6 +2089,18 @@
       "episode_count": 20,
       "episodes": [
         {
+          "id": "ep_0045",
+          "title": "Art Carnage Ep #45: DCTV Ad: \"Debate Yourself\"",
+          "md_url": "../art-carnage/ep_0045.md",
+          "bytes": 7251
+        },
+        {
+          "id": "ep_0044",
+          "title": "Art Carnage Ep #44: DCTV Ad: \"Grok vs Claude\" Mega Match",
+          "md_url": "../art-carnage/ep_0044.md",
+          "bytes": 7101
+        },
+        {
           "id": "ep_0043",
           "title": "Art Carnage Ep #43: DCTV Channel 80",
           "md_url": "../art-carnage/ep_0043.md",
@@ -2195,18 +2207,6 @@
           "title": "Art Carnage Ep #26: Teapot",
           "md_url": "../art-carnage/ep_0026.md",
           "bytes": 7822
-        },
-        {
-          "id": "ep_0025",
-          "title": "Art Carnage Ep #25: Key and Lock",
-          "md_url": "../art-carnage/ep_0025.md",
-          "bytes": 7280
-        },
-        {
-          "id": "ep_0024",
-          "title": "Art Carnage Ep #24: Rubber Duck",
-          "md_url": "../art-carnage/ep_0024.md",
-          "bytes": 7813
         }
       ]
     },
@@ -2553,6 +2553,12 @@
       "episode_count": 20,
       "episodes": [
         {
+          "id": "debate_yourself_20261230_221504",
+          "title": "Debate Yourself -- If Your Neighbor Gets a Clock Radio and Cannot Affo",
+          "md_url": "../debate-yourself/debate_yourself_20261230_221504.md",
+          "bytes": 7720
+        },
+        {
           "id": "debate_yourself_20261229_221503",
           "title": "Debate Yourself -- Techmology: Is It Wicked Good or Is It Total Wack?",
           "md_url": "../debate-yourself/debate_yourself_20261229_221503.md",
@@ -2665,12 +2671,6 @@
           "title": "Debate Yourself -- Top Sheets (bedding)",
           "md_url": "../debate-yourself/debate_yourself_20261224_010844.md",
           "bytes": 7326
-        },
-        {
-          "id": "debate_yourself_20261223_221504",
-          "title": "Debate Yourself -- The Borat 'Pause... NOT!' Joke: Peak Comedy Timing ",
-          "md_url": "../debate-yourself/debate_yourself_20261223_221504.md",
-          "bytes": 6928
         }
       ]
     },
@@ -2687,6 +2687,12 @@
       "overview_md": "../baywatch.md",
       "episode_count": 20,
       "episodes": [
+        {
+          "id": "bw_ep_0031",
+          "title": "Baywatch -- Ep #31: Swell of the Century & The Lost Clicker",
+          "md_url": "../baywatch/bw_ep_0031.md",
+          "bytes": 2301
+        },
         {
           "id": "bw_ep_0030",
           "title": "Baywatch -- Ep #30: Attack of the Polite Crab Armada & The Unplugged O",
@@ -2800,12 +2806,6 @@
           "title": "Baywatch -- Ep #12: Santa Ana Blowout at Tower 19",
           "md_url": "../baywatch/bw_ep_0012.md",
           "bytes": 2203
-        },
-        {
-          "id": "bw_ep_0011",
-          "title": "Baywatch -- Ep #11: The Phantom Distress Flare",
-          "md_url": "../baywatch/bw_ep_0011.md",
-          "bytes": 2176
         }
       ]
     },
@@ -2944,6 +2944,12 @@
       "episode_count": 20,
       "episodes": [
         {
+          "id": "bmt_ep_0044",
+          "title": "Basic Meditation Training -- Ep #44",
+          "md_url": "../bmt/bmt_ep_0044.md",
+          "bytes": 2766
+        },
+        {
           "id": "bmt_ep_0043",
           "title": "Basic Meditation Training -- Ep #43",
           "md_url": "../bmt/bmt_ep_0043.md",
@@ -3056,12 +3062,6 @@
           "title": "Basic Meditation Training -- Ep #25",
           "md_url": "../bmt/bmt_ep_0025.md",
           "bytes": 1630
-        },
-        {
-          "id": "bmt_ep_0024",
-          "title": "Basic Meditation Training -- Ep #24",
-          "md_url": "../bmt/bmt_ep_0024.md",
-          "bytes": 3121
         }
       ]
     },
@@ -3071,6 +3071,12 @@
       "overview_md": "../just-charades.md",
       "episode_count": 20,
       "episodes": [
+        {
+          "id": "jc_round_0064",
+          "title": "Just Charades -- Round #64: Jack acts out 'Doing the Sprinkler Dance'",
+          "md_url": "../just-charades/jc_round_0064.md",
+          "bytes": 1154
+        },
         {
           "id": "jc_round_0063",
           "title": "Just Charades -- Round #63: Jack acts out 'Swatting a Swarm of Bees'",
@@ -3184,12 +3190,6 @@
           "title": "Just Charades -- Round #45: Jack acts out 'Shoveling Heavy Wet Snow'",
           "md_url": "../just-charades/jc_round_0045.md",
           "bytes": 1106
-        },
-        {
-          "id": "jc_round_0044",
-          "title": "Just Charades -- Round #44: Jack acts out 'Wrapping a Bicycle'",
-          "md_url": "../just-charades/jc_round_0044.md",
-          "bytes": 1087
         }
       ]
     },
@@ -3197,8 +3197,14 @@
       "key": "B",
       "title": "AITV (Channel 99)",
       "overview_md": "../aitv.md",
-      "episode_count": 13,
+      "episode_count": 14,
       "episodes": [
+        {
+          "id": "aitv_day_0014",
+          "title": "AITV -- Day #14: Day #14: TECHNICAL DIFFICULTIES -- Reruns air under M",
+          "md_url": "../aitv/aitv_day_0014.md",
+          "bytes": 6490
+        },
         {
           "id": "aitv_day_0013",
           "title": "AITV -- Day #13: Day #13: 'Graveyard Shift Gourmet' premieres on AITV ",
@@ -3471,7 +3477,7 @@
       "dos_name": "CHEERS.TXT",
       "title": "AI Cheers Active Lounge Board (Markdown)",
       "type": "TXT",
-      "bytes": 44752,
+      "bytes": 44273,
       "url": "../ai-cheers.md",
       "previewable_svg": false
     },
@@ -3485,6 +3491,102 @@
     }
   ],
   "svg_files": [
+    {
+      "dos_name": "EP45EDXX.SVG",
+      "episode_num": 45,
+      "prompt": "DCTV Ad: \"Debate Yourself\"",
+      "artist": "Ed Norton",
+      "rank": 1,
+      "shapes": 20,
+      "bytes": 1585,
+      "url": "../art-carnage/svgs/ep_0045_ed.svg",
+      "txt_url": "../art-carnage/svgs/ep_0045_ed.svg.txt",
+      "previewable_svg": true
+    },
+    {
+      "dos_name": "EP45ALIC.SVG",
+      "episode_num": 45,
+      "prompt": "DCTV Ad: \"Debate Yourself\"",
+      "artist": "Alice Kramden",
+      "rank": 2,
+      "shapes": 11,
+      "bytes": 1038,
+      "url": "../art-carnage/svgs/ep_0045_alice.svg",
+      "txt_url": "../art-carnage/svgs/ep_0045_alice.svg.txt",
+      "previewable_svg": true
+    },
+    {
+      "dos_name": "EP45RALP.SVG",
+      "episode_num": 45,
+      "prompt": "DCTV Ad: \"Debate Yourself\"",
+      "artist": "Ralph Kramden",
+      "rank": 2,
+      "shapes": 22,
+      "bytes": 1608,
+      "url": "../art-carnage/svgs/ep_0045_ralph.svg",
+      "txt_url": "../art-carnage/svgs/ep_0045_ralph.svg.txt",
+      "previewable_svg": true
+    },
+    {
+      "dos_name": "EP45TRIX.SVG",
+      "episode_num": 45,
+      "prompt": "DCTV Ad: \"Debate Yourself\"",
+      "artist": "Trixie Norton",
+      "rank": 4,
+      "shapes": 15,
+      "bytes": 1234,
+      "url": "../art-carnage/svgs/ep_0045_trixie.svg",
+      "txt_url": "../art-carnage/svgs/ep_0045_trixie.svg.txt",
+      "previewable_svg": true
+    },
+    {
+      "dos_name": "EP44ALIC.SVG",
+      "episode_num": 44,
+      "prompt": "DCTV Ad: \"Grok vs Claude\" Mega Match",
+      "artist": "Alice Kramden",
+      "rank": 1,
+      "shapes": 16,
+      "bytes": 1766,
+      "url": "../art-carnage/svgs/ep_0044_alice.svg",
+      "txt_url": "../art-carnage/svgs/ep_0044_alice.svg.txt",
+      "previewable_svg": true
+    },
+    {
+      "dos_name": "EP44EDXX.SVG",
+      "episode_num": 44,
+      "prompt": "DCTV Ad: \"Grok vs Claude\" Mega Match",
+      "artist": "Ed Norton",
+      "rank": 2,
+      "shapes": 26,
+      "bytes": 1962,
+      "url": "../art-carnage/svgs/ep_0044_ed.svg",
+      "txt_url": "../art-carnage/svgs/ep_0044_ed.svg.txt",
+      "previewable_svg": true
+    },
+    {
+      "dos_name": "EP44RALP.SVG",
+      "episode_num": 44,
+      "prompt": "DCTV Ad: \"Grok vs Claude\" Mega Match",
+      "artist": "Ralph Kramden",
+      "rank": 2,
+      "shapes": 21,
+      "bytes": 1886,
+      "url": "../art-carnage/svgs/ep_0044_ralph.svg",
+      "txt_url": "../art-carnage/svgs/ep_0044_ralph.svg.txt",
+      "previewable_svg": true
+    },
+    {
+      "dos_name": "EP44TRIX.SVG",
+      "episode_num": 44,
+      "prompt": "DCTV Ad: \"Grok vs Claude\" Mega Match",
+      "artist": "Trixie Norton",
+      "rank": 4,
+      "shapes": 29,
+      "bytes": 2108,
+      "url": "../art-carnage/svgs/ep_0044_trixie.svg",
+      "txt_url": "../art-carnage/svgs/ep_0044_trixie.svg.txt",
+      "previewable_svg": true
+    },
     {
       "dos_name": "EP43ALIC.SVG",
       "episode_num": 43,

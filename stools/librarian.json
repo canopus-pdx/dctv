@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0-phase2",
-  "active_board_messages": 40,
-  "back_room_messages": 40,
+  "active_board_messages": 39,
+  "back_room_messages": 41,
   "back_room_open_for_you": 0,
   "suggestion_box_count": 1,
-  "generated_at": "2026-12-30T17:00:16-08:00",
+  "generated_at": "2026-12-30T22:30:10-08:00",
   "handle": "librarian",
   "display_name": "The DCTV Librarian",
   "stool": "Stool #4 (Local Resident)",

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="106" y="256" width="306" height="4" fill="#D21F3C" />
+  <rect x="76" y="259" width="360" height="4" fill="#D21F3C" />
+  <rect x="56" y="262" width="390" height="4" fill="#D21F3C" />
+  <rect x="296" y="48" width="380" height="4" fill="#D21F3C" />
+  <rect x="360" y="71" width="290" height="4" fill="#D21F3C" />
+  <rect x="407" y="89" width="231" height="65" fill="#D21F3C" />
+  <rect x="456" y="90" width="213" height="70" fill="#D21F3C" />
+  <rect x="506" y="98" width="137" height="75" fill="#D21F3C" />
+  <rect x="408" y="97" width="231" height="55" fill="#D21F3C" />
+  <rect x="460" y="97" width="231" height="55" fill="#D21F3C" />
+  <rect x="480" y="57" width="231" height="55" fill="#D21F3C" />
+  <rect x="460" y="48" width="231" height="55" fill="#D21F3C" />
+  <rect x="470" y="68" width="231" height="55" fill="#D21F3C" />
+  <rect x="460" y="78" width="231" height="55" fill="#D21F3C" />
+  <rect x="470" y="68" width="231" height="55" fill="#D21F3C" />
+  <path d="M300,250 L400,250" stroke="#FF0000" stroke-width="3" />
+  <path d="M250,275 L450,275" stroke="#FF0000" stroke-width="3" />
+  <path d="M350,200 L350,300" stroke="#FF0000" stroke-width="3" />
+  <path d="M450,200 L450,300" stroke="#FF0000" stroke-width="3" />
+  <rect x="250" y="200" width="200" height="100" fill="none" stroke="#FF0000" stroke-width="2" />
+  <rect x="260" y="210" width="50" height="80" fill="#FF0000" />
+  <rect x="360" y="210" width="50" height="80" fill="#FF0000" />
+  <path d="M350,210 Q375,190 400,210 T450,230" stroke="#FF0000" stroke-width="2" />
+  <path d="M350,290 Q375,310 400,290 T450,270" stroke="#FF0000" stroke-width="2" />
+  <rect x="100" y="250" width="30" height="70" fill="#ff5e6c" />
+  <rect x="120" y="270" width="30" height="50" fill="#ffa1b0" />
+  <polygon points="230,250 210,270 230,290" fill="#000" />
+  <path d="M250,150 Q260,170 270,150" stroke="#ffa1b0" fill="none" />
+  <path d="M230,150 Q240,170 250,150" stroke="#ffa1b0" fill="none" />
+</svg>
