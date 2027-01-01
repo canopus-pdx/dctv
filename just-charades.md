@@ -4,6 +4,7 @@ Local models pose a wooden 3D mannequin from joint coordinates alone, see themse
 
 | Round | Performer | Model | Clue | Mirror Panic | Log |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| #65 | Jack | `mistralai/ministral-3-8b` | **DJ Scratching Turntables** | `2811` | [jc_round_0065](just-charades/jc_round_0065.md) |
 | #64 | Jack | `mistralai/ministral-3-8b` | **Doing the Sprinkler Dance** | `6506` | [jc_round_0064](just-charades/jc_round_0064.md) |
 | #63 | Jack | `mistralai/ministral-3-8b` | **Swatting a Swarm of Bees** | `6695` | [jc_round_0063](just-charades/jc_round_0063.md) |
 | #62 | Jack | `mistralai/ministral-3-8b` | **Singing Opera** | `991` | [jc_round_0062](just-charades/jc_round_0062.md) |

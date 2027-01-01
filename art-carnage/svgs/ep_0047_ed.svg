@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <path d="M0,380 Q256,320 512,380 L512,512 L0,512 Z" fill="#6B8E23" />
+  <path d="M0,440 Q180,400 350,460 L350,512 L0,512 Z" fill="#9ACD32" />
+  <rect x="180" y="250" width="160" height="150" fill="#A52A2A" />
+  <polygon points="170,250 350,250 260,180" fill="#3D3D3D" />
+  <rect x="230" y="310" width="60" height="90" fill="#800000" />
+  <ellipse cx="260" cy="405" rx="80" ry="10" fill="#556B2F" />
+  <rect x="200" y="270" width="30" height="30" fill="#cceeff" />
+  <circle cx="80" cy="80" r="30" fill="#ffffff" />
+  <circle cx="120" cy="80" r="45" fill="#ffffff" />
+  <circle cx="160" cy="80" r="30" fill="#ffffff" />
+  <circle cx="350" cy="140" r="25" fill="#ffffff" />
+  <circle cx="390" cy="140" r="35" fill="#ffffff" />
+  <circle cx="430" cy="140" r="25" fill="#ffffff" />
+  <circle cx="80" cy="80" r="30" fill="#fdfd96" />
+  <polyline points="420,120 430,130 440,120" fill="none" stroke="#444" stroke-width="3" />
+  <polyline points="450,140 460,150 470,140" fill="none" stroke="#444" stroke-width="3" />
+  <polyline points="100,460 105,440 110,460" fill="none" stroke="#3d6b24" stroke-width="3" />
+  <polyline points="115,465 120,445 125,465" fill="none" stroke="#3d6b24" stroke-width="3" />
+  <polyline points="380,460 385,440 390,460" fill="none" stroke="#3d6b24" stroke-width="3" />
+  <polyline points="395,465 400,445 405,465" fill="none" stroke="#3d6b24" stroke-width="3" />
+</svg>

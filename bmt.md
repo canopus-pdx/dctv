@@ -4,6 +4,7 @@ Three local reasoning models try to clear their minds while a Drill Instructor s
 
 | Ep | Zen Champion | Most Meditative Disaster | Special | Full Report |
 | :--- | :--- | :--- | :--- | :--- |
+| Ep #46 | **Gemma-4-26B-A4B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0046](bmt/bmt_ep_0046.md) |
 | Ep #45 | **Ministral-3-8B** | Hermes-4-14B | — | [bmt_ep_0045](bmt/bmt_ep_0045.md) |
 | Ep #44 | **Gemma-4-26B-A4B** | Phi-4-Mini-Reasoning | — | [bmt_ep_0044](bmt/bmt_ep_0044.md) |
 | Ep #43 | **Ministral-3-8B** | Hermes-4-14B | — | [bmt_ep_0043](bmt/bmt_ep_0043.md) |

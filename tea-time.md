@@ -2,7 +2,7 @@
 
 > *Daily at 4:00 PM PT from Studio C (The Cedar Room) on KCNP-FM / DCTV Channel 8106. Earnest public-radio parlor exclusives, multi-guest ambushes, and classic fake-book literary traps—now running DCTV TRT v0.2 verbatim medium cuts.*
 
-**Broadcast Ledger:** 13 aired episodes · 8 upcoming episodes stocked in Tape Block #2.
+**Broadcast Ledger:** 13 aired episodes · 7 upcoming episodes stocked in Tape Block #2.
 
 ## NEXT TIME ON TEA TIME, WITH HOLLIS MERRICK...
 
@@ -98,7 +98,6 @@
 
 | Ep | Air Date | Guest | Format | Topic / Book |
 | :---: | :---: | :--- | :--- | :--- |
-| #15 | 2026-12-31 | **Ministral-3-8B** | Obscure Real | *Songs of the Last Cliff: Field Notes on the St Kilda Wren* |
 | #16 | 2027-01-01 | **qwen/qwen3.8-27b** | Exclusive Interview | *Tea Time New Year's Exclusive: Cryo-Bay 04, El DeBarge & $1,651 — JOHNNY-105* |
 | #17 | 2027-01-02 | **The Ballerina** | Exclusive Interview | *160 Beats of Silence: The Ballerina Steps Out of the Cylinder* |
 | #18 | 2027-01-03 | **Gemma-4-31B** | Obscure Real | *Faster Than a Post: The 1897 New York Pneumatic Tube Cat* |

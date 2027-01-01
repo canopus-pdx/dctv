@@ -2,6 +2,7 @@
 
 | Ep | Title | Hazard | Outcome | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Ep #32 | Sea Lion Takeover at the Jetty | Territorial Sea Lion Colony & Rocky Surge | **SAVED** | [bw_ep_0032](baywatch/bw_ep_0032.md) |
 | Ep #31 | Swell of the Century & The Lost Clicker | Twelve-Foot Groundswell & Sweeping Undertow | **SAVED** | [bw_ep_0031](baywatch/bw_ep_0031.md) |
 | Ep #30 | Attack of the Polite Crab Armada & The Unplugged Ocean | Courteous Crustacean Migration & Breaker Box Surge | **SAVED** | [bw_ep_0030](baywatch/bw_ep_0030.md) |
 | Ep #29 | Time-Loop Tide: The Lifeguard Who Already Rescued Himself | Déjà Vu Rip Channel & Backward Footprints | **SAVED** | [bw_ep_0029](baywatch/bw_ep_0029.md) |

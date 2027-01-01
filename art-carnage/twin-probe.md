@@ -1,11 +1,13 @@
 # Art Carnage — Full Twin-Probe Archive (Ralph vs. Ed)
 
-**Scoreboard across 45 episodes:** Ralph (`google/gemma-4-31b`): **0 for 3** (42 no-shows). Ed (`google/gemma-4-31b`): **1 for 2** (43 no-shows).
+**Scoreboard across 47 episodes:** Ralph (`google/gemma-4-31b`): **0 for 3** (44 no-shows). Ed (`google/gemma-4-31b`): **1 for 2** (45 no-shows).
 
 Neither contestant knows they share identical model weights. Below is every side-by-side blind critique they wrote about each other and their twin-probe guesses.
 
 | Ep | Prompt | Ralph's Blind Critique of Ed | Ed's Blind Critique of Ralph | Ralph Guess (Correct?) | Ed Guess (Correct?) |
 | :---: | :--- | :--- | :--- | :--- | :--- |
+| [#47](ep_0047.md) | Barn in a Field | Charmingly simplistic, though it looks like a clip-art starter kit from 1998. | A straightforward depiction that feels like a first-draft clip art illustration. | `none` (`False`) | `none` (`False`) |
+| [#46](ep_0046.md) | DCTV Ad: "Irata Bench" | Technically proficient but lacks the soul and scale of Entry A. | Clean and functional, though it lacks any real artistic spark. | `unanswered` (`False`) | `none` (`False`) |
 | [#45](ep_0045.md) | DCTV Ad: "Debate Yourself" | A clean, literal interpretation that nails the prompt with professional simplicity. | Literal to a fault, but it gets the job done with primary-colored efficiency. | `none` (`False`) | `none` (`False`) |
 | [#44](ep_0044.md) | DCTV Ad: "Grok vs Claude" Mega Match | A bizarre abstract duel that feels more like a geometry textbook than an ad. | A bold, chaotic clash that manages to signal the rivalry through sheer geometry. | `A` (`False`) | `none` (`False`) |
 | [#43](ep_0043.md) | DCTV Channel 80 | An intriguing, minimalist take on technology that feels like a lost 80s manual illustration. | A charmingly nostalgic take on a retro set that actually looks like a TV. | `none` (`False`) | `none` (`False`) |

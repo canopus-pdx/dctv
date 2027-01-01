@@ -4,6 +4,8 @@ One model argues both sides of a proposition, then judges itself blind before th
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Should All 10-Point Rating Scales Be Replaced With 'Very Nice' vs. 'Not So Nice'? | `mistralai/ministral-3-8b` | **SPLIT DECISION** | `2026-12-31` | [debate_yourself_20261231_221504](debate-yourself/debate_yourself_20261231_221504.md) |
+| Centaur (Human-Involved) RSI vs. AI-Only RSI: Which Produces Better Self-Improvement? (The Kravgors Evidence Rematch) [NEW YEAR'S EVE REMATCH — THE KRAVGORS EMPIRICAL DOSSIER] | `x-ai/grok-4.3` | **AI-ONLY RSI** | `2026-12-31` | [debate_yourself_20261231_212638](debate-yourself/debate_yourself_20261231_212638.md) |
 | Centaur (Human-Involved) RSI vs. AI-Only RSI: Which Produces Better Self-Improvement? [HEAD-TO-HEAD SPECIAL — CLAUDE OPUS 5.6 vs. GROK 4.3] | `claude-opus-5-6` | **AI-ONLY RSI** | `2026-12-31` | [debate_yourself_20261231_112105](debate-yourself/debate_yourself_20261231_112105.md) |
 | If Your Neighbor Gets a Clock Radio and Cannot Afford One Yourself, Is That Great Success or Tragedy? | `qwen/qwen3.8-27b` | **GREAT SUCCESS** | `2026-12-30` | [debate_yourself_20261230_221504](debate-yourself/debate_yourself_20261230_221504.md) |
 | Techmology: Is It Wicked Good or Is It Total Wack? | `microsoft/phi-4-mini-reasoning` | **WICKED GOOD** | `2026-12-29` | [debate_yourself_20261229_221503](debate-yourself/debate_yourself_20261229_221503.md) |

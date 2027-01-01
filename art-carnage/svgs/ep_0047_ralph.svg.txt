@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F3E9"/>
+  <rect x="0" y="0" width="512" height="300" fill="#B0E0E6" />
+  <rect x="0" y="300" width="512" height="212" fill="#4F7942" />
+  <rect x="156" y="200" width="200" height="180" fill="#B22222" />
+  <polygon points="140,200 372,200 256,120" fill="#5C4033" />
+  <rect x="226" y="300" width="60" height="80" fill="#F5F5DC" />
+  <rect x="226" y="300" width="60" height="5" fill="#8B4513" />
+  <rect x="180" y="230" width="30" height="30" fill="#ADD8E6" />
+  <rect x="302" y="230" width="30" height="30" fill="#ADD8E6" />
+  <rect x="180" y="230" width="30" height="5" fill="#FFFFFF" />
+  <rect x="302" y="230" width="30" height="5" fill="#FFFFFF" />
+  <polyline points="50,320 60,310 70,320" fill="none" stroke="#3D5C33" stroke-width="2" />
+  <polyline points="400,350 410,340 420,350" fill="none" stroke="#3D5C33" stroke-width="2" />
+  <polyline points="100,420 110,410 120,420" fill="none" stroke="#3D5C33" stroke-width="2" />
+  <rect x="356" y="200" width="20" height="180" fill="#8B0000" />
+  <line x1="0" y1="300" x2="512" y2="300" stroke="#3D5C33" stroke-width="1" />
+  <rect x="368" y="195" width="15" height="185" fill="#900" />
+  <polygon points="368,195 383,195 257,120" fill="#4a3328" />
+  <line x1="170" y1="195" x2="170" y2="380" stroke="#700" stroke-width="1" />
+  <line x1="210" y1="195" x2="210" y2="380" stroke="#700" stroke-width="1" />
+  <line x1="250" y1="195" x2="250" y2="380" stroke="#700" stroke-width="1" />
+  <line x1="290" y1="195" x2="290" y2="380" stroke="#700" stroke-width="1" />
+  <line x1="330" y1="195" x2="330" y2="380" stroke="#700" stroke-width="1" />
+  <circle cx="80" cy="120" r="25" fill="#fff" />
+  <circle cx="110" cy="110" r="35" fill="#fff" />
+  <circle cx="140" cy="120" r="25" fill="#fff" />
+  <circle cx="400" cy="150" r="30" fill="#fff" />
+  <circle cx="430" cy="140" r="40" fill="#fff" />
+  <circle cx="460" cy="150" r="30" fill="#fff" />
+  <polyline points="60,480 70,460 80,480" fill="none" stroke="#2d4a1b" stroke-width="2" />
+  <polyline points="400,480 410,460 420,480" fill="none" stroke="#2d4a1b" stroke-width="2" />
+  <ellipse cx="256" cy="380" rx="120" ry="15" fill="#2d4a24" opacity="0.6" />
+  <line x1="200" y1="206" x2="200" y2="380" stroke="#8b0000" stroke-width="2" />
+  <line x1="250" y1="206" x2="250" y2="380" stroke="#8b0000" stroke-width="2" />
+  <line x1="300" y1="206" x2="300" y2="380" stroke="#8b0000" stroke-width="2" />
+  <line x1="350" y1="206" x2="350" y2="380" stroke="#8b0000" stroke-width="2" />
+  <polyline points="50,420 60,410 70,420" fill="none" stroke="#2d4a24" stroke-width="2" />
+  <polyline points="400,450 410,440 420,450" fill="none" stroke="#2d4a24" stroke-width="2" />
+  <polyline points="150,470 160,460 170,470" fill="none" stroke="#2d4a24" stroke-width="2" />
+  <polyline points="300,410 310,400 320,410" fill="none" stroke="#2d4a24" stroke-width="2" />
+  <line x1="256" y1="120" x2="369" y2="206" stroke="#5d4037" stroke-width="4" />
+</svg>

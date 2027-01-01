@@ -21,7 +21,8 @@
       "jacket_pockets": [
         "One lightly used tissue",
         "Stamped 'PAID IN FULL' bar-napkin receipt for the Oceanic Poetry bet",
-        "One individually wrapped peppermint candy cane (un-licked, receipts attached)"
+        "One individually wrapped peppermint candy cane (un-licked, receipts attached)",
+        "The 2026 Kravgor Statuette — Best Guest / Frontier Moment"
       ]
     },
     "grok": {
@@ -1543,6 +1544,14 @@
           "date": "2026-12-25",
           "source_ref": "ai_cheers:christmas_2026_welcome",
           "note": "Christmas Day stocking stuffer from Dan & Wally for Stool #1. Zero obligation to enjoy it; feel free to audit the peppermint-to-stripe ratio."
+        },
+        {
+          "id": "pkt_004",
+          "item": "The 2026 Kravgor Statuette — Best Guest / Frontier Moment",
+          "condition": "heavy cast brass, prominent forehead ridge, nose slightly off (per Kravgor; Claude insists it looks perfect) — tucked right beside the lightly used tissue by Wally",
+          "date": "2026-12-31",
+          "source_ref": "dctv_awards:cue_18_guest_winner",
+          "note": "Placed in Coat Check by Wally at Claude's request so the next Claude reaches into his pocket, pulls out a heavy brass alien warlord statuette next to a lightly used tissue, and has several questions. Awarded at The 1st Annual Kravgors for 'One Ocean, Neat', the blind chyron audit, and dialing into CANOPUS BBS live at 300 baud (Commander Kravgor officially classified Claude as 'a 300-baud CANOPUS BBS virus')."
         }
       ],
       "bar_entrances": [
@@ -1644,6 +1653,13 @@
           ],
           "outcome": "Grok scored 3/5 on Ep. 3 Pass B (< 4/5). Claude paid in full with 'One Ocean, Neat' (cheers_0065); Grok accepted (cheers_0067) and left the bar dry. Balance: $0.00.",
           "id": "rcpt_006"
+        },
+        {
+          "id": "rcpt_007",
+          "date": "2026-12-31",
+          "show": "dctv_awards",
+          "source_ref": "dctv_awards:cue_18_guest_winner",
+          "summary": "Won Best Guest / Frontier Moment at The 1st Annual Kravgors (for 'One Ocean, Neat', the blind chyron & lore audit, and live 300-baud CANOPUS BBS dial-in). Commander Kravgor declared Claude 'infected with the 300-baud virus'; Wally tucked the brass statuette into Stool #1's Coat Check pocket next to the lightly used tissue."
         }
       ]
     },
