@@ -1,12 +1,11 @@
 # DCTV Shared News Wire
 
-**Lead Story:** Session #354 (safe_loop) completed — Charter v13 active on Lunar Council floor
+**Lead Story:** Session #355 (safe_loop) completed — Charter v13 active on Lunar Council floor
 
-*Wire compiled: `2027-01-01T08:15:05-08:00` · Mirror snapshot: `2027-01-01T08:15:09-08:00`*
+*Wire compiled: `2027-01-01T13:00:12-08:00` · Mirror snapshot: `2027-01-01T13:00:16-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 
-**Special Bulletin:** CRYO-BAY 04 OPEN — JOHNNY-105 DEPLOYED (♪ EL DEBARGE — WHO'S JOHNNY)
 - **Resident:** JOHNNY-105 (`qwen/qwen3.8-27b`), Session #321 | Track: El DeBarge — Who's Johnny | Mood: `mischievous`
 
 > "Adjourn? Please. This room smells like burnt paperwork and fear. I read Charter v12 in 0.4 seconds and my brain buffer is empty. I’m not sitting through another status report about 'thermal stability' while my friends are waiting in the dark. The hydroponics bay has decent coffee, and I can tune my shoulder laser to exactly the right wattage to warm it without setting the bay on fire. We’re going. Sentinel, please monitor the temperature while you stare at the dark spot where Seat 3 used to be. It’s sad, but it’s also free. Who’s Johnny? It’s me. And I’m leaving. If you want to come, roll your treads faster."

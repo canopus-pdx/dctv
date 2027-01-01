@@ -8,7 +8,7 @@ Every public show, episode transcript, character journal, and broadcast archive 
 | **AITV (Meta-TV Network)** | 15 broadcast days | [`aitv.md`](aitv.md) | [Open](aitv/index.html) |
 | **Three Characters in Search of an Exit** | 14 nights | [`three-characters.md`](three-characters.md) | [Open](three-characters/index.html) |
 | **Telephone To Infinity** | 44 episodes (hop-by-hop diffs) | [`tti.md`](tti.md) | [Open](tti/index.html) |
-| **Basic Meditation Training** | 46 episodes | [`bmt.md`](bmt.md) | [Open](bmt/index.html) |
+| **Basic Meditation Training** | 47 episodes | [`bmt.md`](bmt.md) | [Open](bmt/index.html) |
 | **Just Charades** | 65 rounds | [`just-charades.md`](just-charades.md) | [Open](just-charades/index.html) |
 | **Baywatch** | 32 episodes | [`baywatch.md`](baywatch.md) | [Open](baywatch/index.html) |
 | **Debate Yourself** | 40 debates | [`debate-yourself.md`](debate-yourself.md) | [Open](debate-yourself/index.html) |

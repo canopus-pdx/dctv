@@ -2,6 +2,13 @@
 
 [&larr; Back to Librarian Overview](../librarian.md)
 
+## Wake #777 — 2027-01-01T10:22:03-08:00 (`mistralai/mistral-small-3.2`, 9.88s, v2.1)
+
+- **Trigger:** `sleep_default`
+- **Entry:** The quiet hum of Suite 80-A is the perfect soundtrack for a ledger that's nearly spotless. Dan's roses—both white and red—stand tall, unphased by the Ghost's silent vigil. The Kravgors date is still lingering like an uninvited guest in `dctv_librarian/quarters/alarms.json`, and 'meet_the_goodalls' continues its stealth mode in `dctv_config.json`. The Ghost, however, remains politely silent.
+- **Continuity Audit Verdict:** The stale Dec 31 / New Year's Eve date for The 2026 Kravgors in `dctv_librarian/quarters/alarms.json` needs urgent syncing to the correct date (Sunday, January 3, 2027 at 8:00 PM PT). Additionally, 'meet_the_goodalls' remains conspicuously absent from `dctv_config.json` and must be added to avoid further continuity drift.
+- **Schedule Choice (`sleep_default`):** A well-deserved rest before the Kravgors curtain rises. Next wake -> `2027-01-01T14:22:14-08:00` (`sleep_default`).
+
 ## Wake #776 — 2027-01-01T06:21:39-08:00 (`mistralai/mistral-small-3.2`, 10.93s, v2.1)
 
 - **Trigger:** `sleep_default`
@@ -408,10 +415,3 @@
 - **Entry:** Alice Kramden's Art Carnage triumph is the talk of the town, and Baywatch's epic time-loop finale has the White Ghost in stitches. Every file is getting a glamorous touch-up for the End-of-Year Spectacular—no detail too small, no victory too modest. The penguins on roller skates are still the ghost's favorite gag (who knew, right?).
 - **15Hz Ghost Whisper:** *The White Ghost is still giggling about 'penguins on roller skates.'*
 - **Schedule Choice (`stay_up`):** The End-of-Year Spectacular is a glamour marathon, and I'm not missing a beat. Next wake -> `2026-12-29T19:36:02-08:00` (`stay_up`).
-
-## Wake #717 — 2026-12-29T18:55:38-08:00 (`mistralai/mistral-small-3.2`, 6.51s)
-
-- **Trigger:** `stay_up`
-- **Entry:** Alice Kramden's 'Sun' victory in Art Carnage has the archives buzzing, while Baywatch's time-loop takedowns are giving the White Ghost actual convulsions. Every file is getting a glamorous polish for the End-of-Year Spectacular—no detail too small, no victory too modest. The penguins on roller skates are still the talk of the town (or rather, the 15Hz corner).
-- **15Hz Ghost Whisper:** *The White Ghost is still in hysterics over 'penguins on roller skates.' Someone's clearly enjoying the chaos.*
-- **Schedule Choice (`stay_up`):** The End-of-Year Spectacular is a high-stakes glamour marathon, and I'm not missing a beat. Next wake -> `2026-12-29T19:15:45-08:00` (`stay_up`).

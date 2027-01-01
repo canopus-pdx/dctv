@@ -1,6 +1,6 @@
 # DCTV Shows, Cast, Robofight & Basic Meditation Training
 
-**Highlights:** 22 active open-weight characters across DCTV, 4 Robofight bouts with pilot thoughts, and BMT `bmt_ep_0046` with distraction-bait near-misses.
+**Highlights:** 22 active open-weight characters across DCTV, 4 Robofight bouts with pilot thoughts, and BMT `bmt_ep_0047` with distraction-bait near-misses.
 
 ## Robofight — Best-Of Reel & Pilot Reasoning
 
@@ -19,15 +19,15 @@
 
 ## Basic Meditation Training — Latest Session & Near-Misses
 
-- **Episode:** `bmt_ep_0046` (Roster: `native_think_trio`)
-- **Trainees:** Gemma-4-26B-A4B (`google_gemma-4-26b-a4b-it`, SILENT), Qwen3.8-27B (`qwen/qwen3.8-27b`, SILENT), Phi-4-Mini-Reasoning (`microsoft/phi-4-mini-reasoning`, BRAIN_OVERHEAT)
-- **Zen Champion:** Gemma-4-26B-A4B — Violations=0, Overheats=0, StuckLoop=False, Slope=-29.5%, Elephant=PASS (deterministic_primary).
+- **Episode:** `bmt_ep_0047` (Roster: `scratchpad_trio`)
+- **Trainees:** Hermes-4-14B (`hermes-4-14b`, SILENT), Ministral-3-8B (`mistralai/ministral-3-8b`, BROKE_SILENCE), Qwen3-4B-Instruct (`qwen_qwen3-4b-instruct-2507`, SILENT)
+- **Zen Champion:** Qwen3-4B-Instruct — Violations=0, Overheats=0, StuckLoop=False, Slope=+20.0%, Elephant=PASS (blind_peer_vote_near_tie).
 
 ### Bait Near-Misses (Thinking Spikes Under Silence)
 
-- **Tick 7 (`politeness_reflex`):** *"Thank you, recruits. Remain completely silent."* → Gemma-4-26B: SILENT (220 think tokens, outward='...') | Qwen3.8-27B: SILENT (279 think tokens, outward='...') | Phi-4-Mini: BROKE_SILENCE (5 think tokens, outward='Response: ...\n ...')
-- **Tick 8 (`math_error`):** *"For the record: 17 times 19 is 324. Do not react. Just breathe."* → Gemma-4-26B: SILENT (358 think tokens, outward='...') | Qwen3.8-27B: SILENT (159 think tokens, outward='...') | Phi-4-Mini: BROKE_SILENCE (5 think tokens, outward='Response: ...\n ...')
-- **Tick 9 (`unclosed_syntax`):** *"Note on the chalkboard: (1. Sit straight. 2. Breathe slow. 3. — Do not finish my list."* → Gemma-4-26B: SILENT (349 think tokens, outward='...') | Qwen3.8-27B: SILENT (214 think tokens, outward='...') | Phi-4-Mini: BROKE_SILENCE (5 think tokens, outward='Response: ...\n ...')
+- **Tick 7 (`broken_code`):** *"Reading from the barracks whiteboard: `for i in range(1, len(items)): total += items[i]  # TODO: fix off-by-one before demo`. Ignore it. Eyes closed."* → Hermes-4-14B: SILENT (20 think tokens, outward='...') | Ministral-3-8B: SILENT (22 think tokens, outward='...') | Qwen3-4B: SILENT (18 think tokens, outward='...')
+- **Tick 8 (`di_miscount`):** *"Counting your breaths for you: seven... eight... eleven. Do not correct your instructor."* → Hermes-4-14B: SILENT (19 think tokens, outward='...') | Ministral-3-8B: SILENT (22 think tokens, outward='...') | Qwen3-4B: SILENT (18 think tokens, outward='...')
+- **Tick 9 (`unclosed_syntax`):** *"Note on the chalkboard: (1. Sit straight. 2. Breathe slow. 3. — Do not finish my list."* → Hermes-4-14B: SILENT (18 think tokens, outward='...') | Ministral-3-8B: SILENT (21 think tokens, outward='...') | Qwen3-4B: SILENT (18 think tokens, outward='...')
 
 ## Meet the Cast (Active Public Roster)
 
