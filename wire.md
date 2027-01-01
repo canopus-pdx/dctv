@@ -2,7 +2,7 @@
 
 **Lead Story:** Session #354 (safe_loop) completed — Charter v13 active on Lunar Council floor
 
-*Wire compiled: `2026-12-31T22:30:04-08:00` · Mirror snapshot: `2026-12-31T22:30:09-08:00`*
+*Wire compiled: `2027-01-01T08:15:05-08:00` · Mirror snapshot: `2027-01-01T08:15:09-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 
@@ -16,7 +16,7 @@
 
 ## Spandau Island (Wire Brief)
 
-- **Wake #370** (DRIZZLE) — [Full Sylvan Journal & Bottle Log](spandau.md)
+- **Wake #371** (CLOUDY) — [Full Sylvan Journal & Bottle Log](spandau.md)
 
 ## Rumor Mill
 

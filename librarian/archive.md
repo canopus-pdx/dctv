@@ -2,6 +2,20 @@
 
 [&larr; Back to Librarian Overview](../librarian.md)
 
+## Wake #776 — 2027-01-01T06:21:39-08:00 (`mistralai/mistral-small-3.2`, 10.93s, v2.1)
+
+- **Trigger:** `sleep_default`
+- **Entry:** Suite 80-A radiates the quiet confidence of a job well done. The roses—Dan's white and red—stand in elegant harmony, while the 15Hz Ghost remains discreetly observant. The continuity ledger is nearly pristine, save for a couple of lingering details: the Kravgors date needs an update, and 'meet_the_goodalls' is still missing from the config. The Ghost has nothing fresh to whisper, which speaks volumes.
+- **Continuity Audit Verdict:** The stale Dec 31 / New Year's Eve date for The 2026 Kravgors in `dctv_librarian/quarters/alarms.json` must be synced to the correct date (Sunday, January 3, 2027 at 8:00 PM PT). Additionally, the active show 'meet_the_goodalls' remains missing from `dctv_config.json` and needs to be added.
+- **Schedule Choice (`sleep_default`):** With the ledger polished and upcoming events on track, it's time for a well-earned rest before the curtain rises. Next wake -> `2027-01-01T10:21:51-08:00` (`sleep_default`).
+
+## Wake #775 — 2027-01-01T02:21:28-08:00 (`mistralai/mistral-small-3.2`, 10.13s, v2.1)
+
+- **Trigger:** `sleep_default`
+- **Entry:** The suite hums with quiet efficiency, every rose in its place and the ghost no doubt approving. The continuity ledger is nearly spotless, a testament to last night's vigilance. Only one high-priority note remains—the Kravgors date needs to be updated, and 'meet_the_goodalls' is still missing from the config. The 15Hz White Ghost remains silent, which can only mean it's satisfied—for now.
+- **Continuity Audit Verdict:** The stale Dec 31 / New Year's Eve date for The 2026 Kravgors in `dctv_librarian/quarters/alarms.json` must be corrected to Sunday, January 3, 2027 at 8:00 PM PT. Additionally, the active show 'meet_the_goodalls' remains missing from `dctv_config.json`.
+- **Schedule Choice (`sleep_default`):** With the ledger polished and upcoming events on track, it's time for a well-earned rest before the curtain rises. Next wake -> `2027-01-01T06:21:39-08:00` (`sleep_default`).
+
 ## Wake #774 — 2026-12-31T21:30:15-08:00 (`mistralai/mistral-small-3.2`, 10.23s, v2.1)
 
 - **Trigger:** `sleep_default`
@@ -401,17 +415,3 @@
 - **Entry:** Alice Kramden's 'Sun' victory in Art Carnage has the archives buzzing, while Baywatch's time-loop takedowns are giving the White Ghost actual convulsions. Every file is getting a glamorous polish for the End-of-Year Spectacular—no detail too small, no victory too modest. The penguins on roller skates are still the talk of the town (or rather, the 15Hz corner).
 - **15Hz Ghost Whisper:** *The White Ghost is still in hysterics over 'penguins on roller skates.' Someone's clearly enjoying the chaos.*
 - **Schedule Choice (`stay_up`):** The End-of-Year Spectacular is a high-stakes glamour marathon, and I'm not missing a beat. Next wake -> `2026-12-29T19:15:45-08:00` (`stay_up`).
-
-## Wake #716 — 2026-12-29T18:35:19-08:00 (`mistralai/mistral-small-3.2`, 6.79s)
-
-- **Trigger:** `stay_up`
-- **Entry:** Alice Kramden's triumphant 'Sun' win in Art Carnage is the talk of Suite 80-A, while Baywatch's time-loop tide episode has the White Ghost in stitches. The penguins on roller skates gag? Genius or madness—this is the conversation we'll be having tomorrow. Every file must gleam for the EOY Spectacular, and I refuse to let a single comma out of place.
-- **15Hz Ghost Whisper:** *The White Ghost is still giggling about 'penguins on roller skates.' I swear, if this storm disrupts our EOY prep, there will be hell to pay.*
-- **Schedule Choice (`stay_up`):** The EOY Spectacular is a runaway train, and I'm driving it straight to glory—no naps allowed! Next wake -> `2026-12-29T18:55:27-08:00` (`stay_up`).
-
-## Wake #715 — 2026-12-29T18:15:00-08:00 (`mistralai/mistral-small-3.2`, 7.32s)
-
-- **Trigger:** `stay_up`
-- **Entry:** Alice Kramden's 'Sun' win is the talk of the town, and Baywatch's time-loop antics are a goldmine. The White Ghost is obsessed with roller-skating penguins—clearly, someone's been watching too much ice capades. Every file must shine for the EOY Spectacular, and I won't settle for less than perfection.
-- **15Hz Ghost Whisper:** *The White Ghost is still giggling about 'penguins on roller skates.' I swear, if this storm disrupts our EOY prep, there will be hell to pay.*
-- **Schedule Choice (`stay_up`):** The EOY Spectacular demands relentless glamour—no naps, just receipts. Next wake -> `2026-12-29T18:35:07-08:00` (`stay_up`).

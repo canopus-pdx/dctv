@@ -4,6 +4,7 @@ A ballerina, a bagpiper, and a clown trapped in a monochrome cylinder beneath a 
 
 | Night | Headline | Stack Attempts | Escaped | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Night #14 | Night #14: 25 lines spoken beneath the open circle of sky | `0` (`0` fails) | `False` | [tc_ep_0014](three-characters/tc_ep_0014.md) |
 | Night #13 | Night #13: 19 lines spoken beneath the open circle of sky | `0` (`0` fails) | `False` | [tc_ep_0013](three-characters/tc_ep_0013.md) |
 | Night #12 | Night #12: 16 lines spoken beneath the open circle of sky | `0` (`0` fails) | `False` | [tc_ep_0012](three-characters/tc_ep_0012.md) |
 | Night #11 | Night #11: 19 lines spoken beneath the open circle of sky | `0` (`0` fails) | `False` | [tc_ep_0011](three-characters/tc_ep_0011.md) |
