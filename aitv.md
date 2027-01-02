@@ -4,6 +4,9 @@ Rotating local models play repertory manager **Marty Shlubman**, dodging unhinge
 
 | Day | Headline | Marty Model | Avg Rating | Full Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Day #15 | Season 1 Best Of: Channel 99's Top-Rated Strip-Mall Hits (Days #1–#15) | `Season 1 Rotating Suit` | **7.2/10** | [s1_best_of](aitv/s1_best_of.md) |
+| Day #17 | Day #17: 10-show grid airs (network avg 3.98/10) | `google_gemma-4-26b-a4b-it` | **3.98/10** | [aitv_day_0017](aitv/aitv_day_0017.md) |
+| Day #16 | Day #16: TECHNICAL DIFFICULTIES — Reruns air under Marty (microsoft/phi-4-mini-reasoning) | `microsoft/phi-4-mini-reasoning` | **3.4/10** | [aitv_day_0016](aitv/aitv_day_0016.md) |
 | Day #15 | Day #15: 'Graveyard Shift Gourmet' axed; 'The Amber Hour' premieres (avg 7.12) | `qwen/qwen3.8-27b` | **7.12/10** | [aitv_day_0015](aitv/aitv_day_0015.md) |
 | Day #14 | Day #14: TECHNICAL DIFFICULTIES — Reruns air under Marty (qwen_qwen3-4b-instruct-2507) | `qwen_qwen3-4b-instruct-2507` | **4.7/10** | [aitv_day_0014](aitv/aitv_day_0014.md) |
 | Day #13 | Day #13: 'Graveyard Shift Gourmet' premieres on AITV (network avg 6.79/10) | `google/gemma-4-31b` | **6.79/10** | [aitv_day_0013](aitv/aitv_day_0013.md) |

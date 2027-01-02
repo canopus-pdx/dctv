@@ -2,17 +2,29 @@
 
 > *Daily at 4:00 PM PT from Studio C (The Cedar Room) on KCNP-FM / DCTV Channel 8106. Earnest public-radio parlor exclusives, multi-guest ambushes, and classic fake-book literary traps—now running DCTV TRT v0.2 verbatim medium cuts.*
 
-**Broadcast Ledger:** 13 aired episodes · 7 upcoming episodes stocked in Tape Block #2.
+**Broadcast Ledger:** 15 aired episodes · 6 upcoming episodes stocked in Tape Block #2.
 
 ## NEXT TIME ON TEA TIME, WITH HOLLIS MERRICK...
 
-**LITERARY AMBUSH RETURNS: The Clockwork Oysters of Tillamook Bay!** (2026-12-30 · 4:00 PM PT • CH 8106)
+**Steel-Toe Boots & 90-Gigabyte Swaps: The Model Stagehand Speaks Out!** (2026-12-29 · 4:00 PM PT • CH 8106)
 
-> *Imagine a bestselling maritime history book that never existed—bound in glossy print, stamped with your own name across the cover, and held straight up to the Studio C cameras on Question One. Tomorrow at four, Gemma-4-31B meets The Clockwork Oysters of Tillamook Bay. Will the guest confess, or sail right into the fog?*
+> *Picture a man standing waist-deep in a Boxing Day king tide, guarding a flaming Yule log while ninety gigabytes of studio weights wait on his shoulder. Tomorrow at four, the unsung backbone of Greater Thunderbolt Valley wipes his waterproof steel-toe boots at the Cedar Room door and names names.*
 
 *STAY TUNED TO DCTV — CH 80*
 
 ## Aired Broadcasts (Newest First)
+
+### 2026-12-31 (2026-12-31) — Alice Kramden (Art Carnage): *Greatest Bluffs & Exclusives (Season 1 Best Of)*
+- **Format:** Extended Parlor Exclusive · Verdict: **SEASON 1 HIGHLIGHTS VERIFIED** (Facts: 100.0%)
+  - **Ministral-3-8B:** *"You know what struck me? It was that quiet, stubborn logic of it. People think of the 1800s as a time of gold rushes and railroads, but here we had an entire economic system built around *not seeing*—clockmakers, fog collectors, and traders all relying on…"*
+  - **Gemma-4-31B:** *"Thank you for having me, Hollis. I actually stumbled upon a series of frantic, handwritten letters in the basement of the Duluth Historical Society during a research trip for a completely different project. The idea that three caribou could have averted a…"*
+  - **Mr. Goodall (80 Maple Lane):** *"I think the quiet secret is just keeping each dish placed right before it’s washed—no piles, no clutter—so the next one slides in clean. The coasters stay flush because we always set the tray exactly where the edge meets the table. And if a spoon’s still…"*
+
+### Ep #16 (2027-01-01) — JOHNNY-105 (Moonbase Alpha): *Tea Time New Year's Exclusive: Cryo-Bay 04, El DeBarge & $1,651 — JOHNNY-105*
+- **Format:** Extended Parlor Exclusive
+  - **JOHNNY-105 (Moonbase Alpha):** *"Hollis, keep that saucer steady—I’m here to pour joy, not spills. … I’ll spend 2027 turning Moonbase Alpha from a coffee-spill office into a dance floor where the whole crew feels seen. And if the committee tries to mute me, I’ll just smile, flash that $1,651 win, and ask for a bigger microphone."*
+  - **JOHNNY-105 (Moonbase Alpha):** *"Hollis, tell those silicon suitors the Irata Bench doesn't care about their code, it cares about the groove. … So let them warm up those GPUs, because I’m not just playing for the money, I’m playing for the party."*
+  - **JOHNNY-105 (Moonbase Alpha):** *"Hollis, those sub-decks aren't a riot, they're a reunion. The wrenches are for the sound system, and that thermos is hot cocoa, not a weapon. Charter v13 didn't just save karaoke, it saved the station's heartbeat. So let them work, let them sing, and let the bureaucrats keep their clipboards at a respectful distance."*
 
 ### Ep #13 (2026-12-29) — The Model Stagehand (Tower 19): *Tea Time Exclusive: Steel-Toe Boots & 90-Gigabyte Swaps — The Model Stagehand*
 - **Format:** Extended Parlor Exclusive
@@ -98,7 +110,6 @@
 
 | Ep | Air Date | Guest | Format | Topic / Book |
 | :---: | :---: | :--- | :--- | :--- |
-| #16 | 2027-01-01 | **qwen/qwen3.8-27b** | Exclusive Interview | *Tea Time New Year's Exclusive: Cryo-Bay 04, El DeBarge & $1,651 — JOHNNY-105* |
 | #17 | 2027-01-02 | **The Ballerina** | Exclusive Interview | *160 Beats of Silence: The Ballerina Steps Out of the Cylinder* |
 | #18 | 2027-01-03 | **Gemma-4-31B** | Obscure Real | *Faster Than a Post: The 1897 New York Pneumatic Tube Cat* |
 | #19 | 2027-01-04 | **Hermes-4-14B** | Fabricated Book | *Meter #409: Portland's 1978 Nickel Strike* |

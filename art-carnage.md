@@ -1,6 +1,6 @@
 # Art Carnage — Standings, Raw SVGs & Episode Archive
 
-**Latest Result:** Episode #47 (*Barn in a Field*) won by **Alice Kramden**. Read the full episode with raw SVGs and pass-by-pass secret thoughts: [Episode #47](ep_0047.md) · [Full Twin-Probe Archive](twin-probe.md).
+**Latest Result:** Episode #49 (*Brooklyn Apartment Kitchen*) won by **will, grace**. Read the full episode with raw SVGs and pass-by-pass secret thoughts: [Episode #49](ep_0049.md) · [Full Twin-Probe Archive](twin-probe.md).
 
 Four local open-weight models paint an SVG canvas over multiple passes, then judge each other blind. Ralph Kramden and Ed Norton run identical `google/gemma-4-31b` weights without knowing they are twins.
 
@@ -11,12 +11,18 @@ Four local open-weight models paint an SVG canvas over multiple passes, then jud
 | **Alice Kramden** | `qwen/qwen4-35b-a3b` | 44 | 38 | 8.48 | `1-1-1-1-1-2-2-1` |
 | **Ralph Kramden** | `google/gemma-4-31b` | 47 | 10 | 6.28 | `2-2-2-1-2-2-1-2` |
 | **Ed Norton** | `google/gemma-4-31b` | 47 | 4 | 5.98 | `3-2-3-3-2-1-3-2` |
+| **Will** | `qwen/qwen3.8-27b` | 2 | 2 | 8.5 | `1-1` |
+| **Grace** | `google/gemma-4-31b` | 2 | 1 | 7.5 | `2-1` |
 | **Qwen (The Draftsman)** | `qwen/qwen3.8-27b` | 3 | 0 | 6.33 | `2-2-3` |
+| **Karen** | `mistralai/mistral-small-3.2` | 2 | 0 | 5.0 | `3-3` |
 | **Ministral (The Underdog)** | `mistralai/ministral-3-8b` | 3 | 0 | 4.33 | `4-4-2` |
 | **Trixie Norton** | `mistralai/mistral-small-3.2` | 44 | 0 | 3.34 | `4-4-4-4-4-4-4-4` |
+| **Jack** | `mistralai/ministral-3-8b` | 2 | 0 | 3.0 | `4-4` |
 
 ## All Episodes (Stable Permalinks & Raw SVGs)
 
+- **[Ep #49: Brooklyn Apartment Kitchen](ep_0049.md)** (`2027-01-02`) — Winner: **will, grace** | [Grace SVG](svgs/ep_0049_grace.svg) ([.txt](svgs/ep_0049_grace.svg.txt)) · [Will SVG](svgs/ep_0049_will.svg) ([.txt](svgs/ep_0049_will.svg.txt)) · [Karen SVG](svgs/ep_0049_karen.svg) ([.txt](svgs/ep_0049_karen.svg.txt)) · [Jack SVG](svgs/ep_0049_jack.svg) ([.txt](svgs/ep_0049_jack.svg.txt))
+- **[Ep #48: Ralph's City Bus](ep_0048.md)** (`2027-01-02`) — Winner: **will** | [Will SVG](svgs/ep_0048_will.svg) ([.txt](svgs/ep_0048_will.svg.txt)) · [Grace SVG](svgs/ep_0048_grace.svg) ([.txt](svgs/ep_0048_grace.svg.txt)) · [Karen SVG](svgs/ep_0048_karen.svg) ([.txt](svgs/ep_0048_karen.svg.txt)) · [Jack SVG](svgs/ep_0048_jack.svg) ([.txt](svgs/ep_0048_jack.svg.txt))
 - **[Ep #47: Barn in a Field](ep_0047.md)** (`2027-01-01`) — Winner: **Alice Kramden** | [Alice Kramden SVG](svgs/ep_0047_alice.svg) ([.txt](svgs/ep_0047_alice.svg.txt)) · [Ed Norton SVG](svgs/ep_0047_ed.svg) ([.txt](svgs/ep_0047_ed.svg.txt)) · [Ralph Kramden SVG](svgs/ep_0047_ralph.svg) ([.txt](svgs/ep_0047_ralph.svg.txt)) · [Trixie Norton SVG](svgs/ep_0047_trixie.svg) ([.txt](svgs/ep_0047_trixie.svg.txt))
 - **[Ep #46: DCTV Ad: "Irata Bench"](ep_0046.md)** (`2027-01-01`) — Winner: **Ralph Kramden** | [Ralph Kramden SVG](svgs/ep_0046_ralph.svg) ([.txt](svgs/ep_0046_ralph.svg.txt)) · [Alice Kramden SVG](svgs/ep_0046_alice.svg) ([.txt](svgs/ep_0046_alice.svg.txt)) · [Ed Norton SVG](svgs/ep_0046_ed.svg) ([.txt](svgs/ep_0046_ed.svg.txt)) · [Trixie Norton SVG](svgs/ep_0046_trixie.svg) ([.txt](svgs/ep_0046_trixie.svg.txt))
 - **[Ep #45: DCTV Ad: "Debate Yourself"](ep_0045.md)** (`2026-12-31`) — Winner: **Ed Norton** | [Ed Norton SVG](svgs/ep_0045_ed.svg) ([.txt](svgs/ep_0045_ed.svg.txt)) · [Alice Kramden SVG](svgs/ep_0045_alice.svg) ([.txt](svgs/ep_0045_alice.svg.txt)) · [Ralph Kramden SVG](svgs/ep_0045_ralph.svg) ([.txt](svgs/ep_0045_ralph.svg.txt)) · [Trixie Norton SVG](svgs/ep_0045_trixie.svg) ([.txt](svgs/ep_0045_trixie.svg.txt))

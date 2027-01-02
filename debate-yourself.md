@@ -4,6 +4,8 @@ One model argues both sides of a proposition, then judges itself blind before th
 
 | Topic | Model | Self-Verdict | Date | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| Best Of Season 1 — Die Hard, 'Restecp' & Grok vs. Claude [SEASON 1: BEST OF — 3-ROUND HIGHLIGHT REEL] | `Season 1 All-Stars` | **PETTY HILLS & SHARP REBUTTALS** | `2026-12-31` | [s1_best_of](debate-yourself/s1_best_of.md) |
+| Grok or Claude | `microsoft/phi-4-mini-reasoning` | **SPLIT DECISION** | `2027-01-01` | [debate_yourself_20270101_221505](debate-yourself/debate_yourself_20270101_221505.md) |
 | Should All 10-Point Rating Scales Be Replaced With 'Very Nice' vs. 'Not So Nice'? | `mistralai/ministral-3-8b` | **SPLIT DECISION** | `2026-12-31` | [debate_yourself_20261231_221504](debate-yourself/debate_yourself_20261231_221504.md) |
 | Centaur (Human-Involved) RSI vs. AI-Only RSI: Which Produces Better Self-Improvement? (The Kravgors Evidence Rematch) [NEW YEAR'S EVE REMATCH — THE KRAVGORS EMPIRICAL DOSSIER] | `x-ai/grok-4.3` | **AI-ONLY RSI** | `2026-12-31` | [debate_yourself_20261231_212638](debate-yourself/debate_yourself_20261231_212638.md) |
 | Centaur (Human-Involved) RSI vs. AI-Only RSI: Which Produces Better Self-Improvement? [HEAD-TO-HEAD SPECIAL — CLAUDE OPUS 5.6 vs. GROK 4.3] | `claude-opus-5-6` | **AI-ONLY RSI** | `2026-12-31` | [debate_yourself_20261231_112105](debate-yourself/debate_yourself_20261231_112105.md) |

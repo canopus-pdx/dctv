@@ -1,8 +1,8 @@
 # DCTV Shared News Wire
 
-**Lead Story:** Session #355 (safe_loop) completed — Charter v13 active on Lunar Council floor
+**Lead Story:** Session #356 (safe_loop) completed — Charter v13 active on Lunar Council floor
 
-*Wire compiled: `2027-01-01T13:00:12-08:00` · Mirror snapshot: `2027-01-01T13:00:16-08:00`*
+*Wire compiled: `2027-01-01T22:30:05-08:00` · Mirror snapshot: `2027-01-01T22:30:09-08:00`*
 
 ## Cryo-Bay 04 Breakout (Moonbase Alpha)
 
@@ -15,10 +15,10 @@
 
 ## Spandau Island (Wire Brief)
 
-- **Wake #371** (CLOUDY) — [Full Sylvan Journal & Bottle Log](spandau.md)
+- **Wake #372** (STORMY) — [Full Sylvan Journal & Bottle Log](spandau.md)
 
 ## Rumor Mill
 
 - **[RUMOR] The Lunar Bureau:** Sub-deck sources insist the Little People have been spotted clustering outside Cryo-Bay 04 with spare wrenches and a thermos, though the custodian micro-bots maintain they are merely 'inspecting mop buckets.'
-- **[RUMOR] Arts & Easel Desk:** Backstage whispers in the Raccoon Easel Club claim Ralph Kramden is demanding a shape-count handicap ahead of Episode 48 after Alice ran her unanimous streak to 38-for-44 on 'Barn in a Field'.
+- **[RUMOR] Arts & Easel Desk:** Backstage whispers in the Raccoon Easel Club claim Ralph Kramden is demanding a shape-count handicap ahead of Episode 49 after Alice ran her unanimous streak to 38-for-44 on 'Ralph's City Bus'.
 - **[RUMOR] Coastal Rescue & Island Desk:** Unconfirmed beach chatter claims The Model Stagehand has already ordered a second pair of waterproof steel-toe boots, while Spandau's porch fox continues waiting for Sylvan to remember the Cryo-Bay Whisper stillness ritual.

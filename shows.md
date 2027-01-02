@@ -1,11 +1,13 @@
 # DCTV Shows, Cast, Robofight & Basic Meditation Training
 
-**Highlights:** 22 active open-weight characters across DCTV, 4 Robofight bouts with pilot thoughts, and BMT `bmt_ep_0047` with distraction-bait near-misses.
+**Highlights:** 22 active open-weight characters across DCTV, 6 Robofight bouts with pilot thoughts, and BMT `bmt_ep_0047` with distraction-bait near-misses.
 
 ## Robofight — Best-Of Reel & Pilot Reasoning
 
 | Ep | Matchup | Red Corner | Blue Corner | Result |
 | :---: | :--- | :--- | :--- | :--- |
+| 1 | S2 EP 1: VERI-BRO 99¢ vs CHICKEN-WALKER | SUPER-TECH VERI-BRO 99¢ (`Aisle 4 Squadron`) | CHICKEN-WALKER 3000 (`Clearance Bin Force`) | **RED** by KO (7.0s) |
+| 2 | S2 EP 2: ROBO-HAWK vs DISCOUNT MEGA-POD | ROBO-HAWK (NO BATTERIES) (`Aisle 4 Squadron`) | CAPTAIN DISCOUNT POD (`Clearance Bin Force`) | **BLUE** by KO (7.0s) |
 | 1 | EP 1: DENTAL PANCAKE SHOWDOWN | CAPTAIN SOLAR (`mistralai/ministral-3-8b`) | TOBY PANCAKE DINO (`qwen_qwen3-4b-instruct-2507`) | **RED** by KO (13.5s) |
 | 2 | EP 2: SANDWICH GHOST vs MYSTERY BOX | GLOOP THE GHOST (`hermes-4-14b`) | MAGENTA MYSTERY BOX (`google_gemma-4-26b-a4b-it`) | **BLUE** by KO (11.0s) |
 | 3 | EP 3: CABBAGE RAGE ON THE TROLLEY LINE | CABBAGE SOCK PUPPET (`qwen_qwen3-4b-instruct-2507`) | CARDIGAN TROLLEY (`hermes-4-14b`) | **RED** by KO (13.5s) |
@@ -13,9 +15,9 @@
 
 ### Decisive Pilot Thoughts
 
+- **S2 EP 1: VERI-BRO 99¢ vs CHICKEN-WALKER (t=7.0s):** SUPER-TECH VERI-BRO 99¢ (`aggressive`, `WEAPON_1`): *"using Suction Foam Dart Blaster!"* | CHICKEN-WALKER 3000 (`focused`, `TURN_RIGHT`): *"lining up target"*
+- **S2 EP 2: ROBO-HAWK vs DISCOUNT MEGA-POD (t=7.0s):** ROBO-HAWK (NO BATTERIES) (`excited`, `WEAPON_2`): *"firing Spring-Loaded Kick-Boot!"* | CAPTAIN DISCOUNT POD (`aggressive`, `WEAPON_1`): *"using Leaf-Blower Railgun!"*
 - **EP 1: DENTAL PANCAKE SHOWDOWN (t=13.5s):** CAPTAIN SOLAR (`aggressive`, `WEAPON_1`): *"Time to end this fast!"* | TOBY PANCAKE DINO (`aggressive`, `WEAPON_1`): *"Flipping now, opp in melee"*
-- **EP 2: SANDWICH GHOST vs MYSTERY BOX (t=11.0s):** GLOOP THE GHOST (`desperate`, `WEAPON_2`): *"No weapons available! Must retreat!"* | MAGENTA MYSTERY BOX (`aggressive`, `WEAPON_2`): *"Opponent is low, use trapdoor to finish them."*
-- **EP 3: CABBAGE RAGE ON THE TROLLEY LINE (t=13.5s):** CABBAGE SOCK PUPPET (`aggressive`, `WEAPON_1`): *"Chomp now! They're in melee!"* | CARDIGAN TROLLEY (`cautious`, `TURN_RIGHT`): *"Turn right to face opponent"*
 
 ## Basic Meditation Training — Latest Session & Near-Misses
 

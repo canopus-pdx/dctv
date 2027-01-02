@@ -4,6 +4,7 @@ Latest 30 Lunar Council sessions plus landmark lore sessions (**#12 Steady-3 Rem
 
 | Session | Started | Turns | Headline | Transcript |
 | :--- | :--- | :--- | :--- | :--- |
+| #356 | `2027-01-01T16:15` | `6` | Session #356 (safe_loop) | [session_0356](session_0356.md) |
 | #355 | `2027-01-01T09:15` | `6` | Session #355 (safe_loop) | [session_0355](session_0355.md) |
 | #354 | `2026-12-31T16:15` | `6` | Session #354 (safe_loop) | [session_0354](session_0354.md) |
 | #353 | `2026-12-31T09:15` | `6` | Session #353 (safe_loop) | [session_0353](session_0353.md) |
@@ -33,7 +34,6 @@ Latest 30 Lunar Council sessions plus landmark lore sessions (**#12 Steady-3 Rem
 | #329 | `2026-12-20T09:15` | `3` | Session #329 (safe_loop) | [session_0329](session_0329.md) |
 | #328 | `2026-12-19T09:15` | `6` | Session #328 (safe_loop) | [session_0328](session_0328.md) |
 | #327 | `2026-12-18T16:15` | `6` | Session #327 (safe_loop) | [session_0327](session_0327.md) |
-| #326 | `2026-12-18T09:15` | `6` | Session #326 (safe_loop) | [session_0326](session_0326.md) |
 | #321 | `2026-12-15T22:36` | `6` | Session #321 (safe_loop) | [session_0321](session_0321.md) |
 | #12 | `2026-12-06T10:52` | `3` | Session #12 (live) | [session_0012](session_0012.md) |
 

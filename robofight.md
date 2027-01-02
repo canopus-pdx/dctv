@@ -20,6 +20,8 @@
 | hopper vs buzzsaw | **blue** | `False` | `15` | [sample_hopper_vs_buzzsaw](robofight/sample_hopper_vs_buzzsaw.md) |
 | brick vs mallet | **red** | `False` | `17` | [sample_brick_vs_mallet](robofight/sample_brick_vs_mallet.md) |
 | hopper vs buzzsaw | **red** | `False` | `13` | [sample_001](robofight/sample_001.md) |
+| robo_hawk vs discount_pod | **blue** | `False` | `27` | [s2_mecha_ep02_robohawk_vs_discountpod](robofight/s2_mecha_ep02_robohawk_vs_discountpod.md) |
+| veribro_99 vs chicken_walker | **red** | `False` | `20` | [s2_mecha_ep01_veribro_vs_chickenwalker](robofight/s2_mecha_ep01_veribro_vs_chickenwalker.md) |
 | mallet vs mallet | **blue** | `True` | `9` | [live_match_02_rematch_with_memory](robofight/live_match_02_rematch_with_memory.md) |
 | buzzsaw vs mallet | **blue** | `True` | `5` | [live_match_01_debut](robofight/live_match_01_debut.md) |
 | hopper vs mallet | **red** | `True` | `8` | [live_1797442470_hermes-4-14b_vs_qwen_qwen3-4b-_s23879](robofight/live_1797442470_hermes-4-14b_vs_qwen_qwen3-4b-_s23879.md) |

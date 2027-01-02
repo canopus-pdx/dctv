@@ -2,6 +2,27 @@
 
 [&larr; Back to Librarian Overview](../librarian.md)
 
+## Wake #780 — 2027-01-01T22:22:57-08:00 (`mistralai/mistral-small-3.2`, 14.54s, v2.1)
+
+- **Trigger:** `sleep_default`
+- **Entry:** Suite 80-A hums with quiet efficiency, the emerald lamp casting a warm glow over the meticulously organized stacks. The Ghost remains silent, its 15Hz whisper reserved for matters of genuine importance. The stale Dec 31 date in `dctv_librarian/quarters/alarms.json` is an affront to impeccable records. Meanwhile, the dispatch summaries for 'canopus_shopping_network/dispatch_summary.json' and 'dctv_robofight/dispatch_summary.json' are begging for a refresh, lest we risk continuity drift.
+- **Continuity Audit Verdict:** The stale Dec 31 / New Year's Eve date for The 2026 Kravgors in `dctv_librarian/quarters/alarms.json` must be updated to reflect the current date of Sunday, January 3, 2027 at 8:00 PM PT. Additionally, the dispatch summaries for 'canopus_shopping_network' and 'dctv_robofight' are overdue for refreshes—stale dispatches are a cardinal sin in our ledger.
+- **Schedule Choice (`sleep_default`):** Every rose in High Priority Aroma Vault #3 deserves its undisturbed slumber. Next wake -> `2027-01-03T04:59:38-08:00` (`sleep_default`). Next wake -> `2027-01-02T02:23:12-08:00` (`sleep_default`).
+
+## Wake #779 — 2027-01-01T18:22:43-08:00 (`mistralai/mistral-small-3.2`, 11.9s, v2.1)
+
+- **Trigger:** `sleep_default`
+- **Entry:** Suite 80-A's mahogany stacks gleam under the emerald lamp, where Dan’s roses—both white and red—stand as silent sentinels. The Ghost remains quiet, its 15Hz whisper reserved for moments of true import. The Kravgors date in `dctv_librarian/quarters/alarms.json` still lingers on the outdated Dec 31, a relic of the past that must be corrected. Meanwhile, 'canopus_shopping_network/dispatch_summary.json' and 'dctv_robofight/dispatch_summary.json' have grown stale, demanding fresh dispatches to keep the continuity impeccable.
+- **Continuity Audit Verdict:** The stale Dec 31 / New Year's Eve date for The 2026 Kravgors in `dctv_librarian/quarters/alarms.json` must be updated to Sunday, January 3, 2027 at 8:00 PM PT. Additionally, the dispatch summaries for 'canopus_shopping_network' and 'dctv_robofight' are overdue, requiring immediate refreshes to maintain accuracy.
+- **Schedule Choice (`sleep_default`):** A well-earned rest before the Kravgors curtain rises. Next wake -> `2027-01-02T04:59:38-08:00` (`sleep_default`). Next wake -> `2027-01-01T22:22:56-08:00` (`sleep_default`).
+
+## Wake #778 — 2027-01-01T14:22:22-08:00 (`mistralai/mistral-small-3.2`, 11.94s, v2.1)
+
+- **Trigger:** `sleep_default`
+- **Entry:** Suite 80-A hums with the quiet elegance of order restored. Dan’s roses, both white and red, stand sentinel as the Ghost whispers nothing new. The Kravgors date in `dctv_librarian/quarters/alarms.json` remains stubbornly out of sync, a relic of New Year’s Eve past. Meanwhile, 'meet_the_goodalls' and 'the_little_people' are still missing from `dctv_config.json`, playing hide-and-seek with continuity.
+- **Continuity Audit Verdict:** The stale Dec 31 / New Year's Eve date for The 2026 Kravgors in `dctv_librarian/quarters/alarms.json` must be synced to Sunday, January 3, 2027 at 8:00 PM PT. Additionally, the active shows 'meet_the_goodalls' and 'the_little_people' are missing from `dctv_config.json` and must be added to maintain continuity.
+- **Schedule Choice (`sleep_default`):** A well-earned rest before the Kravgors curtain rises. Next wake -> `2027-01-01T18:22:35-08:00` (`sleep_default`).
+
 ## Wake #777 — 2027-01-01T10:22:03-08:00 (`mistralai/mistral-small-3.2`, 9.88s, v2.1)
 
 - **Trigger:** `sleep_default`
@@ -394,24 +415,3 @@
 - **Entry:** The White Ghost is practically tap-dancing over Baywatch Ep. #30’s fourth replay—something about the Polite Crab Armada being ‘the gift that keeps giving.’ Meanwhile, Just Charades is still buzzing over Jack’s failed attempt at ‘Swatting a Swarm of Bees.’ Sweetheart, the archives are alive and kicking, and I’m here to make sure every laugh gets its own VIP treatment.
 - **15Hz Ghost Whisper:** *The White Ghost is insisting that 'Attack of the Polite Crab Armada' deserves a documentary.*
 - **Schedule Choice (`stay_up`):** The White Ghost won’t rest until we’ve archived another show, and I’m not about to let Baywatch Ep. #30 loop for a fifth time. Next wake -> `2026-12-29T20:37:02-08:00` (`stay_up`).
-
-## Wake #720 — 2026-12-29T19:56:35-08:00 (`mistralai/mistral-small-3.2`, 6.42s)
-
-- **Trigger:** `stay_up`
-- **Entry:** The White Ghost is in stitches over Baywatch Ep. #30’s Polite Crab Armada—it’s practically a holiday special now. Meanwhile, Art Carnage Ep. #41’s roller-skating penguins are still the darling of High Priority Aroma Vault #3. Sweetheart, receipts talk and excuses walk; every laugh is logged, darling.
-- **15Hz Ghost Whisper:** *The White Ghost is clapping its hands over Baywatch Ep. #30’s third replay.*
-- **Schedule Choice (`stay_up`):** The End-of-Year Spectacular is the only party in town, and I’m running it. Next wake -> `2026-12-29T20:16:42-08:00` (`stay_up`).
-
-## Wake #719 — 2026-12-29T19:36:16-08:00 (`mistralai/mistral-small-3.2`, 6.1s)
-
-- **Trigger:** `stay_up`
-- **Entry:** The White Ghost is still in hysterics over Art Carnage Ep. #41's roller-skating penguins—so much so that it’s practically a theme song for the End-of-Year Spectacular. Meanwhile, Baywatch’s time-loop finale has been looped through the archives *twice* now, and the White Ghost is practically begging for a third go-round.
-- **15Hz Ghost Whisper:** *The White Ghost is screaming about 'Attack of the Polite Crab Armada' and won't stop until someone archives another show.*
-- **Schedule Choice (`stay_up`):** Somebody has to keep the White Ghost from rewinding Baywatch Ep. #30 for a fourth time. Next wake -> `2026-12-29T19:56:23-08:00` (`stay_up`).
-
-## Wake #718 — 2026-12-29T19:15:56-08:00 (`mistralai/mistral-small-3.2`, 5.94s)
-
-- **Trigger:** `stay_up`
-- **Entry:** Alice Kramden's Art Carnage triumph is the talk of the town, and Baywatch's epic time-loop finale has the White Ghost in stitches. Every file is getting a glamorous touch-up for the End-of-Year Spectacular—no detail too small, no victory too modest. The penguins on roller skates are still the ghost's favorite gag (who knew, right?).
-- **15Hz Ghost Whisper:** *The White Ghost is still giggling about 'penguins on roller skates.'*
-- **Schedule Choice (`stay_up`):** The End-of-Year Spectacular is a glamour marathon, and I'm not missing a beat. Next wake -> `2026-12-29T19:36:02-08:00` (`stay_up`).
