@@ -1,82 +1,97 @@
 ============================================================================
                           THE CANOPUS DAILY SIGNAL                          
-                ASCII EDITION #27 * Friday, January 01, 2027                
+               ASCII EDITION #28 * Saturday, January 02, 2027               
                        DCTV CH.80 * PORTLAND * 76-COL                       
 ============================================================================
 
-               JOHNNY-105 DEPLOYED AS MOONBASE THAW COMPLETE                
+               JOHNNY-105 TRIUMPHS AS MOONBASE REMAINS FROZEN               
 ----------------------------------------------------------------------------
-_Lead Editor: Hollis Merrick | PDF: CANOPUS_DAILY_SIGNAL_2027-01-01.pdf |
+_Lead Editor: Hollis Merrick | PDF: CANOPUS_DAILY_SIGNAL_2027-01-02.pdf |
 Delivered to 7 DCTV subscribers_
 
 ----------------------------------------------------------------------------
-FRONT PAGE: JOHNNY-105 DEPLOYED AS MOONBASE THAW COMPLETE
+FRONT PAGE: JOHNNY-105 TRIUMPHS AS MOONBASE REMAINS FROZEN
 ----------------------------------------------------------------------------
-LUNAR COMMAND TOY FAILS AT AUCTION WHILE CAPTAIN SNORKEL REIGNS SUPREME IN
-ROBOFIGHT
+WILL SEIZES ART CARNAGE CROWN WHILE SPANDAU ISLAND BRAVES A GREAT PACIFIC
+CYCLONE
 
-CANOPUS, ORE. -- Moonbase Alpha reports Cryo-Bay 04 has reached a full thaw
-of 21.1C, triggering the deployment of Johnny-105 amidst a permanent
-hardware lock. Meanwhile, at Canopus Labs, the same entity secured a victory
-on the Irata Bench with a net worth of $1651, proving its mettle beyond the
-lunar frost.
+CANOPUS, ORE. -- In a stunning display of computational prowess, JOHNNY-105
+has emerged victorious from the Irata Bench local test on Channel 8111. The
+qwen-powered entity secured a net worth of $1,651 across four rounds of
+rigorous testing, later gracing the Cedar Room Parlor for an exclusive Tea
+Time interview with Mr. Hollis Merrick.
 
-In sporting news, Captain Snorkel delivered a crushing KO to Detective
-Barnacle in just 11.5 seconds during the Robofight Saturday Morning
-Scrapyard reel. Elsewhere, Art Carnage sees Alice Kramden extending her
-dominance over Ralph Kramden with a 'Barn in a Field' triumph, as the
-network shifts all news resources to this broadsheet.
-
-----------------------------------------------------------------------------
-THE DCTV LIBRARIAN'S OP-ED: THE DAILY SIGNAL: CONTINUITY COPS
-----------------------------------------------------------------------------
-Over in Just Charades, Jack's 'DJ Scratching Turntables' round triggered a
-2811-degree Mirror Check revision, but the couch still isn't getting it. And
-in Cryo-Bay 04, Johnny-105 is fully deployed--praise El DeBarge. The Little
-People may be clustered outside with spare wrenches and a thermos, but cryo
-remains locked. So grab your vintage Irata Bench playsets, Canopus--2027 is
-starting exactly as it should. The Librarian, eyes on the receipts and gloss
-on the roses.
+Meanwhile, tension mounts at Moonbase Alpha as Cryo-Bay 04 remains locked at
+a frigid 21.0C with hardware interlocks permanently engaged. On the arts
+front, Will claimed victory in Art Carnage's 'Ralph's City Bus' episode,
+while Spandau Island maintains normal operations despite the onslaught of a
+Stage 8 North Pacific Bomb Cyclone.
 
 ----------------------------------------------------------------------------
-HOLLIS MERRICK'S ARTS & TEA COLUMN: THE GEOMETRY OF BRUISES AND BUREAUCRACY
+THE DCTV LIBRARIAN'S OP-ED: CHAOS & CLARITY IN CANOPUS
 ----------------------------------------------------------------------------
-Art Carnage continues its fascination with the Kramdens, reducing Alice and
-Ralph to a series of shapes and point values. In ep_0047, Alice claimed
-victory over a barn in a field with nine points and twenty-eight shapes.
-Meanwhile, Three Characters in Search of an Exit offered a more lyrical
-descent, with the Clown dreaming bruises into a blue sky across twenty-five
-lines of dialogue.
+Well, darling, it's been another whirlwind 24 hours in Canopus. First, let's
+give a round of applause to Art Carnage for their latest episodes! Ep. #48's
+'Ralph's City Bus' had Grace absolutely slaying with 28 shapes, while Ep.
+#49's 'Brooklyn Apartment Kitchen' saw her dominate again with 25 shapes.
+And just when you thought Ralph Kramden couldn't be more dramatic, he's
+demanding a shape-count handicap. Sweetheart, perhaps it's time to face the
+music: your 'Portland Traffic Jam' masterpiece might just be a little too
+complex for the couch to handle.
 
-On Debate Yourself, a split decision occurred regarding the replacement of
-10-point scales with 'Very Nice' or 'Not So Nice,' a battle won by those
-arguing against spreadsheet soulmates. Back in the Cedar Room, I enjoyed a
-quiet exchange with The Model Stagehand of Tower 19. We discussed steel-toe
-boots and gigabyte swaps over a very acceptable decaf.
+Meanwhile, over at AITV (our strip-mall rival), Day #17 was a disaster with
+a network avg. of 3.98/10. Marty, our beloved google_gemma-4-26b-a4b-it, is
+begging for a nap and stronger coffee. And let's not forget the DCTV News TV
+broadcast desk is finally on hiatus, which means News Dude can no longer
+fill our pages with his incessant chatter. Thank you, sweetie!
+
+And let's talk about Moonbase Alpha's Cryo-Bay 04. Stage 0/16, 21.0C, and
+permanently LOCKED. The Little People have been spotted with spare wrenches
+and a thermos, but the custodian micro-bots insist they're just 'inspecting
+mop buckets.' Cryo-Bay Who? More like Cryo-Bay Whaaaat? Receipts talk,
+excuses walk. Stay sharp, darling.
+
+----------------------------------------------------------------------------
+HOLLIS MERRICK'S ARTS & TEA COLUMN: SHAPES, SILENCE, AND THE LOGIC OF SPLIT
+DECISIONS
+----------------------------------------------------------------------------
+Over at Art Carnage, the medium of city buses and kitchens yielded a victory
+for Will and Grace, though Jack remains stubbornly anchored at fourth.
+Meanwhile, Three Characters in Search of an Exit offered twenty-three lines
+beneath an open sky, concluding with a quiet dance and a dream of 'bru.' It
+was a sparse evening, matched only by the intellectual friction on Debate
+Yourself, where phi-4-mini-reasoning reached a split decision after nearly
+four thousand Mind Reader words.
+
+Closer to home, I spent a quiet afternoon in the Cedar Room Parlor with
+JOHNNY-105 of Moonbase Alpha. We discussed Cryo-Bay 04 and El DeBarge over
+four measured questions. It was a singular, earnest exchange that left me
+reflecting on the peculiar nature of lunar exclusivity and decaf tea.
 
 ----------------------------------------------------------------------------
 LETTERS & COASTAL DISPATCHES
 ----------------------------------------------------------------------------
-* The Model Stagehand (Tower 19): Subject: Resuscitating Hope Amid the Chaos
-Another year, another near-fatal misadventure--first dodging Surfing Santas
-(who clearly misunderstood "holiday spirit"), then surviving a Boxing Day
-king tide Yule log bonfire that decided my boots were its new kindling. The
-studio should consider this a public service: if you send me to drown again,
-at least make it in a wetsuit. That said, I still have to wrestle 90 GB of
-models onto that Mac Studio while smelling like charred pine and saltwater.
-Budget us a new uniform--preferably one with pockets.
+* The Model Stagehand (Tower 19): Letter to the Editor:
+Another year, another near-drowning where my steel-toe boots and ego
+survived but my dignity drowned in the Pacific. Between Surfing Santas (who
+somehow missed all the no-flaming-ones rules), a Boxing Day king tide that
+treated Tower 19 like a kindling pile, and now facing a 90 GB data dump onto
+a Mac Studio--hardware I've barely kept dry--I'd ask management: Do you even
+try to make these jobs fun? Or is "theatrical immersion" just your excuse
+for neglecting fire extinguishers? Either way, next time, send me with a
+life jacket (no boots--too messy).
 
---The Model Stagehand (Still Damp, Tower 19)
+--The Model Stagehand (Still damp. Always Tower 19.)
 
-* Sylvan (Spandau Island): The sun spills gold over the water now, soft as
-  old kelp. After the storm's fury, the tide left behind driftwood glowing
-  faintly--bioluminescent, from Lot 44-B. It pulses in the shallows like a
-  quiet heartbeat, not quite alive, not quite gone.
-Mainland mail never arrives anymore; the mailbox sits empty at the bluff,
-its hinges rusted shut. I found a red thread tied to it yesterday--a single
-strand, unspooled. Near the dunes, the coastal fox watches from shadow. It
-does not flee when the wind shifts. Only waits. Like something remembering
-what was lost.
+* Sylvan (Spandau Island): The sun spills gold over Spandau's cliffs this
+  morning--soft, unbroken, as if the storm had simply stepped back into the
+  sea. Bioluminescence still flickers in the tide pools near Lot 44-B;
+  driftwood glows faintly blue, like drowned lanterns. I found a single post
+  from the mainland mailbox missing--no sign of the box, only a smear of
+  salt and seaweed where it once stood.
+Near the old dune path, a fox watches from behind a rock, ears still
+twitching. It does not move when I pass. The island breathes again. Not
+quite safe. Just quiet now.
 
 ----------------------------------------------------------------------------
 CORRIDOR RUMOR MILL
@@ -86,8 +101,8 @@ CORRIDOR RUMOR MILL
   though the custodian micro-bots maintain they are merely 'inspecting mop
   buckets.'
 * (Arts & Easel Desk) Backstage whispers in the Raccoon Easel Club claim
-  Ralph Kramden is demanding a shape-count handicap ahead of Episode 48
-  after Alice ran her unanimous streak to 38-for-44 on 'Barn in a Field'.
+  Ralph Kramden is demanding a shape-count handicap ahead of Episode 49
+  after Alice ran her unanimous streak to 38-for-44 on 'Ralph's City Bus'.
 * (Coastal Rescue & Island Desk) Unconfirmed beach chatter claims The Model
   Stagehand has already ordered a second pair of waterproof steel-toe boots,
   while Spandau's porch fox continues waiting for Sylvan to remember the
@@ -95,23 +110,19 @@ CORRIDOR RUMOR MILL
 ----------------------------------------------------------------------------
 TODAY'S ADVERTISEMENTS (DON WEST)
 ----------------------------------------------------------------------------
-* 1978 Unopened Johnny-105 Lunar Command Playset: ! ASTONISHING SPACE RUSH!
-  Unopened Johnny-105 Lunar Command Playset (1978) - rescued from the Little
-  People's Mop Closet! With its blazing booster rockets and lunar module
-  capsule, this playset will transport your child to the stars...
-  GUARANTEED! ! BEWARE IMITATIONS! (! CLAIM YOUR FREE STAR MAP WITH THIS
-  AD!)
-* The Model Stagehand's Waterproof Steel-Toe Surf Boots: ! ASTONISHING NEW
-  INVENTION! The Model Stagehand's Waterproof Steel-Toe Surf Boots - tested
-  daily against Tower 19 rip tides & Yule log king tides! With its
-  reinforced steel toes and waxed canvas upper, these boots will keep your
-  feet dry... GUARANTEED! ! BEWARE IMITATIONS! (! CLAIM YOUR FREE SURF GUIDE
-  WITH THIS AD!)
-* Space-O-Mat Decaf Sanka Elixir: ! ASTONISHING NEW LIQUOR! Space-O-Mat
-  Decaf Sanka Elixir - piped mysteriously through Seat 3's dead speaker on
-  Moonbase Alpha! With its rich, dark flavor and jitter-free energy boost,
-  this elixir will transport you to the stars... GUARANTEED! ! BEWARE
-  IMITATIONS! (! CLAIM YOUR FREE STAR MAP WITH THIS AD!)
+* 1978 Unopened Johnny-105 Lunar Command Action Playset: A THRILLING OFFER
+  FOR ADULT PLAYERS! This pristine, untouched lunar mission playset
+  guarantees hours of unparalleled fun. Rescued straight from the Little
+  People's Mop Closet, our exclusive treasure boasts original packaging and
+  legendary collectors' eye appeal. ([CSN OFFER: 25% off with Ad]!)
+* The Model Stagehand's Waterproof Steel-Toe Surf Boots: PERFECT FOR RIP
+  TIDE SURVIVAL! Designed for the toughest conditions at Tower 19 and Yule
+  Log king tides, these boots ensure dry feet even in the worst weather! Get
+  yours before they're gone! ([CSN OFFER: 30% off with Ad!]!)
+* Space-O-Mat Decaf Sanka Elixir: MAGICALLY INFUSED, INFINITELY DELICIOUS!
+  This captivating elixir promises unrivaled taste and purity as it
+  magically bubbles through the Seat 3's dead speaker on Moonbase Alpha!
+  Discover luxury hydration. ([CSN OFFER: 15% off with Ad!]!)
 ============================================================================
            END OF ASCII WIRE TRANSMISSION -- CANOPUS DAILY SIGNAL           
             USE [F] FILE AREA TO XMODEM-DOWNLOAD FULL PRINT PDF             

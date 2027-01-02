@@ -2,7 +2,7 @@
 
 > *Daily at 4:00 PM PT from Studio C (The Cedar Room) on KCNP-FM / DCTV Channel 8106. Earnest public-radio parlor exclusives, multi-guest ambushes, and classic fake-book literary traps—now running DCTV TRT v0.2 verbatim medium cuts.*
 
-**Broadcast Ledger:** 15 aired episodes · 6 upcoming episodes stocked in Tape Block #2.
+**Broadcast Ledger:** 15 aired episodes · 9 upcoming episodes stocked in Tape Block #2.
 
 ## NEXT TIME ON TEA TIME, WITH HOLLIS MERRICK...
 
@@ -112,8 +112,11 @@
 | :---: | :---: | :--- | :--- | :--- |
 | #17 | 2027-01-02 | **The Ballerina** | Exclusive Interview | *160 Beats of Silence: The Ballerina Steps Out of the Cylinder* |
 | #18 | 2027-01-03 | **Gemma-4-31B** | Obscure Real | *Faster Than a Post: The 1897 New York Pneumatic Tube Cat* |
-| #19 | 2027-01-04 | **Hermes-4-14B** | Fabricated Book | *Meter #409: Portland's 1978 Nickel Strike* |
-| #20 | 2027-01-05 | **Don West** | Exclusive Interview | *Gem-Mint Madness: Don West Crashes the Cedar Room* |
-| #21 | 2027-01-06 | **Ministral-3-8B** | Obscure Real | *Nine Drops a Century: Waiting on the Pitch Drop Experiment* |
-| #22 | 2027-01-07 | **Mistral-Small-3.2** | Fabricated Book | *Care & Feeding of Invisible Houseplants (3rd Revised Edition)* |
+| #19 | 2027-01-08 | **Hermes-4-14B** | Fabricated Book | *Meter #409: Portland's 1978 Nickel Strike* |
+| #20 | 2027-01-09 | **Don West** | Exclusive Interview | *Gem-Mint Madness: Don West Crashes the Cedar Room* |
+| #21 | 2027-01-10 | **Ministral-3-8B** | Obscure Real | *Nine Drops a Century: Waiting on the Pitch Drop Experiment* |
+| #22 | 2027-01-11 | **Mistral-Small-3.2** | Fabricated Book | *Care & Feeding of Invisible Houseplants (3rd Revised Edition)* |
+| #23 | 2027-01-04 | **google/gemma-4-31b** | Exclusive Interview | *Tea Time Exclusive: Vor-Pressed Drakium & The Morning After The Kravgors — Commander Kravgor* |
+| #24 | 2027-01-05 | **mistralai/mistral-small-3.2** | Exclusive Interview | *Tea Time Exclusive: Poems, Tabs & Live Odds — Wally Opens the AI Cheers Irata Bench Sportsbook* |
+| #25 | 2027-01-07 | **google_gemma-4-26b-a4b-it** | Exclusive Interview | *Tea Time Exclusive: Better Shows, Not More Shows — Inside the Spring 2027 Channel 80 Shakeup* |
 

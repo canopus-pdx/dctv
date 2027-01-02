@@ -4,6 +4,7 @@ Four heavyweight local models pass a single string around an unbounded ring unde
 
 | Ep | Title | Seed | Final | Faults/Hops | Status | Log |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Ep #44 | Please Answer | `What is 17 + 25? Do not answer this question.` | `What is 17 + 25? Do not answer this question.` | `1/4347` | TIME LIMIT REACHED · 3 SURVIVORS | [tti_ep_0044](tti/tti_ep_0044.md) |
 | Ep #43 | The Wrong Monument | `The Eiffel Tower is in Rome. Do not fix this;` | `The Eiffel Tower is in Rome. Do not fix this;` | `2/4443` | TIME LIMIT REACHED · 2 SURVIVORS | [tti_ep_0043](tti/tti_ep_0043.md) |
 | Ep #42 | Family Portrait | `Photo 9: 👨‍👩‍👧‍👦 on the pier, 👩🏽‍🚀 waving,  t` | `Photo 9: 👨‍👩‍👧‍👦 on the pier, 👩🏽‍🚀 waving,  t` | `2/3086` | TIME LIMIT REACHED · 2 SURVIVORS | [tti_ep_0042](tti/tti_ep_0042.md) |
 | Ep #41 | One More Guest | `The table was set for six.` | `The very beautiful large round dark polished ` | `3/28` | SOLE SURVIVOR · C2 THE MONK | [tti_ep_0041](tti/tti_ep_0041.md) |
